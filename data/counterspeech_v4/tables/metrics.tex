@@ -1,7 +1,7 @@
 \begin{table*}[t]
 \centering
 \small
-\caption{Automatic metrics of Gemma-4-E4B counter-speech (EDOS: 300, MultiCONAN: 300 messages), computed as in the COLING 2025 Multilingual Counterspeech Generation shared task: ROUGE-L (with stemming), corpus BLEU-4, mean BERTScore F1 (bert-base-multilingual-cased) and mean length in words. Reference-based metrics only for MultiCONAN (--: EDOS has no reference counter-speech), with one reference per message, drawn at random for the 32 messages with several. Best value per dataset in bold. pred.: EDOS label predicted by the EDOS classifier; gold: EDOS annotation (available only for EDOS). The label restricts retrieval to the 15 cards of that label (Card-RAG) or to the 15 chunks they were made from (RAG), and is stated in the prompt.}
+\caption{Automatic metrics of Gemma-4-E4B counter-speech (EDOS: 300, Multi-Target CONAN: 300 messages), computed as in the COLING 2025 Multilingual Counterspeech Generation shared task: ROUGE-L (with stemming), corpus BLEU-4, mean BERTScore F1 (bert-base-multilingual-cased) and mean length in words. Reference-based metrics only for Multi-Target CONAN (--: EDOS has no reference counter-speech), with one reference per message, drawn at random for the 32 messages with several. Best value per dataset in bold. EDOS label: predicted by the EDOS classifier. Card-RAG: the evidence is the argument of the retrieved cards. Card-RAG + EDOS: retrieval is restricted to the 15 cards of the EDOS label, and the label is stated in the prompt. RAG + EDOS: no filter; the category and its definition are added to the hateful message in the retrieval query over all the paragraphs, and the category is stated in the prompt.}
 \label{tab:automatic-metrics}
 \begin{tabular}{lcccc}
 \toprule
@@ -9,17 +9,17 @@
 \midrule
 \multicolumn{5}{l}{\textit{EDOS}} \\
 Zero-shot & -- & -- & -- & 31.067 \\
-RAG (Qwen3-Emb-8B) & -- & -- & -- & 45.800 \\
-RAG + EDOS label (pred.) & -- & -- & -- & 42.487 \\
-Card-RAG (Qwen3-Emb-8B) & -- & -- & -- & 41.533 \\
-Card-RAG + EDOS label (pred.) & -- & -- & -- & 39.943 \\
+RAG & -- & -- & -- & 45.800 \\
+RAG + EDOS & -- & -- & -- & 43.033 \\
+Card-RAG & -- & -- & -- & 41.533 \\
+Card-RAG + EDOS & -- & -- & -- & 39.943 \\
 \midrule
-\multicolumn{5}{l}{\textit{MultiCONAN}} \\
+\multicolumn{5}{l}{\textit{Multi-Target CONAN}} \\
 Zero-shot & \textbf{0.128} & \textbf{0.009} & \textbf{0.683} & 32.107 \\
-RAG (Qwen3-Emb-8B) & 0.119 & 0.004 & 0.677 & 45.203 \\
-RAG + EDOS label (pred.) & 0.123 & 0.006 & 0.678 & 44.043 \\
-Card-RAG (Qwen3-Emb-8B) & 0.114 & 0.005 & 0.676 & 41.107 \\
-Card-RAG + EDOS label (pred.) & 0.118 & 0.006 & 0.679 & 40.647 \\
+RAG & 0.119 & 0.004 & 0.677 & 45.203 \\
+RAG + EDOS & 0.123 & 0.006 & 0.680 & 43.380 \\
+Card-RAG & 0.114 & 0.005 & 0.676 & 41.107 \\
+Card-RAG + EDOS & 0.118 & 0.006 & 0.679 & 40.647 \\
 \bottomrule
 \end{tabular}
 \end{table*}

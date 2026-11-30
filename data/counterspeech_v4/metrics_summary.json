@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T07:28:33.993298+00:00",
+  "generated_at": "2026-11-27T07:46:40.214094+00:00",
   "protocol": "COLING 2025 MCG shared task (hitz-zentroa/eval-MCG-COLING-2025, traditional_metrics.py), without novelty",
   "references": "MultiCONAN only: one reference per hateful message, drawn at random when there are several",
   "reference_seed": 42,
@@ -27,6 +27,13 @@
           "bleu": null,
           "bertscore": null,
           "gen_len": 42.4867,
+          "n": 300
+        },
+        "rag_label_query": {
+          "rougeL": null,
+          "bleu": null,
+          "bertscore": null,
+          "gen_len": 43.0333,
           "n": 300
         },
         "card_rag": {
@@ -67,6 +74,13 @@
           "bleu": 0.0063,
           "bertscore": 0.6785,
           "gen_len": 44.0433,
+          "n": 300
+        },
+        "rag_label_query": {
+          "rougeL": 0.1226,
+          "bleu": 0.0064,
+          "bertscore": 0.6801,
+          "gen_len": 43.38,
           "n": 300
         },
         "card_rag": {

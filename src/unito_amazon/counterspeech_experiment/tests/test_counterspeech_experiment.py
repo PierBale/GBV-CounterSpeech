@@ -385,7 +385,7 @@ class MetricsTests(unittest.TestCase):
 
             import counterspeech_experiment_tables as tables
             table = tables.metrics_table(summary)
-            self.assertIn(r"Card-RAG + EDOS label (gold) & -- & -- & -- & 3.000 \\", table)
+            self.assertIn(r"Card (arg.)-RAG + EDOS (gold) & -- & -- & -- & 3.000 \\", table)
             self.assertIn(r"\textbf{0.200} & \textbf{0.050} & \textbf{0.600} & 3.000 \\", table)
 
 

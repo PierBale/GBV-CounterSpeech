@@ -17,44 +17,91 @@ from collections import defaultdict
 from unito_amazon.card_creation.io import read_jsonl
 from unito_amazon.counterspeech_experiment.config import STRATEGIES, ExperimentConfig
 
-NAMES = {
+BASE_NAMES = {
     "zero_shot": "Zero-shot",
-    "rag": "RAG (Qwen3-Emb-8B)",
-    "rag_label": "RAG + EDOS label (pred.)",
-    "rag_label_query": "RAG + EDOS label in query (pred.)",
-    "rag_gold_label": "RAG + EDOS label (gold)",
-    "card_rag": "Card-RAG (Qwen3-Emb-8B)",
-    "card_rag_label": "Card-RAG + EDOS label (pred.)",
-    "card_rag_gold_label": "Card-RAG + EDOS label (gold)",
+    "rag": "RAG",
+    "rag_label": "Card (par.)-RAG + EDOS",
+    "rag_label_query": "RAG + EDOS",
+    "card_rag": "Card-RAG",
+    "card_rag_label": "Card-RAG + EDOS",
     "hybrid_rag": "Hybrid RAG (cards + chunks)",
-    "hybrid_rag_label": "Hybrid RAG + EDOS label (pred.)",
-    "hybrid_rag_gold_label": "Hybrid RAG + EDOS label (gold)",
+    "hybrid_rag_label": "Hybrid RAG + EDOS",
 }
-SHORT_NAMES = {"zero_shot": "Zero-shot", "rag": "RAG",
-               "rag_label": "RAG + pred. label", "rag_label_query": "RAG + label in query", "rag_gold_label": "RAG + gold label", "card_rag": "Card-RAG",
-               "card_rag_label": "Card-RAG + pred. label", "card_rag_gold_label": "Card-RAG + gold label",
-               "hybrid_rag": "Hybrid RAG", "hybrid_rag_label": "Hybrid + pred. label",
-               "hybrid_rag_gold_label": "Hybrid + gold label"}
+GOLD_OF = {"rag_gold_label": "rag_label", "card_rag_gold_label": "card_rag_label",
+           "hybrid_rag_gold_label": "hybrid_rag_label"}  # gold-label system -> its predicted-label one
+
+
+PARAGRAPH_SYSTEMS = {"rag_label", "rag_gold_label"}  # evidence: the paragraphs the cards were made from
+
+
+def system_names(systems) -> dict:
+    """Display names. Qualifiers are added only when needed to tell systems apart: "(pred.)" and
+    "(gold)" when a gold-label system is among the systems (the EDOS label is otherwise the
+    predicted one), "Card (arg.)-RAG" when a Card (par.)-RAG system is (otherwise "Card-RAG")."""
+    systems = set(systems)
+    gold = bool(systems & set(GOLD_OF))
+    base = dict(BASE_NAMES)
+    if systems & PARAGRAPH_SYSTEMS:
+        base.update({s: base[s].replace("Card-RAG", "Card (arg.)-RAG") for s in ("card_rag", "card_rag_label")})
+    names = {s: name + (" (pred.)" if gold and "label" in s else "") for s, name in base.items()}
+    names.update({g: base[p] + " (gold)" for g, p in GOLD_OF.items()})
+    return names
+
+
 CARD_SYSTEMS = ("card_rag", "card_rag_label", "card_rag_gold_label")
-DATASETS = (("edos", "EDOS"), ("multiconan", "MultiCONAN"))
-LABEL_NOTE = (r"pred.: EDOS label predicted by the EDOS classifier; gold: EDOS annotation "
-              r"(available only for EDOS). The label restricts retrieval to the 15 cards of that label (Card-RAG) "
-              r"or to the 15 chunks they were made from (RAG), and is stated in the prompt.")
+DATASETS = (("edos", "EDOS"), ("multiconan", "Multi-Target CONAN"))
+# Systems left out of the tables and figures, per experiment folder (they are still generated and
+# judged; the judge summary, Holm correction and order agreement are recomputed without them).
+HIDDEN = {"counterspeech_v4": ("rag_label",)}
 HYBRID_NOTE = (r" Hybrid RAG: the top cards and the top chunks (half each), retrieved independently (within "
                r"the label's pools for the label variants) and alternated in the prompt.")
-
-
-QUERY_NOTE = (r" RAG + EDOS label in query: no filter; the predicted category and its definition are added to "
-              r"the hateful message in the retrieval query over all the chunks, and the category is stated in the "
-              r"prompt.")
+QUERY_NOTE = (r" RAG + EDOS: no filter; the category and its definition are added to the hateful message in "
+              r"the retrieval query over all the paragraphs, and the category is stated in the prompt.")
 
 
 def label_note(keys) -> str:
-    """LABEL_NOTE, plus the notes on the hybrid and label-in-query systems if any of the keys
-    (pair or system names) mentions them."""
-    keys = list(keys)
-    return (LABEL_NOTE + (QUERY_NOTE if any("rag_label_query" in key for key in keys) else "")
-            + (HYBRID_NOTE if any("hybrid_" in key for key in keys) else ""))
+    """Which EDOS label is used and what the card systems retrieve, plus the notes on the hybrid
+    and label-in-query systems, for the systems in the keys (system names or 'a|b' pairs)."""
+    systems = {s for key in keys for s in key.split("|")}
+    paragraphs = bool(systems & PARAGRAPH_SYSTEMS)
+    card = "Card (arg.)-RAG" if paragraphs else "Card-RAG"
+    note = (r"pred.: EDOS label predicted by the EDOS classifier; gold: EDOS annotation (available only "
+            r"for EDOS). " if systems & set(GOLD_OF) else r"EDOS label: predicted by the EDOS classifier. ")
+    note += rf"{card}: the evidence is the argument of the retrieved cards"
+    note += r"; Card (par.)-RAG: the paragraphs the cards were made from. " if paragraphs else ". "
+    note += rf"{card} + EDOS: retrieval is restricted to the 15 cards of the EDOS label"
+    note += r" (Card (par.)-RAG + EDOS: to the 15 paragraphs they were made from)" if paragraphs else ""
+    note += r", and the label is stated in the prompt."
+    return (note + (QUERY_NOTE if "rag_label_query" in systems else "")
+            + (HYBRID_NOTE if any(s.startswith("hybrid_") for s in systems) else ""))
+
+
+def load_summary(config) -> dict:
+    """judge_summary.json, or, when the folder has HIDDEN systems, the summary recomputed from the
+    judgments without them (so the Holm correction and the 'all pairs' agreement cover only the
+    pairs shown)."""
+    summary = json.loads((config.output_dir / "judge_summary.json").read_text(encoding="utf-8"))
+    hidden = HIDDEN.get(config.output_dir.name, ())
+    if not hidden:
+        return summary
+    import dataclasses
+
+    from unito_amazon.counterspeech_experiment.judging import summarize
+
+    shown = tuple(s for s in STRATEGIES if s not in hidden and any(s in pair for pair in summary_pairs(summary)))
+    return summarize(dataclasses.replace(config, strategies=shown, judge_all_pairs=summary["judge_all_pairs"]))
+
+
+def load_metrics(config) -> dict | None:
+    """metrics_summary.json without the HIDDEN systems (None if the metrics stage has not run)."""
+    path = config.output_dir / "metrics_summary.json"
+    if not path.exists():
+        return None
+    metrics = json.loads(path.read_text(encoding="utf-8"))
+    hidden = HIDDEN.get(config.output_dir.name, ())
+    for data in metrics["datasets"].values():
+        data["strategies"] = {s: v for s, v in data["strategies"].items() if s not in hidden}
+    return metrics
 
 # Hand-picked messages where a card-based system beats both Zero-shot and RAG in
 # both presentation orders, per experiment folder (the generations differ between runs).
@@ -107,6 +154,7 @@ def pairwise_table(summary: dict) -> str:
             for key, _ in DATASETS for baseline, system in summary_pairs(summary)
             if summary["pairs"].get(f"{key}|{baseline}|{system}", {}).get("messages")}
     adjusted = holm({name: row["sign_test_p"] for name, row in rows.items()})
+    names = system_names(s for pair in summary_pairs(summary) for s in pair)
     sizes = {key: {row["messages"] for name, row in summary["pairs"].items() if name.startswith(key + "|")}
              for key, _ in DATASETS}
     size_text = ", ".join(f"{title}: {'/'.join(map(str, sorted(sizes[key])))} messages"
@@ -140,7 +188,7 @@ def pairwise_table(summary: dict) -> str:
                     system_wins += "^*"
                 elif significant:
                     baseline_wins += "^*"
-                lines.append(f"{NAMES[baseline]} & {NAMES[system]} & ${system_wins}$ & ${baseline_wins}$ & "
+                lines.append(f"{names[baseline]} & {names[system]} & ${system_wins}$ & ${baseline_wins}$ & "
                              f"${count(row['ties'], total)}$ \\\\")
     lines += [r"\bottomrule", r"\end{tabular}%", "}", r"\end{table*}"]
     return "\n".join(lines) + "\n"
@@ -165,11 +213,16 @@ def combined_outcomes(judgments: list[dict]) -> dict:
 def examples_table(key: str, message_ids: list[str], generations: dict, points: dict) -> str:
     gold = key.startswith("edos")
     mismatch = key == "edos_label_mismatch"
+    systems = {s for records in generations.values() for s in records}
+    names = system_names(systems)
+    with_gold = bool(systems & set(GOLD_OF))
     label_caption = (
-        "EDOS label: the label predicted by the EDOS classifier (used by the + pred. label systems) and the "
-        "gold annotation (used by the + gold label systems)." if gold else
-        "EDOS label: predicted by the EDOS classifier and used by the + pred. label systems "
-        "(MultiCONAN has no EDOS annotation)."
+        "EDOS label: the label predicted by the EDOS classifier (used by the (pred.) systems) and the "
+        "gold annotation (used by the (gold) systems)." if gold and with_gold else
+        "EDOS label: the label predicted by the EDOS classifier (used by the + EDOS systems) and the "
+        "gold annotation." if gold else
+        "EDOS label: predicted by the EDOS classifier and used by the + EDOS systems "
+        "(Multi-Target CONAN has no EDOS annotation)."
     )
     subject = ("EDOS messages where the label predicted by the EDOS classifier differs from the gold "
                "annotation" if mismatch else f"{dict(DATASETS)[key]} messages where evidence cards helped")
@@ -199,7 +252,7 @@ def examples_table(key: str, message_ids: list[str], generations: dict, points: 
                   r"\textbf{System} & \textbf{Generated counter-speech} \\"]
         for system in (s for s in STRATEGIES if s in records):
             text = tex(records[system]["generated_counter_speech"])
-            name = SHORT_NAMES[system]
+            name = names[system]
             if system in winners:
                 lines.append(rf"\textbf{{{name}}} & \textbf{{{text}}} \\")
             else:
@@ -226,15 +279,16 @@ def order_agreement_table(summary: dict) -> str:
         r"$\alpha$ & $\rho$ & \textbf{Flip} \\",
     ]
     agreement = summary["order_agreement"]
+    names = system_names(s for pair in summary_pairs(summary) for s in pair)
     for key, title in DATASETS:
         lines += [r"\midrule", rf"\multicolumn{{8}}{{l}}{{\textit{{{title}}}}} \\"]
         rows = [(a, b) for a, b in summary_pairs(summary) if f"{key}|{a}|{b}" in agreement] + [("all", None)]
         for a, b in rows:
             row = agreement[f"{key}|all pairs" if b is None else f"{key}|{a}|{b}"]
-            names = (r"\textit{All pairs}", "") if b is None else (NAMES[a], NAMES[b])
+            shown = (r"\textit{All pairs}", "") if b is None else (names[a], names[b])
             if b is None:
                 lines.append(r"\cmidrule(lr){1-8}")
-            lines.append(f"{names[0]} & {names[1]} & {row['messages']} & {number(row['exact_agreement'])} & "
+            lines.append(f"{shown[0]} & {shown[1]} & {row['messages']} & {number(row['exact_agreement'])} & "
                          f"{number(row['cohen_kappa'])} & {number(row['krippendorff_alpha_ordinal'])} & "
                          f"{number(row['spearman_score_difference'])} & {number(row['opposite_winner_rate'])} \\\\")
     lines += [r"\bottomrule", r"\end{tabular}%", "}", r"\end{table*}"]
@@ -257,7 +311,7 @@ def metrics_table(summary: dict) -> str:
         rf"\caption{{Automatic metrics of Gemma-4-E4B counter-speech ({sizes} messages), computed as in the "
         r"COLING 2025 Multilingual Counterspeech Generation shared task: ROUGE-L (with stemming), corpus "
         r"BLEU-4, mean BERTScore F1 (bert-base-multilingual-cased) and mean length in words. "
-        r"Reference-based metrics only for MultiCONAN (--: EDOS has no reference counter-speech), with one "
+        r"Reference-based metrics only for Multi-Target CONAN (--: EDOS has no reference counter-speech), with one "
         r"reference per message"
         + (f", drawn at random for the {multiconan['messages_with_several_references']} messages with several"
            if multiconan.get("messages_with_several_references") else "")
@@ -267,6 +321,7 @@ def metrics_table(summary: dict) -> str:
         r"\begin{tabular}{l" + "c" * len(METRIC_COLUMNS) + "}", r"\toprule",
         rf"\textbf{{System}} & {header} \\",
     ]
+    names = system_names(s for data in summary["datasets"].values() for s in data["strategies"])
     for key, name in DATASETS:
         if key not in summary["datasets"]:
             continue
@@ -283,7 +338,7 @@ def metrics_table(summary: dict) -> str:
                     cells.append("--")
                     continue
                 cells.append(rf"\textbf{{{value:.3f}}}" if bold and value == best[field] else f"{value:.3f}")
-            lines.append(f"{NAMES[strategy]} & " + " & ".join(cells) + r" \\")
+            lines.append(f"{names[strategy]} & " + " & ".join(cells) + r" \\")
     lines += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
     return "\n".join(lines) + "\n"
 
@@ -299,7 +354,7 @@ def main() -> None:
     config = ExperimentConfig()
     if args.output_dir:
         config = dataclasses.replace(config, output_dir=args.output_dir.resolve())
-    summary = json.loads((config.output_dir / "judge_summary.json").read_text(encoding="utf-8"))
+    summary = load_summary(config)
     generations = defaultdict(dict)
     for record in read_jsonl(config.generations_path):
         generations[record["id"]][record["generation_strategy"]] = record
@@ -315,10 +370,9 @@ def main() -> None:
     for key, message_ids in (examples or {}).items():
         (out / f"examples_{key}.tex").write_text(examples_table(key, message_ids, generations, points),
                                                  encoding="utf-8")
-    metrics_summary = config.output_dir / "metrics_summary.json"
-    if metrics_summary.exists():
-        (out / "metrics.tex").write_text(
-            metrics_table(json.loads(metrics_summary.read_text(encoding="utf-8"))), encoding="utf-8")
+    metrics = load_metrics(config)
+    if metrics is not None:
+        (out / "metrics.tex").write_text(metrics_table(metrics), encoding="utf-8")
     else:
         print("No metrics_summary.json yet: run the metrics stage for the metrics table.")
     print(f"Tables written to {out}")

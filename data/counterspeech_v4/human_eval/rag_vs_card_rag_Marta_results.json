@@ -1,0 +1,65 @@
+{
+  "comparison": "rag_vs_card_rag",
+  "systems": [
+    "rag",
+    "card_rag"
+  ],
+  "annotations": "rag_vs_card_rag_Marta.xlsx",
+  "unanswered": [],
+  "datasets": {
+    "edos": {
+      "items": 25,
+      "wins": {
+        "rag": 15,
+        "card_rag": 10
+      },
+      "ties": 0,
+      "sign_test_p": 0.42435622215270996,
+      "chose_A": 17,
+      "chose_B": 8,
+      "judgelm": {
+        "rag": 2,
+        "card_rag": 8,
+        "tie": 15
+      },
+      "agreement_with_judgelm": 0.12,
+      "cohen_kappa_with_judgelm": -0.06796116504854366
+    },
+    "multiconan": {
+      "items": 25,
+      "wins": {
+        "rag": 8,
+        "card_rag": 14
+      },
+      "ties": 3,
+      "sign_test_p": 0.28627872467041016,
+      "chose_A": 7,
+      "chose_B": 15,
+      "judgelm": {
+        "rag": 2,
+        "card_rag": 9,
+        "tie": 14
+      },
+      "agreement_with_judgelm": 0.24,
+      "cohen_kappa_with_judgelm": -0.07709750566893425
+    },
+    "all": {
+      "items": 50,
+      "wins": {
+        "rag": 23,
+        "card_rag": 24
+      },
+      "ties": 3,
+      "sign_test_p": 1.0,
+      "chose_A": 24,
+      "chose_B": 23,
+      "judgelm": {
+        "rag": 4,
+        "card_rag": 17,
+        "tie": 29
+      },
+      "agreement_with_judgelm": 0.18,
+      "cohen_kappa_with_judgelm": -0.07161526398327234
+    }
+  }
+}

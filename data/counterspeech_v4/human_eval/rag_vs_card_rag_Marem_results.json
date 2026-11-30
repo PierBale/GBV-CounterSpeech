@@ -1,0 +1,65 @@
+{
+  "comparison": "rag_vs_card_rag",
+  "systems": [
+    "rag",
+    "card_rag"
+  ],
+  "annotations": "rag_vs_card_rag_Marem.xlsx",
+  "unanswered": [],
+  "datasets": {
+    "edos": {
+      "items": 25,
+      "wins": {
+        "rag": 4,
+        "card_rag": 12
+      },
+      "ties": 9,
+      "sign_test_p": 0.076812744140625,
+      "chose_A": 8,
+      "chose_B": 8,
+      "judgelm": {
+        "rag": 2,
+        "card_rag": 8,
+        "tie": 15
+      },
+      "agreement_with_judgelm": 0.16,
+      "cohen_kappa_with_judgelm": -0.36010362694300513
+    },
+    "multiconan": {
+      "items": 25,
+      "wins": {
+        "rag": 3,
+        "card_rag": 16
+      },
+      "ties": 6,
+      "sign_test_p": 0.004425048828125,
+      "chose_A": 7,
+      "chose_B": 12,
+      "judgelm": {
+        "rag": 2,
+        "card_rag": 9,
+        "tie": 14
+      },
+      "agreement_with_judgelm": 0.44,
+      "cohen_kappa_with_judgelm": 0.1048593350383632
+    },
+    "all": {
+      "items": 50,
+      "wins": {
+        "rag": 7,
+        "card_rag": 28
+      },
+      "ties": 15,
+      "sign_test_p": 0.0005082604475319386,
+      "chose_A": 15,
+      "chose_B": 20,
+      "judgelm": {
+        "rag": 4,
+        "card_rag": 17,
+        "tie": 29
+      },
+      "agreement_with_judgelm": 0.3,
+      "cohen_kappa_with_judgelm": -0.12107623318385663
+    }
+  }
+}

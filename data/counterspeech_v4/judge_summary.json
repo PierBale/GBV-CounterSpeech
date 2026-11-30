@@ -3,12 +3,12 @@
   "judge_protocol": "native-scores-v1",
   "judge_criteria": "social_media",
   "judge_all_pairs": true,
-  "valid_judgments": 12000,
-  "expected_judgments": 12000,
+  "valid_judgments": 18000,
+  "expected_judgments": 18000,
   "method": "per message, the outcomes of both presentation orders are averaged from A's point of view (win 1, tie 0.5, loss 0); a_score is the mean of these values. Sign test on wins vs losses; Wilcoxon on the per-message mean JudgeLM score difference.",
   "first_position_win_rate": {
-    "edos": 0.614421632448673,
-    "multiconan": 0.39331532748143144
+    "edos": 0.5841495992876224,
+    "multiconan": 0.38193272584092697
   },
   "pairs": {
     "all|zero_shot|rag": {
@@ -40,6 +40,21 @@
       "mean_judgelm_score_difference_a_minus_b": -0.3616666666666667,
       "sign_test_p": 1.1741477486227124e-36,
       "wilcoxon_p": 1.4408528927436845e-27
+    },
+    "all|zero_shot|rag_label_query": {
+      "dataset": "all",
+      "system_a": "zero_shot",
+      "system_b": "rag_label_query",
+      "messages": 600,
+      "incomplete_messages": 0,
+      "a_wins": 98,
+      "ties": 264,
+      "b_wins": 238,
+      "a_score": 0.38333333333333336,
+      "order_agreement": 0.56,
+      "mean_judgelm_score_difference_a_minus_b": -0.18666666666666668,
+      "sign_test_p": 1.3980886364160601e-14,
+      "wilcoxon_p": 8.278498936525282e-06
     },
     "all|zero_shot|card_rag": {
       "dataset": "all",
@@ -86,6 +101,21 @@
       "sign_test_p": 1.1700567064016288e-13,
       "wilcoxon_p": 4.999769731478065e-15
     },
+    "all|rag|rag_label_query": {
+      "dataset": "all",
+      "system_a": "rag",
+      "system_b": "rag_label_query",
+      "messages": 600,
+      "incomplete_messages": 0,
+      "a_wins": 89,
+      "ties": 370,
+      "b_wins": 141,
+      "a_score": 0.45625,
+      "order_agreement": 0.38,
+      "mean_judgelm_score_difference_a_minus_b": -0.1175,
+      "sign_test_p": 0.0007364754357923624,
+      "wilcoxon_p": 0.000134677451048975
+    },
     "all|rag|card_rag": {
       "dataset": "all",
       "system_a": "rag",
@@ -116,6 +146,21 @@
       "sign_test_p": 3.840584246469466e-06,
       "wilcoxon_p": 8.112517970802274e-09
     },
+    "all|rag_label|rag_label_query": {
+      "dataset": "all",
+      "system_a": "rag_label",
+      "system_b": "rag_label_query",
+      "messages": 600,
+      "incomplete_messages": 0,
+      "a_wins": 134,
+      "ties": 392,
+      "b_wins": 74,
+      "a_score": 0.55,
+      "order_agreement": 0.3416666666666667,
+      "mean_judgelm_score_difference_a_minus_b": 0.10916666666666666,
+      "sign_test_p": 3.830288551503987e-05,
+      "wilcoxon_p": 1.0728211905114801e-05
+    },
     "all|rag_label|card_rag": {
       "dataset": "all",
       "system_a": "rag_label",
@@ -145,6 +190,36 @@
       "mean_judgelm_score_difference_a_minus_b": 0.07083333333333333,
       "sign_test_p": 0.0012860379064583388,
       "wilcoxon_p": 0.001710911661715543
+    },
+    "all|rag_label_query|card_rag": {
+      "dataset": "all",
+      "system_a": "rag_label_query",
+      "system_b": "card_rag",
+      "messages": 600,
+      "incomplete_messages": 0,
+      "a_wins": 140,
+      "ties": 379,
+      "b_wins": 81,
+      "a_score": 0.5483333333333333,
+      "order_agreement": 0.365,
+      "mean_judgelm_score_difference_a_minus_b": 0.09666666666666666,
+      "sign_test_p": 8.746658345099607e-05,
+      "wilcoxon_p": 0.0005502105843074611
+    },
+    "all|rag_label_query|card_rag_label": {
+      "dataset": "all",
+      "system_a": "rag_label_query",
+      "system_b": "card_rag_label",
+      "messages": 600,
+      "incomplete_messages": 0,
+      "a_wins": 80,
+      "ties": 419,
+      "b_wins": 101,
+      "a_score": 0.48291666666666666,
+      "order_agreement": 0.30833333333333335,
+      "mean_judgelm_score_difference_a_minus_b": -0.04,
+      "sign_test_p": 0.13690506134280606,
+      "wilcoxon_p": 0.09541234122589352
     },
     "all|card_rag|card_rag_label": {
       "dataset": "all",
@@ -191,6 +266,21 @@
       "sign_test_p": 2.0738656632953077e-11,
       "wilcoxon_p": 2.057508844429984e-08
     },
+    "edos|zero_shot|rag_label_query": {
+      "dataset": "edos",
+      "system_a": "zero_shot",
+      "system_b": "rag_label_query",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 81,
+      "ties": 122,
+      "b_wins": 97,
+      "a_score": 0.47333333333333333,
+      "order_agreement": 0.5933333333333334,
+      "mean_judgelm_score_difference_a_minus_b": 0.05,
+      "sign_test_p": 0.26082933526084445,
+      "wilcoxon_p": 0.1409597717516516
+    },
     "edos|zero_shot|card_rag": {
       "dataset": "edos",
       "system_a": "zero_shot",
@@ -236,6 +326,21 @@
       "sign_test_p": 0.0006667238970035184,
       "wilcoxon_p": 5.027065388764745e-06
     },
+    "edos|rag|rag_label_query": {
+      "dataset": "edos",
+      "system_a": "rag",
+      "system_b": "rag_label_query",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 50,
+      "ties": 185,
+      "b_wins": 65,
+      "a_score": 0.47583333333333333,
+      "order_agreement": 0.38,
+      "mean_judgelm_score_difference_a_minus_b": -0.095,
+      "sign_test_p": 0.19149593512028165,
+      "wilcoxon_p": 0.06942432524756223
+    },
     "edos|rag|card_rag": {
       "dataset": "edos",
       "system_a": "rag",
@@ -266,6 +371,21 @@
       "sign_test_p": 0.007519595098400053,
       "wilcoxon_p": 4.562429850171368e-05
     },
+    "edos|rag_label|rag_label_query": {
+      "dataset": "edos",
+      "system_a": "rag_label",
+      "system_b": "rag_label_query",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 74,
+      "ties": 187,
+      "b_wins": 39,
+      "a_score": 0.5583333333333333,
+      "order_agreement": 0.38,
+      "mean_judgelm_score_difference_a_minus_b": 0.135,
+      "sign_test_p": 0.0012776253514487736,
+      "wilcoxon_p": 0.00042811451283358517
+    },
     "edos|rag_label|card_rag": {
       "dataset": "edos",
       "system_a": "rag_label",
@@ -295,6 +415,36 @@
       "mean_judgelm_score_difference_a_minus_b": 0.11166666666666666,
       "sign_test_p": 0.0011852314254676957,
       "wilcoxon_p": 0.0011081816930193162
+    },
+    "edos|rag_label_query|card_rag": {
+      "dataset": "edos",
+      "system_a": "rag_label_query",
+      "system_b": "card_rag",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 70,
+      "ties": 186,
+      "b_wins": 44,
+      "a_score": 0.5425,
+      "order_agreement": 0.37666666666666665,
+      "mean_judgelm_score_difference_a_minus_b": 0.085,
+      "sign_test_p": 0.018810748824884014,
+      "wilcoxon_p": 0.05640425302421141
+    },
+    "edos|rag_label_query|card_rag_label": {
+      "dataset": "edos",
+      "system_a": "rag_label_query",
+      "system_b": "card_rag_label",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 40,
+      "ties": 205,
+      "b_wins": 55,
+      "a_score": 0.47583333333333333,
+      "order_agreement": 0.31666666666666665,
+      "mean_judgelm_score_difference_a_minus_b": -0.06166666666666667,
+      "sign_test_p": 0.1505180638902294,
+      "wilcoxon_p": 0.09597251660193958
     },
     "edos|card_rag|card_rag_label": {
       "dataset": "edos",
@@ -341,6 +491,21 @@
       "sign_test_p": 1.1394687722815318e-28,
       "wilcoxon_p": 1.5170710477660782e-23
     },
+    "multiconan|zero_shot|rag_label_query": {
+      "dataset": "multiconan",
+      "system_a": "zero_shot",
+      "system_b": "rag_label_query",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 17,
+      "ties": 142,
+      "b_wins": 141,
+      "a_score": 0.29333333333333333,
+      "order_agreement": 0.5266666666666666,
+      "mean_judgelm_score_difference_a_minus_b": -0.42333333333333334,
+      "sign_test_p": 1.7048908772456536e-25,
+      "wilcoxon_p": 4.320994388195742e-21
+    },
     "multiconan|zero_shot|card_rag": {
       "dataset": "multiconan",
       "system_a": "zero_shot",
@@ -386,6 +551,21 @@
       "sign_test_p": 1.1987559175109566e-12,
       "wilcoxon_p": 4.333155018309766e-12
     },
+    "multiconan|rag|rag_label_query": {
+      "dataset": "multiconan",
+      "system_a": "rag",
+      "system_b": "rag_label_query",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 39,
+      "ties": 185,
+      "b_wins": 76,
+      "a_score": 0.43666666666666665,
+      "order_agreement": 0.38,
+      "mean_judgelm_score_difference_a_minus_b": -0.14,
+      "sign_test_p": 0.000717191047920166,
+      "wilcoxon_p": 8.598909463613303e-05
+    },
     "multiconan|rag|card_rag": {
       "dataset": "multiconan",
       "system_a": "rag",
@@ -415,6 +595,21 @@
       "mean_judgelm_score_difference_a_minus_b": -0.155,
       "sign_test_p": 0.0001282207294683596,
       "wilcoxon_p": 2.6924611582856713e-05
+    },
+    "multiconan|rag_label|rag_label_query": {
+      "dataset": "multiconan",
+      "system_a": "rag_label",
+      "system_b": "rag_label_query",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 60,
+      "ties": 205,
+      "b_wins": 35,
+      "a_score": 0.5416666666666666,
+      "order_agreement": 0.30333333333333334,
+      "mean_judgelm_score_difference_a_minus_b": 0.08333333333333333,
+      "sign_test_p": 0.013378703026003939,
+      "wilcoxon_p": 0.00805932964636009
     },
     "multiconan|rag_label|card_rag": {
       "dataset": "multiconan",
@@ -446,6 +641,36 @@
       "sign_test_p": 0.2664123096713203,
       "wilcoxon_p": 0.3417093584665857
     },
+    "multiconan|rag_label_query|card_rag": {
+      "dataset": "multiconan",
+      "system_a": "rag_label_query",
+      "system_b": "card_rag",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 70,
+      "ties": 193,
+      "b_wins": 37,
+      "a_score": 0.5541666666666667,
+      "order_agreement": 0.35333333333333333,
+      "mean_judgelm_score_difference_a_minus_b": 0.10833333333333334,
+      "sign_test_p": 0.0018401240468733455,
+      "wilcoxon_p": 0.001681807197282625
+    },
+    "multiconan|rag_label_query|card_rag_label": {
+      "dataset": "multiconan",
+      "system_a": "rag_label_query",
+      "system_b": "card_rag_label",
+      "messages": 300,
+      "incomplete_messages": 0,
+      "a_wins": 40,
+      "ties": 214,
+      "b_wins": 46,
+      "a_score": 0.49,
+      "order_agreement": 0.3,
+      "mean_judgelm_score_difference_a_minus_b": -0.018333333333333333,
+      "sign_test_p": 0.5900356111485574,
+      "wilcoxon_p": 0.5157986449976866
+    },
     "multiconan|card_rag|card_rag_label": {
       "dataset": "multiconan",
       "system_a": "card_rag",
@@ -464,14 +689,14 @@
   },
   "order_agreement": {
     "all|all pairs": {
-      "messages": 6000,
-      "exact_agreement": 0.416,
-      "cohen_kappa": -0.16190503349595797,
-      "cohen_kappa_linear": -0.17183769170787078,
-      "krippendorff_alpha_ordinal": -0.17669821945920372,
-      "spearman_score_difference": -0.09268993832316959,
-      "opposite_winner_rate": 0.5775,
-      "tie_in_one_order_rate": 0.0065
+      "messages": 9000,
+      "exact_agreement": 0.4076666666666667,
+      "cohen_kappa": -0.1733360644901245,
+      "cohen_kappa_linear": -0.18371127577894808,
+      "krippendorff_alpha_ordinal": -0.19007989883557164,
+      "spearman_score_difference": -0.11794517373242572,
+      "opposite_winner_rate": 0.5862222222222222,
+      "tie_in_one_order_rate": 0.006111111111111111
     },
     "all|zero_shot|rag": {
       "messages": 600,
@@ -491,6 +716,16 @@
       "krippendorff_alpha_ordinal": -0.1188677568432277,
       "spearman_score_difference": -0.10479500273461466,
       "opposite_winner_rate": 0.49,
+      "tie_in_one_order_rate": 0.0
+    },
+    "all|zero_shot|rag_label_query": {
+      "messages": 600,
+      "exact_agreement": 0.56,
+      "cohen_kappa": 0.0766648013430331,
+      "cohen_kappa_linear": 0.0766648013430331,
+      "krippendorff_alpha_ordinal": 0.07010575793184481,
+      "spearman_score_difference": 0.1649628112194505,
+      "opposite_winner_rate": 0.44,
       "tie_in_one_order_rate": 0.0
     },
     "all|zero_shot|card_rag": {
@@ -523,6 +758,16 @@
       "opposite_winner_rate": 0.6016666666666667,
       "tie_in_one_order_rate": 0.0033333333333333335
     },
+    "all|rag|rag_label_query": {
+      "messages": 600,
+      "exact_agreement": 0.38,
+      "cohen_kappa": -0.22463760164162894,
+      "cohen_kappa_linear": -0.2297802659821646,
+      "krippendorff_alpha_ordinal": -0.245959228975694,
+      "spearman_score_difference": -0.18349429281984167,
+      "opposite_winner_rate": 0.615,
+      "tie_in_one_order_rate": 0.005
+    },
     "all|rag|card_rag": {
       "messages": 600,
       "exact_agreement": 0.38666666666666666,
@@ -542,6 +787,16 @@
       "spearman_score_difference": -0.0945464466780246,
       "opposite_winner_rate": 0.61,
       "tie_in_one_order_rate": 0.005
+    },
+    "all|rag_label|rag_label_query": {
+      "messages": 600,
+      "exact_agreement": 0.3416666666666667,
+      "cohen_kappa": -0.24521878021100396,
+      "cohen_kappa_linear": -0.25935008540235494,
+      "krippendorff_alpha_ordinal": -0.326774926636038,
+      "spearman_score_difference": -0.2888895221681121,
+      "opposite_winner_rate": 0.6483333333333333,
+      "tie_in_one_order_rate": 0.01
     },
     "all|rag_label|card_rag": {
       "messages": 600,
@@ -563,6 +818,26 @@
       "opposite_winner_rate": 0.6816666666666666,
       "tie_in_one_order_rate": 0.03
     },
+    "all|rag_label_query|card_rag": {
+      "messages": 600,
+      "exact_agreement": 0.365,
+      "cohen_kappa": -0.2560715620123519,
+      "cohen_kappa_linear": -0.26606945008935967,
+      "krippendorff_alpha_ordinal": -0.2795510657660387,
+      "spearman_score_difference": -0.2448156157625794,
+      "opposite_winner_rate": 0.6283333333333333,
+      "tie_in_one_order_rate": 0.006666666666666667
+    },
+    "all|rag_label_query|card_rag_label": {
+      "messages": 600,
+      "exact_agreement": 0.30833333333333335,
+      "cohen_kappa": -0.2687380896574916,
+      "cohen_kappa_linear": -0.2973905767923444,
+      "krippendorff_alpha_ordinal": -0.39608569948963823,
+      "spearman_score_difference": -0.37082377377073755,
+      "opposite_winner_rate": 0.6866666666666666,
+      "tie_in_one_order_rate": 0.005
+    },
     "all|card_rag|card_rag_label": {
       "messages": 600,
       "exact_agreement": 0.3516666666666667,
@@ -574,14 +849,14 @@
       "tie_in_one_order_rate": 0.01
     },
     "edos|all pairs": {
-      "messages": 3000,
-      "exact_agreement": 0.42333333333333334,
-      "cohen_kappa": -0.09408913601109026,
-      "cohen_kappa_linear": -0.09498726478756025,
-      "krippendorff_alpha_ordinal": -0.15263796520096307,
-      "spearman_score_difference": 0.024729967702294093,
-      "opposite_winner_rate": 0.5743333333333334,
-      "tie_in_one_order_rate": 0.0023333333333333335
+      "messages": 4500,
+      "exact_agreement": 0.4186666666666667,
+      "cohen_kappa": -0.12722881921536344,
+      "cohen_kappa_linear": -0.12895913993289754,
+      "krippendorff_alpha_ordinal": -0.16167802527723962,
+      "spearman_score_difference": -0.025055473718767717,
+      "opposite_winner_rate": 0.5791111111111111,
+      "tie_in_one_order_rate": 0.0022222222222222222
     },
     "edos|zero_shot|rag": {
       "messages": 300,
@@ -601,6 +876,16 @@
       "krippendorff_alpha_ordinal": -0.12278083549230523,
       "spearman_score_difference": 0.026777367798870157,
       "opposite_winner_rate": 0.5233333333333333,
+      "tie_in_one_order_rate": 0.0
+    },
+    "edos|zero_shot|rag_label_query": {
+      "messages": 300,
+      "exact_agreement": 0.5933333333333334,
+      "cohen_kappa": 0.22657537720299226,
+      "cohen_kappa_linear": 0.22657537720299226,
+      "krippendorff_alpha_ordinal": 0.18570600820110528,
+      "spearman_score_difference": 0.4097603027136126,
+      "opposite_winner_rate": 0.4066666666666667,
       "tie_in_one_order_rate": 0.0
     },
     "edos|zero_shot|card_rag": {
@@ -633,6 +918,16 @@
       "opposite_winner_rate": 0.6,
       "tie_in_one_order_rate": 0.0
     },
+    "edos|rag|rag_label_query": {
+      "messages": 300,
+      "exact_agreement": 0.38,
+      "cohen_kappa": -0.23777201038131368,
+      "cohen_kappa_linear": -0.23856580089470536,
+      "krippendorff_alpha_ordinal": -0.23804732304732323,
+      "spearman_score_difference": -0.15984927348579256,
+      "opposite_winner_rate": 0.6166666666666667,
+      "tie_in_one_order_rate": 0.0033333333333333335
+    },
     "edos|rag|card_rag": {
       "messages": 300,
       "exact_agreement": 0.39,
@@ -652,6 +947,16 @@
       "spearman_score_difference": 0.055574977512455805,
       "opposite_winner_rate": 0.5766666666666667,
       "tie_in_one_order_rate": 0.0033333333333333335
+    },
+    "edos|rag_label|rag_label_query": {
+      "messages": 300,
+      "exact_agreement": 0.38,
+      "cohen_kappa": -0.24731759656652352,
+      "cohen_kappa_linear": -0.2557103314805229,
+      "krippendorff_alpha_ordinal": -0.2590976133896614,
+      "spearman_score_difference": -0.2646450958579108,
+      "opposite_winner_rate": 0.62,
+      "tie_in_one_order_rate": 0.0
     },
     "edos|rag_label|card_rag": {
       "messages": 300,
@@ -673,6 +978,26 @@
       "opposite_winner_rate": 0.6666666666666666,
       "tie_in_one_order_rate": 0.006666666666666667
     },
+    "edos|rag_label_query|card_rag": {
+      "messages": 300,
+      "exact_agreement": 0.37666666666666665,
+      "cohen_kappa": -0.2341876581234188,
+      "cohen_kappa_linear": -0.23496302836331528,
+      "krippendorff_alpha_ordinal": -0.2509697341513295,
+      "spearman_score_difference": -0.19935571356701998,
+      "opposite_winner_rate": 0.62,
+      "tie_in_one_order_rate": 0.0033333333333333335
+    },
+    "edos|rag_label_query|card_rag_label": {
+      "messages": 300,
+      "exact_agreement": 0.31666666666666665,
+      "cohen_kappa": -0.3523022120585777,
+      "cohen_kappa_linear": -0.36242504996668856,
+      "krippendorff_alpha_ordinal": -0.36956076847973063,
+      "spearman_score_difference": -0.39561275347523883,
+      "opposite_winner_rate": 0.68,
+      "tie_in_one_order_rate": 0.0033333333333333335
+    },
     "edos|card_rag|card_rag_label": {
       "messages": 300,
       "exact_agreement": 0.36333333333333334,
@@ -684,14 +1009,14 @@
       "tie_in_one_order_rate": 0.0033333333333333335
     },
     "multiconan|all pairs": {
-      "messages": 3000,
-      "exact_agreement": 0.4086666666666667,
-      "cohen_kappa": -0.13172905105093236,
-      "cohen_kappa_linear": -0.14903012184425224,
-      "krippendorff_alpha_ordinal": -0.2098415756661569,
-      "spearman_score_difference": -0.1450771443917716,
-      "opposite_winner_rate": 0.5806666666666667,
-      "tie_in_one_order_rate": 0.010666666666666666
+      "messages": 4500,
+      "exact_agreement": 0.39666666666666667,
+      "cohen_kappa": -0.1360733677901187,
+      "cohen_kappa_linear": -0.1531107413627686,
+      "krippendorff_alpha_ordinal": -0.2259396026186069,
+      "spearman_score_difference": -0.16105729691131118,
+      "opposite_winner_rate": 0.5933333333333334,
+      "tie_in_one_order_rate": 0.01
     },
     "multiconan|zero_shot|rag": {
       "messages": 300,
@@ -711,6 +1036,16 @@
       "krippendorff_alpha_ordinal": -0.13486191589108154,
       "spearman_score_difference": -0.08690929874599052,
       "opposite_winner_rate": 0.45666666666666667,
+      "tie_in_one_order_rate": 0.0
+    },
+    "multiconan|zero_shot|rag_label_query": {
+      "messages": 300,
+      "exact_agreement": 0.5266666666666666,
+      "cohen_kappa": -0.13678817313337244,
+      "cohen_kappa_linear": -0.13678817313337244,
+      "krippendorff_alpha_ordinal": -0.13982096912521436,
+      "spearman_score_difference": -0.18019729549529742,
+      "opposite_winner_rate": 0.47333333333333333,
       "tie_in_one_order_rate": 0.0
     },
     "multiconan|zero_shot|card_rag": {
@@ -743,6 +1078,16 @@
       "opposite_winner_rate": 0.6033333333333334,
       "tie_in_one_order_rate": 0.006666666666666667
     },
+    "multiconan|rag|rag_label_query": {
+      "messages": 300,
+      "exact_agreement": 0.38,
+      "cohen_kappa": -0.200051615123231,
+      "cohen_kappa_linear": -0.20912398422692324,
+      "krippendorff_alpha_ordinal": -0.2552755665617883,
+      "spearman_score_difference": -0.19845994254362748,
+      "opposite_winner_rate": 0.6133333333333333,
+      "tie_in_one_order_rate": 0.006666666666666667
+    },
     "multiconan|rag|card_rag": {
       "messages": 300,
       "exact_agreement": 0.38333333333333336,
@@ -763,6 +1108,16 @@
       "opposite_winner_rate": 0.6433333333333333,
       "tie_in_one_order_rate": 0.006666666666666667
     },
+    "multiconan|rag_label|rag_label_query": {
+      "messages": 300,
+      "exact_agreement": 0.30333333333333334,
+      "cohen_kappa": -0.17257630161579907,
+      "cohen_kappa_linear": -0.18855296561273938,
+      "krippendorff_alpha_ordinal": -0.39356096681096675,
+      "spearman_score_difference": -0.2812527069528951,
+      "opposite_winner_rate": 0.6766666666666666,
+      "tie_in_one_order_rate": 0.02
+    },
     "multiconan|rag_label|card_rag": {
       "messages": 300,
       "exact_agreement": 0.36666666666666664,
@@ -782,6 +1137,26 @@
       "spearman_score_difference": -0.391480947899836,
       "opposite_winner_rate": 0.6966666666666667,
       "tie_in_one_order_rate": 0.05333333333333334
+    },
+    "multiconan|rag_label_query|card_rag": {
+      "messages": 300,
+      "exact_agreement": 0.35333333333333333,
+      "cohen_kappa": -0.18184587267742924,
+      "cohen_kappa_linear": -0.1979588026635135,
+      "krippendorff_alpha_ordinal": -0.30666960316917047,
+      "spearman_score_difference": -0.24820575677631765,
+      "opposite_winner_rate": 0.6366666666666667,
+      "tie_in_one_order_rate": 0.01
+    },
+    "multiconan|rag_label_query|card_rag_label": {
+      "messages": 300,
+      "exact_agreement": 0.3,
+      "cohen_kappa": -0.12257443737638307,
+      "cohen_kappa_linear": -0.15960791566487886,
+      "krippendorff_alpha_ordinal": -0.42138039923260084,
+      "spearman_score_difference": -0.29053157521301864,
+      "opposite_winner_rate": 0.6933333333333334,
+      "tie_in_one_order_rate": 0.006666666666666667
     },
     "multiconan|card_rag|card_rag_label": {
       "messages": 300,

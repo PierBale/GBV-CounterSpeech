@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-24T15:53:25.984430+00:00",
+  "created_at": "2026-11-26T15:21:06.293748+00:00",
   "config": {
     "output_dir": "/beegfs/home/moliveri/unito-projects/GBV-CounterSpeech/data/counterspeech_v4",
     "datasets": [
@@ -38,6 +38,7 @@
       "zero_shot",
       "rag",
       "rag_label",
+      "rag_label_query",
       "card_rag",
       "card_rag_label"
     ]
@@ -75,7 +76,8 @@
       "3.4": 15,
       "4.1": 15,
       "4.2": 15
-    }
+    },
+    "label_query": "rag_label_query: top-k over all the chunks for the query 'Category of gender-based violence: <category>. Definition: <definition>\\nHate speech: <message>' (predicted EDOS label; no filter)"
   },
   "generation_config": {
     "max_new_tokens": 256,
@@ -86,6 +88,7 @@
     "zero_shot": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
     "rag": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
     "rag_label": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
+    "rag_label_query": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
     "rag_gold_label": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
     "card_rag": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
     "card_rag_label": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
@@ -94,13 +97,11 @@
     "hybrid_rag_label": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
     "hybrid_rag_gold_label": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Express support for those under attack and respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}"
   },
-  "requests": 3000,
-  "already_done": 0,
+  "requests": 3600,
+  "already_done": 3000,
   "git": {
-    "commit": "1ec868c04e1e6df8949931e754b586c3379d9233",
+    "commit": "1a2a6e90eaab3b7da273e2f1253aa47d45b232d1",
     "dirty_files": [
-      "M src/run_counterspeech_experiment.sh",
-      "?? data/counterspeech_v4/",
       "?? src/counterspeech_experiment.out"
     ]
   },

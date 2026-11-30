@@ -1,6 +1,7 @@
 """Excel files for the pairwise human evaluation of two systems (run from src after the generate stage).
 
   python counterspeech_human_eval.py [--output-dir ../data/counterspeech_v4] [--per-dataset 25]
+  python counterspeech_human_eval.py --results ../data/counterspeech_v4/human_eval/rag_vs_card_rag_Marta.xlsx
 
 For each comparison in COMPARISONS writes to <output dir>/human_eval/:
   <name>.xlsx      the file for the annotators, one sheet per dataset (EDOS, MultiCONAN; ids E01...,
@@ -113,14 +114,121 @@ def write_workbook(path: Path, rows: list[dict]) -> None:
     workbook.save(path)
 
 
+def read_annotations(path: Path, key_path: Path) -> tuple[list[dict], list[str]]:
+    """The annotated workbook joined with its key: one record per answered id with the preferred
+    system, and the ids left unanswered. Sheets without the evaluation columns (e.g. the
+    "Export Summary" that Numbers adds when exporting to Excel) are ignored."""
+    from openpyxl import load_workbook
+
+    key = {row["id"]: row for row in csv.DictReader(key_path.open(encoding="utf-8"))}
+    workbook = load_workbook(path, read_only=True, data_only=True)
+    records, unanswered, seen = [], [], set()
+    for sheet in workbook.worksheets:
+        rows = sheet.iter_rows(values_only=True)
+        header = [str(value).strip() if value is not None else "" for value in next(rows, ())]
+        if header[:len(HEADERS)] != list(HEADERS):
+            continue
+        for values in rows:
+            if values[0] is None:
+                continue
+            item_id = str(values[0]).strip()
+            item = key[item_id]
+            seen.add(item_id)
+            answer = str(values[4] or "").strip().lower()
+            if not answer:
+                unanswered.append(item_id)
+                continue
+            choice = {"a": "CS1", "b": "CS2", "tie": "tie"}.get(answer)
+            if choice is None:
+                raise ValueError(f"{path.name}, id {item_id}: answer {values[4]!r} is not A, B or Tie.")
+            records.append({**item, "answer": choice,
+                            "preferred": "tie" if choice == "tie" else item[f"{choice} system"],
+                            "comments": [values[5], values[6], values[7]]})
+    if seen != set(key):
+        raise ValueError(f"{path.name}: ids differ from the key ({len(seen)} found, {len(key)} in the key).")
+    return records, unanswered
+
+
+def judgelm_outcomes(config: ExperimentConfig, systems: tuple[str, str]) -> dict:
+    """(dataset, message id) -> JudgeLM's preferred system (or 'tie'), both orders combined as in
+    the judge summary: mean of the two outcomes for systems[0] (win 1, tie 0.5, loss 0)."""
+    points = defaultdict(list)
+    for record in read_jsonl(config.judgments_path):
+        if {record["system_a"], record["system_b"]} != set(systems):
+            continue
+        winner = record["judgment"]["winner"]
+        if winner == "tie":
+            value = 0.5
+        else:
+            winning = record["response_1_strategy"] if winner == "response_1" else record["response_2_strategy"]
+            value = float(winning == systems[0])
+        points[(record["source"], record["id"])].append(value)
+    outcome = {}
+    for message, values in points.items():
+        mean = sum(values) / len(values)
+        outcome[message] = systems[0] if mean > 0.5 else systems[1] if mean < 0.5 else "tie"
+    return outcome
+
+
+def results(config: ExperimentConfig, path: Path) -> dict:
+    """Preferences of one annotator for the comparison named by the file (<name>_<annotator>.xlsx):
+    wins per system with a sign test (scipy), choices of A vs B, and agreement with JudgeLM on the
+    same messages (share and Cohen's kappa, scikit-learn)."""
+    from scipy.stats import binomtest
+    from sklearn.metrics import cohen_kappa_score
+
+    name = next((n for n in COMPARISONS if path.stem.startswith(n + "_")), None)
+    if name is None:
+        raise ValueError(f"{path.name}: the file name must start with one of {sorted(COMPARISONS)} + '_'.")
+    systems = COMPARISONS[name]
+    records, unanswered = read_annotations(path, config.output_dir / "human_eval" / f"{name}_key.csv")
+    judge = judgelm_outcomes(config, systems)
+    summary = {"comparison": name, "systems": systems, "annotations": path.name,
+               "unanswered": unanswered, "datasets": {}}
+    for dataset in (*DATASETS, "all"):
+        subset = [r for r in records if dataset in ("all", r["dataset"])]
+        if not subset:
+            summary["datasets"][dataset] = {"items": 0}
+            continue
+        wins = {s: sum(r["preferred"] == s for r in subset) for s in systems}
+        ties = sum(r["preferred"] == "tie" for r in subset)
+        decided = wins[systems[0]] + wins[systems[1]]
+        human = [r["preferred"] for r in subset]
+        machine = [judge.get((r["dataset"], r["message_id"])) for r in subset]
+        if None in machine:
+            raise ValueError(f"JudgeLM judgments missing for some {dataset} items of {name}.")
+        summary["datasets"][dataset] = {
+            "items": len(subset), "wins": wins, "ties": ties,
+            "sign_test_p": binomtest(wins[systems[0]], decided, 0.5).pvalue if decided else None,
+            "chose_A": sum(r["answer"] == "CS1" for r in subset), "chose_B": sum(r["answer"] == "CS2" for r in subset),
+            "judgelm": {s: machine.count(s) for s in (*systems, "tie")},
+            "agreement_with_judgelm": sum(h == m for h, m in zip(human, machine)) / len(subset),
+            "cohen_kappa_with_judgelm": float(cohen_kappa_score(human, machine, labels=[*systems, "tie"])),
+        }
+    return summary
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--output-dir", type=Path, help="experiment folder (default: data/counterspeech_v4)")
     parser.add_argument("--per-dataset", type=int, default=25)
+    parser.add_argument("--results", type=Path, nargs="+",
+                        help="annotated workbooks (<comparison>_<annotator>.xlsx; key and results in "
+                             "<output dir>/human_eval): print and save the results instead of writing the files")
     args = parser.parse_args()
     config = ExperimentConfig()
     if args.output_dir:
         config = dataclasses.replace(config, output_dir=args.output_dir.resolve())
+    if args.results:
+        import json
+
+        for path in args.results:
+            summary = results(config, path.resolve())
+            out = config.output_dir / "human_eval" / f"{path.stem}_results.json"
+            out.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+            print(json.dumps(summary, indent=2))
+            print(f"Saved to {out}")
+        return
     generations = defaultdict(dict)
     for record in read_jsonl(config.generations_path):
         generations[(record["source"], record["id"])][record["generation_strategy"]] = record
