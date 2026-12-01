@@ -10,7 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 from unito_amazon.counterspeech_experiment import generation, judging
-from unito_amazon.counterspeech_experiment.config import V3_STRATEGIES, ExperimentConfig
+from unito_amazon.counterspeech_experiment.config import V3_STRATEGIES, V4_STRATEGIES, ExperimentConfig
 from unito_amazon.counterspeech_experiment.retrieval import ExperimentRetrievers, label_chunk_pools
 from unito_amazon.evaluation.prompts import CounterSpeechPairwisePrompt
 from unito_amazon.evaluation.schema import PairwiseJudgeResult
@@ -129,7 +129,7 @@ class GenerationAndJudgeTests(unittest.TestCase):
         # counterspeech_v3 settings: short prompts, hybrid systems included.
         self.config = dataclasses.replace(ExperimentConfig(), output_dir=Path(self.directory.name),
                                           generation_batch_size=3, prompt_style="short", strategies=V3_STRATEGIES,
-                                          judge_all_pairs=False)
+                                          judge_all_pairs=False, label_in_prompt=True)
         items = [{"id": f"m{i}", "source": "edos" if i < 2 else "multiconan", "split": None, "target": "WOMEN",
                   "hateful_message": f"message {i}", "reference_counter_speech": None,
                   "gold_edos_label": "3.2 immutable gender differences" if i < 2 else None,
@@ -166,9 +166,47 @@ class GenerationAndJudgeTests(unittest.TestCase):
             patch.stop()
         self.directory.cleanup()
 
+    def test_v5_prompts(self):
+        config = dataclasses.replace(ExperimentConfig(), output_dir=Path(self.directory.name) / "v5",
+                                     generation_batch_size=3)  # defaults: counterspeech_v5
+        with fake_factory(FakeLLM()):
+            generation.run_generation(config)
+        records = [json.loads(line) for line in config.generations_path.read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(len(records), 4 * 5)
+        by_strategy = {r["generation_strategy"]: r for r in records if r["id"] == "m0"}
+        self.assertEqual(set(by_strategy), {"zero_shot", "rag", "rag_label_query", "card_rag", "card_rag_label"})
+        json_part = '\n\nReturn valid JSON only:\n{\n  "counter_speech": "string"\n}'
+        head = ("Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English "
+                "following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive "
+                "labels (e.g., sexist, misogynist). ")
+        self.assertEqual(by_strategy["zero_shot"]["system_prompt"], head + "Respond with kindness and respect." + json_part)
+        with_evidence = (head + "Challenge the claim, not the person who wrote it. Counter HS with evidence and "
+                         "reliable sources. Respond with kindness and respect." + json_part)
+        for strategy in ("rag", "rag_label_query", "card_rag", "card_rag_label"):
+            self.assertEqual(by_strategy[strategy]["system_prompt"], with_evidence)
+        task = ("Respond to the hateful message (HS) below by writing a short counter-speech that is respectful, "
+                "persuasive, self-contained, and suitable for social media (maximum 2 sentences).")
+        self.assertEqual(by_strategy["zero_shot"]["prompt"], f"{task}\nHS: message 0\n### Counter-speech:")
+        tail = (f"\n{task} Ground your response in the EVIDENCE above. Avoid explicitly referring to the evidence.\n"
+                "HS: message 0\n### Counter-speech:")
+        self.assertEqual(by_strategy["rag"]["prompt"],
+                         "EVIDENCE:\n[1] chunk 1\n\n[2] chunk 2\n\n[3] chunk 3\n\n[4] chunk 4" + tail)
+        self.assertEqual(by_strategy["card_rag"]["prompt"],
+                         "EVIDENCE:\n[1] evidence 0\n\n[2] evidence 1\n\n[3] evidence 2\n\n[4] evidence 3" + tail)
+        # The EDOS label only steers retrieval: same prompt as without label, other evidence.
+        self.assertEqual(by_strategy["card_rag_label"]["prompt"],
+                         "EVIDENCE:\n[1] evidence 1\n\n[2] evidence 2\n\n[3] evidence 3\n\n[4] evidence 4" + tail)
+        self.assertEqual(by_strategy["rag_label_query"]["prompt"],
+                         "EVIDENCE:\n[1] chunk 16\n\n[2] chunk 17\n\n[3] chunk 18\n\n[4] chunk 19" + tail)
+        for strategy in ("card_rag_label", "rag_label_query"):
+            self.assertIsNone(by_strategy[strategy]["category_in_prompt"])
+            self.assertEqual(by_strategy[strategy]["edos_label_used"], "2.1 descriptive attacks")
+        self.assertEqual([e["id"] for e in by_strategy["rag_label_query"]["evidence"]], [f"c{i}" for i in range(16, 20)])
+
     def test_v4_guidelines_prompts_without_hybrid(self):
         config = dataclasses.replace(ExperimentConfig(), output_dir=Path(self.directory.name) / "v4",
-                                     generation_batch_size=3)  # defaults: counterspeech_v4
+                                     generation_batch_size=3, prompt_style="guidelines",
+                                     strategies=V4_STRATEGIES, label_in_prompt=True)  # counterspeech_v4 settings
         with fake_factory(FakeLLM()):
             generation.run_generation(config)
         records = [json.loads(line) for line in config.generations_path.read_text(encoding="utf-8").splitlines()]

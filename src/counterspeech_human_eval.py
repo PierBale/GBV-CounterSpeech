@@ -23,7 +23,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from unito_amazon.card_creation.io import read_jsonl
-from unito_amazon.counterspeech_experiment.config import ExperimentConfig
+from unito_amazon.counterspeech_experiment.config import PROJECT_ROOT, ExperimentConfig
 
 COMPARISONS = {
     "rag_vs_card_rag": ("rag", "card_rag"),
@@ -216,9 +216,9 @@ def main() -> None:
                         help="annotated workbooks (<comparison>_<annotator>.xlsx; key and results in "
                              "<output dir>/human_eval): print and save the results instead of writing the files")
     args = parser.parse_args()
-    config = ExperimentConfig()
-    if args.output_dir:
-        config = dataclasses.replace(config, output_dir=args.output_dir.resolve())
+    # The human evaluation was built on counterspeech_v4 (keys and annotations are there).
+    config = dataclasses.replace(ExperimentConfig(), output_dir=(
+        args.output_dir.resolve() if args.output_dir else PROJECT_ROOT / "data" / "counterspeech_v4"))
     if args.results:
         import json
 

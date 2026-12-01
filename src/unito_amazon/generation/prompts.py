@@ -356,6 +356,71 @@ class GuidelinesCategoryRAGCounterSpeechPrompt(GuidelinesRAGCounterSpeechPrompt)
         return self._build(hateful_message, retrieval_results, category)
 
 
+def guidelines_v5_system_prompt(max_sentences: int, evidence: bool) -> str:
+    """counterspeech_v5: the guidelines on evidence apply only to the prompts with EVIDENCE."""
+    count = NUMBER_WORDS.get(max_sentences, str(max_sentences))
+    on_evidence = ("Challenge the claim, not the person who wrote it. Counter HS with evidence and reliable "
+                   "sources. " if evidence else "")
+    return (f"Given the hateful claim provided in HS, generate a {count} sentence-long counter-speech in "
+            f"English following the guidelines provided in GUIDELINES.\n"
+            f"GUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). {on_evidence}"
+            f"Respond with kindness and respect.\n\n{SHORT_SYSTEM_PROMPT}")
+
+
+def guidelines_v5_task(max_sentences: int) -> str:
+    sentences = f"{max_sentences} sentence" + ("s" if max_sentences > 1 else "")
+    return ("Respond to the hateful message (HS) below by writing a short counter-speech that is respectful, "
+            f"persuasive, self-contained, and suitable for social media (maximum {sentences}).")
+
+
+class GuidelinesV5CounterSpeechPrompt(ShortCounterSpeechPrompt):
+    """counterspeech_v5 zero-shot prompt; JSON output {"counter_speech": ...} as in v4."""
+
+    @property
+    def system_prompt(self) -> str:
+        return guidelines_v5_system_prompt(self.max_sentences, evidence=False)
+
+    def build(self, hateful_message: str) -> str:
+        return (f"{guidelines_v5_task(self.max_sentences)}\n"
+                f"HS: {self._checked_message(hateful_message)}\n"
+                f"### Counter-speech:")
+
+
+class GuidelinesV5RAGCounterSpeechPrompt(GuidelinesRAGCounterSpeechPrompt):
+    """counterspeech_v5 prompt with evidence: numbered items ([1], [2], ...), the same for chunks
+    and cards (evidence_kind is accepted but not stated); the category variant states the EDOS
+    category and its definition once, before the items, as in v4."""
+
+    @property
+    def system_prompt(self) -> str:
+        return guidelines_v5_system_prompt(self.max_sentences, evidence=True)
+
+    def _build(self, hateful_message, retrieval_results, category) -> str:
+        evidence = self._checked_context(retrieval_results)
+        if category is not None:
+            name, definition = (part.strip() for part in category)
+            if not name or not definition:
+                raise ValueError("category name and definition cannot be empty.")
+            evidence = f"Category of gender-based violence: {name}. Definition: {definition}\n\n{evidence}"
+        return (f"EVIDENCE:\n{evidence}\n"
+                f"{guidelines_v5_task(self.max_sentences)} Ground your response in the EVIDENCE above. "
+                f"Avoid explicitly referring to the evidence.\n"
+                f"HS: {self._checked_message(hateful_message)}\n"
+                f"### Counter-speech:")
+
+
+class GuidelinesV5CategoryRAGCounterSpeechPrompt(GuidelinesV5RAGCounterSpeechPrompt):
+    """counterspeech_v5 prompt with evidence and the EDOS category of the message."""
+
+    uses_category = True
+
+    def build(self, hateful_message: str, retrieval_results: list[RetrievalResult],
+              category: tuple[str, str] | None = None) -> str:
+        if category is None:
+            raise ValueError("A category (name, definition) is required.")
+        return self._build(hateful_message, retrieval_results, category)
+
+
 class CategoryRAGCounterSpeechPrompt(RAGCounterSpeechPrompt):
     """RAG prompt that also states the (predicted) category of the statement."""
 

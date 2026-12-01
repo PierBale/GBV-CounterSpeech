@@ -1,6 +1,6 @@
 """Figures of the JudgeLM pairwise results (run from src after the judge stage).
 
-  python counterspeech_experiment_plots.py [--output-dir ../data/counterspeech_v4]
+  python counterspeech_experiment_plots.py [--output-dir ../data/counterspeech_v5]
 
 Writes to <output dir>/figures/ (.pdf and .png), one panel per dataset, both presentation orders
 combined as in judgelm_pairwise.tex; *: sign test p < 0.05 after Holm correction over all the pairs shown.
@@ -220,7 +220,7 @@ def main() -> None:
     from pathlib import Path
 
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--output-dir", type=Path, help="experiment folder (default: data/counterspeech_v4)")
+    parser.add_argument("--output-dir", type=Path, help="experiment folder (default: data/counterspeech_v5)")
     args = parser.parse_args()
     config = ExperimentConfig()
     if args.output_dir:

@@ -1,0 +1,499 @@
+{
+  "created_at": "2026-11-30T16:30:51.450410+00:00",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "provider": "parasail",
+  "strategies": [
+    "rag",
+    "rag_label_query",
+    "card_rag",
+    "card_rag_label"
+  ],
+  "per_dataset": 50,
+  "seed": 42,
+  "messages": [
+    {
+      "id": "sexism2022_english-2732",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-14909",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-17346",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-19272",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-1134",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-8889",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-6874",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-19131",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-11692",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-2113",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-11496",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-9692",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-1839",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-427",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-19888",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-16708",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-10623",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-11296",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-2621",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-7118",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-8908",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-15575",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-16769",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-6846",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-3208",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-10488",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-8503",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-19257",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-9124",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-18481",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-2818",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-5599",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-12580",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-1211",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-14700",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-17991",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-5162",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-19869",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-194",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-17649",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-11626",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-8318",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-10911",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-9684",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-9935",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-12555",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-7938",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-7984",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-13880",
+      "source": "edos"
+    },
+    {
+      "id": "sexism2022_english-7161",
+      "source": "edos"
+    },
+    {
+      "id": "multiconan-4479",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3495",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-2284",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1456",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3486",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1979",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3177",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3202",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1567",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4895",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4000",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-948",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1995",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1256",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3180",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-2279",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4894",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-2070",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1983",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-2471",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3981",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1067",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4493",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4878",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-2782",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3501",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-103",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3287",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1442",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4294",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4993",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1453",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1451",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1988",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3841",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-2569",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4678",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3740",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1448",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4998",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4486",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1228",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1984",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1808",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3736",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-4689",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-3186",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1443",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1239",
+      "source": "multiconan"
+    },
+    {
+      "id": "multiconan-1460",
+      "source": "multiconan"
+    }
+  ],
+  "prompt_style": "guidelines_v5",
+  "label_in_prompt": false,
+  "request_example": {
+    "model": "qwen/qwen3-235b-a22b-2507",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Counter HS with evidence and reliable sources. Respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}"
+      },
+      {
+        "role": "user",
+        "content": "EVIDENCE:\n[1] Section: II.I. Private sphere\n\nThe governments of member States are invited to consider the following measures:\n\nII.I.1. Introduce measures in relation to the conciliation between private and working life, including paid maternity and paternity leave, paid parental leave for women and men, universal access to quality and affordable childcare and other social services, and flexible working arrangements for both women and men. Improve access to services for the care of the elderly and other dependants. Organise campaigns to encourage the equal sharing of household and care responsibilities between women and men.\n\nII.I.2. Promote policies and measures supporting positive parenting which guarantee equal opportunities for children irrespective of their sex, status, abilities or family situation. Positive parenting refers to parental behaviour based on the best interests of the child that is nurturing, free of gender stereotyping, empowering, non-violent and provides recognition and guidance which involves the setting of boundaries to enable the full development of the child.\nII.I.3. Introduce measures and tools enhancing the skills of parents to deal with cybersexism and internet pornography.\n\n16. In addition, CEDAW Article 2.e requires States to undertake “all appropriate measures to eliminate discrimination against women by any person, organisation or enterprise”.\n\nII.I.4. Promote training in recognising and addressing sexism and sexist behaviour as part of professional courses for those dealing with family and interpersonal relationships, for example, social services personnel including maternity welfare and childcare centres.\n\n[2] Section: ROMANIA > WOMEN’S SPECIALIST SERVICES > 2. SHELTERS ACCESSIBLE TO WOMEN\n\nMost women-only shelters can accommodate women with older sons (14 years and above), and some women-only shelters can be accessed by and are accessible to women with uncertain residence permits/undocumented women, refugee women, women with cognitive disabilities, older women (65 years and above), and women with children with disabilities. According to national authorities, all women-only shelters are accessible to all survivors without discrimination, however, in reality this is not always the case.\n\nFunding for women-only shelters comes from the state, donations, international funding and religious institutions. In terms of the entities running women-only shelters, the majority of domestic violence shelters and maternity centres are run by the state, and at least seven shelters are run by faith-based organisations. Some women-only shelters are also run by NGOs and women’s NGOs with a gender-specific and feminist approach. Women-only shelters are located in most regions although state-run shelters located in rural areas do not strictly belong to the local community and usually serve the entire county. There is at\n\n[3] Section: THE REPUBLIC OF CYPRUS > WOMEN’S SPECIALIST SERVICES > 2. SHELTERS ACCESSIBLE TO WOMEN\n\nAll shelters can accommodate women with uncertain residence permits/undocumented women, refugee women, homeless women, older women, transgender women and women with children with disabilities. Most shelters can be accessed by and are accessible to women with physical, sensory and cognitive disabilities, women with substance abuse issues, women with older sons and unaccompanied girls. Since 2023, Sophie's House has been operating by SPAVO following a Ministerial Decision, to support young and underage migrant mothers who have arrived in Cyprus as asylum seekers or survivors of trafficking. At the time of writing, the programme hosts twelve young women and eleven newborns and children. It provides women with a safe space to live, as well as practical support, counselling, accompaniment, childcare, training on parental skills, vocational support, medical services, and legal counselling.\n\n[4] Section: B. Attacking the activists\n\nYoung woman, 21, Myanmar\n\nSeveral girls reported that posting about gender or feminist issues attracted comments, with one saying that they came from lots of different people – both men and women. One 17-year-old from Ecuador who posts about femicide and extreme violence against women reported that she receives lots of “silly comments” from people who are “very closed-minded”.\n\nAnother young woman who runs an Instagram account that helps share women’s experience of abortion says that the reactions are cruel:\n\n> “It breaks my heart because, obviously the stories that we’re telling are a very difficult experience for the woman. And you can read how much suffering she went through with all this. But anyway, these people come, and say things like, ‘You should be ashamed of yourself.’ How can they comment without seeing the suffering?”\nRespond to the hateful message (HS) below by writing a short counter-speech that is respectful, persuasive, self-contained, and suitable for social media (maximum 2 sentences). Ground your response in the EVIDENCE above. Avoid explicitly referring to the evidence.\nHS: fuck. single. mothers. (but don’t actually fuck them, or youll get trapped for 18 years)\n### Counter-speech:"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256,
+    "seed": 42,
+    "provider": {
+      "require_parameters": true,
+      "order": [
+        "parasail"
+      ],
+      "allow_fallbacks": false
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "evidence_source": {
+    "path": "data\\counterspeech_v4\\generations.jsonl",
+    "sha256": "473ea64ebb03cebb0a9a862fcdc1a9cc2ec82dbdc1b344091856a794a780ceb8"
+  },
+  "git": {
+    "commit": "2b134e4733f6195fd87c831506913f7dcb45459d",
+    "dirty_files": [
+      "A  data/counterspeech_v5/openrouter/qwen__qwen3-235b-a22b-2507/generations.jsonl",
+      "A  data/counterspeech_v5/openrouter/qwen__qwen3-235b-a22b-2507/manifest.json",
+      "M  src/counterspeech_experiment.py",
+      "M  src/counterspeech_experiment_plots.py",
+      "M  src/counterspeech_experiment_tables.py",
+      "M  src/counterspeech_human_eval.py",
+      "AM src/counterspeech_openrouter.py",
+      "M  src/run_counterspeech_experiment.sh",
+      "MM src/unito_amazon/counterspeech_experiment/config.py",
+      "MM src/unito_amazon/counterspeech_experiment/generation.py",
+      "MM src/unito_amazon/counterspeech_experiment/tests/test_counterspeech_experiment.py",
+      "M  src/unito_amazon/generation/prompts.py"
+    ]
+  },
+  "key_usage_before": {
+    "checked_at": "2026-11-30T16:30:51.450410+00:00",
+    "usage": 1.392974607,
+    "usage_daily": 0.051853475,
+    "usage_weekly": 0.051853475,
+    "usage_monthly": 1.392974607,
+    "limit": 50,
+    "limit_remaining": 48.607025393,
+    "limit_reset": null
+  },
+  "finished_at": "2026-11-30T16:33:08.393044+00:00",
+  "key_usage_after": {
+    "checked_at": "2026-11-30T16:33:08.382304+00:00",
+    "usage": 1.444041227,
+    "usage_daily": 0.102920095,
+    "usage_weekly": 0.102920095,
+    "usage_monthly": 1.444041227,
+    "limit": 50,
+    "limit_remaining": 48.555958773,
+    "limit_reset": null
+  },
+  "totals": {
+    "records": 400,
+    "status": {
+      "ok": 400
+    },
+    "invalid_json": 11,
+    "finish_reason": {
+      "stop": 400
+    },
+    "providers": {
+      "Parasail": 400
+    },
+    "cost_usd": 0.054428
+  }
+}

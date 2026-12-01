@@ -21,6 +21,8 @@ GOLD_LABEL_STRATEGIES = {"rag_gold_label", "card_rag_gold_label", "hybrid_rag_go
 V3_STRATEGIES = tuple(s for s in STRATEGIES if s != "rag_label_query")
 # counterspeech_v4: no hybrid systems and no gold-label systems (the same 6 systems on both datasets).
 V4_STRATEGIES = tuple(s for s in STRATEGIES if not s.startswith("hybrid_") and s not in GOLD_LABEL_STRATEGIES)
+# counterspeech_v5: as v4 without rag_label (chunks filtered by the label, not reported).
+V5_STRATEGIES = tuple(s for s in V4_STRATEGIES if s != "rag_label")
 
 # Pairs judged by JudgeLM, (A, B) with A shown first in the a_first order: every pair of the
 # first five systems, plus RAG vs card-RAG with the same label (same pool of 15 chunks per
@@ -57,9 +59,11 @@ def pairs_for(source: str, strategies: tuple[str, ...] = STRATEGIES, all_pairs: 
 #     prompt_style "moderator", judge_criteria "facts", strategies V3_STRATEGIES, judge_all_pairs False.
 #   data/counterspeech_v3: sample_size 400, top_k 4, hybrid 2 + 2, prompt_style "short",
 #     judge_criteria "social_media", strategies V3_STRATEGIES, judge_all_pairs False.
+#   data/counterspeech_v4: prompt_style "guidelines", strategies V4_STRATEGIES, label_in_prompt True
+#     (otherwise as v5). v2 and v3 also have label_in_prompt True.
 @dataclass(frozen=True)
 class ExperimentConfig:
-    output_dir: Path = PROJECT_ROOT / "data" / "counterspeech_v4"
+    output_dir: Path = PROJECT_ROOT / "data" / "counterspeech_v5"
 
     # Data: unique hateful messages, sampled per dataset (EDOS: sexist test messages;
     # MultiCONAN: Multitarget-CONAN, Fanton et al. 2021, target WOMEN).
@@ -95,11 +99,15 @@ class ExperimentConfig:
     max_new_tokens: int = 256
     language: str = "English"
     max_sentences: int = 2
-    # "guidelines" (v4): counter-speech guidelines in the system prompt, HS / EVIDENCE / category in
-    # the user prompt (generation/prompts.py, Guidelines*); "short" (v3): the CS generation prompts
-    # of Damo et al. (2025, arXiv:2510.12316, Appendix B); "moderator" (v2): moderator prompt with
-    # rules. All ask for JSON {"counter_speech": ...}.
-    prompt_style: str = "guidelines"
+    # "guidelines_v5" (v5) and "guidelines" (v4): counter-speech guidelines in the system prompt,
+    # HS / EVIDENCE / category in the user prompt (generation/prompts.py, GuidelinesV5*, Guidelines*);
+    # "short" (v3): the CS generation prompts of Damo et al. (2025, arXiv:2510.12316, Appendix B);
+    # "moderator" (v2): moderator prompt with rules. All ask for JSON {"counter_speech": ...}.
+    prompt_style: str = "guidelines_v5"
+    # Whether the *_label strategies also state the EDOS category (with its definition) in the
+    # prompt. False (v5): the label is used only for retrieval (filter, or query of rag_label_query),
+    # and the prompt is the one of the system without label. True: v2-v4.
+    label_in_prompt: bool = False
 
     # Pairwise JudgeLM evaluation, every pair of strategies in both presentation orders.
     judge_model: str = "BAAI/JudgeLM-7B-v1.0"
@@ -113,7 +121,7 @@ class ExperimentConfig:
     judge_all_pairs: bool = True
 
     device: str | None = None
-    strategies: tuple[str, ...] = field(default=V4_STRATEGIES)
+    strategies: tuple[str, ...] = field(default=V5_STRATEGIES)
 
     @property
     def subset_path(self) -> Path:

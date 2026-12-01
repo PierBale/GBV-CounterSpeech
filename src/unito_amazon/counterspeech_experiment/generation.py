@@ -14,6 +14,9 @@ from unito_amazon.generation.prompts import (
     GuidelinesCategoryRAGCounterSpeechPrompt,
     GuidelinesCounterSpeechPrompt,
     GuidelinesRAGCounterSpeechPrompt,
+    GuidelinesV5CategoryRAGCounterSpeechPrompt,
+    GuidelinesV5CounterSpeechPrompt,
+    GuidelinesV5RAGCounterSpeechPrompt,
     RAGCounterSpeechPrompt,
     ShortCategoryRAGCounterSpeechPrompt,
     ShortCounterSpeechPrompt,
@@ -32,6 +35,8 @@ PROMPT_CLASSES = {  # prompt_style -> (no evidence, evidence, evidence + EDOS ca
     "moderator": (CounterSpeechPrompt, RAGCounterSpeechPrompt, CategoryRAGCounterSpeechPrompt),
     "guidelines": (GuidelinesCounterSpeechPrompt, GuidelinesRAGCounterSpeechPrompt,
                    GuidelinesCategoryRAGCounterSpeechPrompt),
+    "guidelines_v5": (GuidelinesV5CounterSpeechPrompt, GuidelinesV5RAGCounterSpeechPrompt,
+                      GuidelinesV5CategoryRAGCounterSpeechPrompt),
 }
 
 
@@ -39,11 +44,13 @@ def build_prompts(config: ExperimentConfig) -> dict:
     """RAG, card-RAG and hybrid RAG share the prompt; only the evidence differs (the "guidelines"
     prompts also say whether it consists of paragraphs, i.e. chunks, or summaries, i.e. cards)."""
     plain, evidence, category = PROMPT_CLASSES[config.prompt_style]
+    if not config.label_in_prompt:  # the label only steers retrieval: same prompt as without label
+        category = evidence
     options = {"language": config.language, "max_sentences": config.max_sentences, "cite_source": False}
     hybrid_k = config.hybrid_cards + config.hybrid_chunks
 
     def with_evidence(prompt_class, kind: str, count: int):
-        extra = {"evidence_kind": kind} if config.prompt_style == "guidelines" else {}
+        extra = {"evidence_kind": kind} if config.prompt_style.startswith("guidelines") else {}
         return prompt_class(**options, evidence_count=count, **extra)
 
     return {
@@ -88,7 +95,7 @@ def plan_requests(config: ExperimentConfig) -> tuple[list[dict], dict]:
                 results = retrieved.get(strategy, [])
                 prompt = prompts[strategy]
                 category = None
-                if strategy in LABEL_FIELD:
+                if strategy in LABEL_FIELD and prompt.uses_category:
                     category = retrievers.definitions[label_code(item[LABEL_FIELD[strategy]])]
                 args = ([results] if prompt.uses_evidence else []) + ([category] if category else [])
                 user_prompt = prompt.build(item["hateful_message"], *args)

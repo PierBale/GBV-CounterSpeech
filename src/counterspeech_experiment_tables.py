@@ -1,8 +1,8 @@
 """LaTeX tables of the counter-speech experiment (run from src after the judge stage).
 
-  python counterspeech_experiment_tables.py [--output-dir ../data/counterspeech_v4]
+  python counterspeech_experiment_tables.py [--output-dir ../data/counterspeech_v5]
 
-Writes to <output dir>/tables/ (default data/counterspeech_v4/tables/):
+Writes to <output dir>/tables/ (default data/counterspeech_v5/tables/):
   judgelm_pairwise.tex        wins/losses/ties per pair and dataset (both orders combined)
   examples_edos.tex           qualitative examples, EDOS (predicted and gold label)
   examples_multiconan.tex     qualitative examples, MultiCONAN (predicted label)
@@ -349,7 +349,7 @@ def main() -> None:
     from pathlib import Path
 
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--output-dir", type=Path, help="experiment folder (default: data/counterspeech_v4)")
+    parser.add_argument("--output-dir", type=Path, help="experiment folder (default: data/counterspeech_v5)")
     args = parser.parse_args()
     config = ExperimentConfig()
     if args.output_dir:
