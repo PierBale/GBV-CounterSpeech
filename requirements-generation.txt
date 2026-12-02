@@ -11,3 +11,4 @@ sentencepiece>=0.2.0
 sentence-transformers>=2.7
 torch>=2.4
 transformers>=5.0
+detoxify>=0.5.2

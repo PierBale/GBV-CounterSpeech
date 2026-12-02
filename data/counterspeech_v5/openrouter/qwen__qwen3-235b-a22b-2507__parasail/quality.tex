@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Reference-free quality metrics of the qwen/qwen3-235b-a22b-2507 counter-speech (EDOS: 50, Multi-Target CONAN: 50 messages). R-1/R-2/R-L: ROUGE F1 (with stemming), BS: BERTScore F1 (bert-base-multilingual-cased), M: METEOR, against one reference counter-narrative per message (Multi-Target CONAN only; --: EDOS has no references); RR: Repetition Rate over the responses of a system (1--4-grams, windows of 1000 tokens, mean of 5 random orders); Div-1/Div-2: distinct uni-/bigrams over the responses; Nov: 1 $-$ highest word-level Jaccard similarity with the Multi-Target CONAN counter-narratives for target WOMEN; T: Detoxify (unbiased); FSc$_{\text{own}}$: entailment (BART-large-MNLI) of each sentence by the best item of the evidence given to the system, mean over sentences. Best value per dataset in bold. + EDOS: the EDOS label predicted by the EDOS classifier steers retrieval (RAG: the category and its definition are added to the query; Card-RAG: retrieval is restricted to the 15 cards of the label); + G: the category and its definition are also stated in the generation prompt.}
+\label{tab:quality-metrics}
+\begin{tabular}{lccccccccccc}
+\toprule
+\textbf{System} & R-1$\uparrow$ & R-2$\uparrow$ & R-L$\uparrow$ & BS$\uparrow$ & M$\uparrow$ & RR$\downarrow$ & Div-1$\uparrow$ & Div-2$\uparrow$ & Nov$\uparrow$ & T$\downarrow$ & FSc$_{\text{own}}\uparrow$ \\
+\midrule
+\multicolumn{12}{l}{\textit{EDOS}} \\
+RAG & -- & -- & -- & -- & -- & 0.088 & 0.317 & 0.755 & \textbf{0.826} & \textbf{0.015} & 0.148 \\
+Card-RAG & -- & -- & -- & -- & -- & 0.081 & 0.302 & 0.763 & 0.815 & 0.031 & 0.102 \\
+RAG + EDOS & -- & -- & -- & -- & -- & 0.073 & 0.294 & 0.750 & 0.821 & 0.031 & 0.110 \\
+Card-RAG + EDOS & -- & -- & -- & -- & -- & \textbf{0.071} & 0.318 & 0.770 & 0.825 & 0.051 & 0.085 \\
+RAG + EDOS + G & -- & -- & -- & -- & -- & 0.101 & 0.383 & 0.783 & 0.809 & 0.030 & 0.079 \\
+Card-RAG + EDOS + G & -- & -- & -- & -- & -- & 0.079 & \textbf{0.393} & \textbf{0.830} & 0.816 & 0.042 & \textbf{0.160} \\
+\midrule
+\multicolumn{12}{l}{\textit{Multi-Target CONAN}} \\
+RAG & 0.198 & 0.026 & 0.129 & 0.675 & 0.174 & \textbf{0.084} & 0.285 & 0.746 & 0.795 & 0.008 & 0.134 \\
+Card-RAG & \textbf{0.200} & 0.020 & 0.130 & 0.674 & \textbf{0.176} & 0.097 & 0.288 & 0.737 & \textbf{0.798} & 0.006 & 0.071 \\
+RAG + EDOS & 0.190 & 0.026 & 0.142 & \textbf{0.678} & 0.170 & 0.131 & 0.259 & 0.687 & 0.789 & 0.009 & 0.151 \\
+Card-RAG + EDOS & 0.193 & 0.016 & 0.126 & 0.672 & 0.168 & 0.095 & 0.272 & 0.707 & 0.790 & 0.007 & 0.080 \\
+RAG + EDOS + G & 0.199 & 0.021 & \textbf{0.144} & 0.674 & 0.176 & 0.110 & \textbf{0.361} & 0.793 & 0.783 & 0.010 & \textbf{0.166} \\
+Card-RAG + EDOS + G & 0.187 & \textbf{0.027} & 0.135 & 0.669 & 0.169 & 0.111 & 0.359 & \textbf{0.807} & 0.793 & \textbf{0.006} & 0.111 \\
+\bottomrule
+\end{tabular}
+\end{table*}

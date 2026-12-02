@@ -9,6 +9,10 @@ Writes to <output dir>/tables/ (default data/counterspeech_v5/tables/):
   examples_edos_label_mismatch.tex  EDOS examples where predicted and gold labels differ
   metrics.tex                 automatic metrics, EDOS and MultiCONAN (after the metrics stage)
   judgelm_order_agreement.tex agreement of JudgeLM with itself across presentation orders
+  quality.tex                 reference-free quality metrics (after the quality stage)
+
+  python counterspeech_experiment_tables.py --quality PATH/quality_summary.json
+writes quality.tex next to that file (e.g. the quality metrics of an OpenRouter model).
 """
 
 import json
@@ -26,6 +30,9 @@ BASE_NAMES = {
     "card_rag_label": "Card-RAG + EDOS",
     "hybrid_rag": "Hybrid RAG (cards + chunks)",
     "hybrid_rag_label": "Hybrid RAG + EDOS",
+    # OpenRouter only: the evidence of rag_label_query / card_rag_label, the category also in the prompt.
+    "rag_label_query_gen": "RAG + EDOS + G",
+    "card_rag_label_gen": "Card-RAG + EDOS + G",
 }
 GOLD_OF = {"rag_gold_label": "rag_label", "card_rag_gold_label": "card_rag_label",
            "hybrid_rag_gold_label": "hybrid_rag_label"}  # gold-label system -> its predicted-label one
@@ -343,6 +350,88 @@ def metrics_table(summary: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+# (field, header, higher is better)
+QUALITY_COLUMNS = (("rouge1", r"R-1$\uparrow$", True), ("rouge2", r"R-2$\uparrow$", True),
+                   ("rougeL", r"R-L$\uparrow$", True), ("bertscore", r"BS$\uparrow$", True),
+                   ("meteor", r"M$\uparrow$", True),
+                   ("repetition_rate", r"RR$\downarrow$", False), ("distinct_1", r"Div-1$\uparrow$", True),
+                   ("distinct_2", r"Div-2$\uparrow$", True), ("novelty", r"Nov$\uparrow$", True),
+                   ("toxicity", r"T$\downarrow$", False), ("fsc_own", r"FSc$_{\text{own}}\uparrow$", True),
+                   ("fsc_shared", r"FSc$_{\text{shared}}\uparrow$", True))
+# Rows: zero-shot, then each RAG system followed by its card counterpart.
+QUALITY_ORDER = ("zero_shot", "rag", "card_rag", "rag_label_query", "card_rag_label",
+                 "rag_label_query_gen", "card_rag_label_gen")
+QUALITY_NOTES = {
+    "rouge1": r"R-1/R-2/R-L: ROUGE F1 (with stemming), BS: BERTScore F1 (bert-base-multilingual-cased), "
+              r"M: METEOR, against one reference counter-narrative per message (Multi-Target CONAN only; --: "
+              r"EDOS has no references)",
+    "repetition_rate": r"RR: Repetition Rate over the responses of a system (1--4-grams, windows of 1000 tokens, "
+                       r"mean of 5 random orders)",
+    "distinct_1": r"Div-1/Div-2: distinct uni-/bigrams over the responses",
+    "novelty": r"Nov: 1 $-$ highest word-level Jaccard similarity with the Multi-Target CONAN counter-narratives "
+               r"for target WOMEN",
+    "toxicity": r"T: Detoxify (unbiased)",
+    "fsc_own": r"FSc$_{\text{own}}$: entailment (BART-large-MNLI) of each sentence by the best item of the "
+               r"evidence given to the system, mean over sentences",
+    "fsc_shared": r"FSc$_{\text{shared}}$: the same against the source paragraphs of the evidence of every "
+                  r"system for that message",
+}
+V5_LABEL_NOTE = (r"+ EDOS: the EDOS label predicted by the EDOS classifier steers retrieval (RAG: the category "
+                 r"and its definition are added to the query; Card-RAG: retrieval is restricted to the 15 cards "
+                 r"of the label); + G: the category and its definition are also stated in the generation prompt.")
+
+
+def quality_table(summary: dict, model: str) -> str:
+    """Reference-free quality metrics (as in FIRE, Nath et al. 2026) per dataset and system; columns
+    without any value (e.g. a Factuality Score version not computed) are left out."""
+    datasets = summary["datasets"]
+    columns = [c for c in QUALITY_COLUMNS
+               if any(row.get(c[0]) is not None for rows in datasets.values() for row in rows.values())]
+    sizes = ", ".join(f"{name}: {max(r['n'] for r in datasets[key].values())}" for key, name in DATASETS
+                      if key in datasets)
+    notes = "; ".join(QUALITY_NOTES[field] for field, _, _ in columns if field in QUALITY_NOTES)
+    lines = [
+        r"\begin{table*}[t]", r"\centering", r"\small",
+        rf"\caption{{Reference-free quality metrics of the {tex(model)} counter-speech ({sizes} messages). "
+        rf"{notes}. Best value per dataset in bold. {V5_LABEL_NOTE}}}",
+        r"\label{tab:quality-metrics}",
+        r"\begin{tabular}{l" + "c" * len(columns) + "}", r"\toprule",
+        r"\textbf{System} & " + " & ".join(header for _, header, _ in columns) + r" \\",
+    ]
+    names = system_names(s for rows in datasets.values() for s in rows)
+    for key, name in DATASETS:
+        if key not in datasets:
+            continue
+        rows = datasets[key]
+        systems = [s for s in QUALITY_ORDER if s in rows] + sorted(set(rows) - set(QUALITY_ORDER))
+        best = {}
+        for field, _, higher in columns:
+            values = [rows[s][field] for s in systems if rows[s].get(field) is not None]
+            best[field] = (max if higher else min)(values) if values else None
+        lines += [r"\midrule", rf"\multicolumn{{{len(columns) + 1}}}{{l}}{{\textit{{{name}}}}} \\"]
+        for system in systems:
+            cells = []
+            for field, _, _ in columns:
+                value = rows[system].get(field)
+                cells.append("--" if value is None else
+                             rf"\textbf{{{value:.3f}}}" if value == best[field] else f"{value:.3f}")
+            lines.append(f"{names.get(system, tex(system))} & " + " & ".join(cells) + r" \\")
+    lines += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
+    return "\n".join(lines) + "\n"
+
+
+def write_quality_table(summary_path) -> None:
+    """quality.tex next to quality_summary.json; the model name from the generations next to it."""
+    summary = json.loads(summary_path.read_text(encoding="utf-8"))
+    generations = summary_path.parent / "generations.jsonl"
+    first = next(iter(read_jsonl(generations)), {}) if generations.exists() else {}
+    model = first.get("generation_model", "generated")
+    model = {"google/gemma-4-E4B-it": "Gemma-4-E4B"}.get(model, model)
+    out = summary_path.parent / "quality.tex"
+    out.write_text(quality_table(summary, model), encoding="utf-8")
+    print(f"Quality table written to {out}")
+
+
 def main() -> None:
     import argparse
     import dataclasses
@@ -350,7 +439,11 @@ def main() -> None:
 
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--output-dir", type=Path, help="experiment folder (default: data/counterspeech_v5)")
+    parser.add_argument("--quality", type=Path, help="quality_summary.json: write only its quality.tex, next to it")
     args = parser.parse_args()
+    if args.quality:
+        write_quality_table(args.quality.resolve())
+        return
     config = ExperimentConfig()
     if args.output_dir:
         config = dataclasses.replace(config, output_dir=args.output_dir.resolve())
@@ -375,6 +468,8 @@ def main() -> None:
         (out / "metrics.tex").write_text(metrics_table(metrics), encoding="utf-8")
     else:
         print("No metrics_summary.json yet: run the metrics stage for the metrics table.")
+    if (config.output_dir / "quality_summary.json").exists():
+        write_quality_table(config.output_dir / "quality_summary.json")
     print(f"Tables written to {out}")
     print(r"Preamble: \usepackage{booktabs,graphicx,tabularx}")
 

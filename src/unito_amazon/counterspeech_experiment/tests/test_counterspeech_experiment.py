@@ -440,3 +440,213 @@ class MetricsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EfficiencyTests(unittest.TestCase):
+    def test_efficiency_records_every_system(self):
+        from unito_amazon.counterspeech_experiment import efficiency
+
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        config = dataclasses.replace(ExperimentConfig(), output_dir=Path(directory.name))  # v5 systems
+        items = [{"id": f"m{i}", "source": "edos" if i < 2 else "multiconan", "split": None, "target": "WOMEN",
+                  "hateful_message": f"message {i}", "reference_counter_speech": None, "gold_edos_label": None,
+                  "predicted_edos_label": "2.1 descriptive attacks", "classifier": {}} for i in range(4)]
+        cards = [card(i, "2.1") for i in range(8)]
+        chunks = [Document(id=f"c{i}", text=f"chunk {i}") for i in range(8)]
+        retrievers = mock.MagicMock()
+        retrievers.cards = cards
+        retrievers.card_retriever = FakeRetriever(cards)
+        retrievers.chunk_retriever = FakeRetriever(chunks)
+        retrievers.definitions = {"2.1": ("descriptive attacks", "definition 2.1")}
+        retrievers.retrieve.return_value = {
+            "rag": [result(d, i) for i, d in enumerate(chunks[:4], start=1)],
+            "rag_label_query": [result(d, i) for i, d in enumerate(chunks[4:], start=1)],
+            "card_rag": [result(d, i) for i, d in enumerate(cards[:4], start=1)],
+            "card_rag_label": [result(d, i) for i, d in enumerate(cards[4:], start=1)]}
+        retrievers.metadata.return_value = {"chunk_count": 8, "card_count": 8}
+
+        class TokenLLM(FakeLLM):
+            model = types.SimpleNamespace(parameters=lambda: [types.SimpleNamespace(numel=lambda: 10)])
+
+            def generate_batch(self, prompts, config):
+                response = super().generate_batch(prompts, config)
+                response.metadata = {"input_tokens": [len(p.split()) for p in prompts], "output_tokens": [5] * len(prompts)}
+                return response
+
+        llm = TokenLLM()
+        with mock.patch.object(efficiency, "build_subset", return_value={"items": items}), \
+                mock.patch.object(efficiency, "attach_predicted_labels", return_value=items), \
+                mock.patch.object(efficiency, "ExperimentRetrievers", return_value=retrievers), \
+                fake_factory(llm):
+            efficiency.run_efficiency(config, per_dataset=2, warmup=2)
+        out = config.output_dir / "efficiency"
+        rows = [json.loads(line) for line in (out / "efficiency.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(len(rows), 4 * 5)
+        self.assertEqual(llm.calls, 4 * 5 + 2)  # every request plus the warm-up
+        by = {(r["id"], r["system"]): r for r in rows}
+        self.assertEqual(by[("m0", "zero_shot")]["retrieval_seconds"], 0.0)
+        self.assertEqual(by[("m0", "rag")]["output_tokens"], 5)
+        self.assertLess(by[("m0", "zero_shot")]["input_tokens"], by[("m0", "rag")]["input_tokens"])
+        # The label query goes to the chunk index; the card systems search the cards.
+        self.assertTrue(any(q.startswith("Category of gender-based violence") for q in retrievers.chunk_retriever.queries))
+        # The two warm-up requests are the first with retrieval (m0: rag, rag_label_query): chunk index.
+        self.assertEqual(len(retrievers.chunk_retriever.queries), 2 + 4 * 2)
+        self.assertEqual(len(retrievers.card_retriever.queries), 4 * 2)
+        summary = json.loads((out / "summary.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(summary), {"zero_shot", "rag", "rag_label_query", "card_rag", "card_rag_label"})
+        self.assertEqual(summary["rag"]["requests"], 4)
+        manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual((manifest["batch_size"], manifest["generator"]["parameters"]), (1, 10))
+
+
+class QualityMetricTests(unittest.TestCase):
+    def test_repetition_rate_by_hand(self):
+        from unito_amazon.counterspeech_experiment.quality import repetition_rate
+
+        # "a b a b": unigrams a, b both repeated (2/2); bigrams ab x2, ba x1 (1/2) -> sqrt(1 * 0.5).
+        self.assertAlmostEqual(repetition_rate(["A, b a b."], seed=0, max_n=2), 0.5 ** 0.5)
+        # Windows of 2 tokens over "a a b c": [a a] (1 repeated / 1 distinct), [b c] (0 / 2) -> 1/3.
+        self.assertAlmostEqual(repetition_rate(["a a b c"], seed=0, window=2, max_n=1), 1 / 3)
+        # Fewer tokens than a window: the whole text is one window.
+        self.assertAlmostEqual(repetition_rate(["a b c"], seed=0, window=10, max_n=1), 0.0)
+
+    def test_distinct_and_novelty(self):
+        from unito_amazon.counterspeech_experiment.quality import distinct_n, novelty_scores
+
+        self.assertAlmostEqual(distinct_n(["a b", "a c"], 1), 3 / 4)
+        self.assertAlmostEqual(distinct_n(["a b", "a b"], 2), 1 / 2)  # bigrams within each response only
+        self.assertEqual(novelty_scores(["The cat sat.", "the cat sat"], ["the CAT!", "dog"]), [1 - 2 / 3, 1.0])
+
+    def test_factuality_and_premises(self):
+        from unito_amazon.counterspeech_experiment.quality import factuality, premises_of, sentences
+
+        self.assertEqual(sentences("First one. Second? Third"), ["First one.", "Second?", "Third"])
+        scores = {("p1", "A."): 0.9, ("p2", "A."): 0.2, ("p1", "B."): 0.1, ("p2", "B."): 0.5}
+        self.assertAlmostEqual(factuality("A. B.", ["p1", "p2"], scores), (0.9 + 0.5) / 2)
+        self.assertIsNone(factuality("A.", [], scores))
+        chunk = lambda cid, text: {"text": text, "metadata": {"chunk_id": cid}}
+        records = [{"id": "m0", "generation_strategy": "rag", "evidence": [chunk("c1", "P1"), chunk("c2", "P2")]},
+                   {"id": "m0", "generation_strategy": "card_rag", "evidence": [chunk("c2", "card from P2"),
+                                                                                chunk("c3", "card from P3")]},
+                   {"id": "m0", "generation_strategy": "zero_shot", "evidence": []}]
+        own, shared = premises_of(records, {"c1": "P1", "c2": "P2", "c3": "P3"})
+        self.assertEqual(own[("m0", "card_rag")], ["card from P2", "card from P3"])
+        self.assertEqual(own[("m0", "zero_shot")], [])
+        self.assertEqual(shared["m0"], ["P1", "P2", "P3"])  # source paragraphs, the same for every system
+
+    def test_run_quality(self):
+        from unito_amazon.counterspeech_experiment import quality
+
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        path = Path(directory.name) / "generations.jsonl"
+        ev = lambda cid, text: {"id": cid, "text": text, "metadata": {"chunk_id": cid}}
+        rows = [{"id": "m0", "source": "edos", "generation_strategy": s, "status": status,
+                 "generated_counter_speech": text, "evidence": evidence}
+                for s, status, text, evidence in (
+                    ("zero_shot", "ok", "Women are equal. Respect matters.", []),
+                    ("rag", "ok", "Women are equal.", [ev("c1", "P1")]),
+                    ("card_rag", "moderated", "", [ev("c2", "card")]))]
+        path.write_text("\n".join(json.dumps(r) for r in rows), encoding="utf-8")
+
+        class FakeScorer:
+            def __init__(self, **kwargs):
+                pass
+
+            def score(self, pairs):
+                return {pair: 0.8 if pair[0] == "P1" else 0.3 for pair in pairs}
+
+        with mock.patch.object(quality, "chunk_documents", return_value=[Document(id="c1", text="P1"),
+                                                                         Document(id="c2", text="P2")]), \
+                mock.patch.object(quality, "multiconan_references", return_value={"hs": ["Women are equal."]}), \
+                mock.patch.object(quality, "toxicity_scores", side_effect=lambda texts, device: [0.01] * len(texts)), \
+                mock.patch.object(quality, "EntailmentScorer", FakeScorer):
+            quality.run_quality(ExperimentConfig(), path)
+        summary = json.loads((path.parent / "quality_summary.json").read_text(encoding="utf-8"))["datasets"]["edos"]
+        self.assertEqual(set(summary), {"zero_shot", "rag"})  # the moderated request is left out
+        self.assertIsNone(summary["zero_shot"]["fsc_own"])
+        self.assertEqual(summary["zero_shot"]["fsc_shared"], 0.8)  # shared premises: P1 only (ok records)
+        self.assertEqual(summary["rag"]["fsc_own"], 0.8)
+        self.assertEqual(summary["rag"]["novelty"], 0.0)  # identical to a corpus text
+        self.assertEqual(summary["rag"]["toxicity"], 0.01)
+
+    def test_run_quality_own_fsc_only(self):
+        from unito_amazon.counterspeech_experiment import quality
+
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        path = Path(directory.name) / "generations.jsonl"
+        path.write_text(json.dumps({"id": "m0", "source": "edos", "generation_strategy": "rag",
+                                    "generated_counter_speech": "Women are equal.",
+                                    "evidence": [{"id": "c1", "text": "P1", "metadata": {"chunk_id": "c1"}}]}),
+                        encoding="utf-8")
+        seen = []
+
+        class FakeScorer:
+            def __init__(self, **kwargs):
+                pass
+
+            def score(self, pairs):
+                seen.extend(pairs)
+                return {pair: 0.5 for pair in pairs}
+
+        with mock.patch.object(quality, "chunk_documents", return_value=[Document(id="c1", text="P1 with titles")]), \
+                mock.patch.object(quality, "multiconan_references", return_value={"hs": ["x"]}), \
+                mock.patch.object(quality, "toxicity_scores", side_effect=lambda texts, device: [0.0] * len(texts)), \
+                mock.patch.object(quality, "EntailmentScorer", FakeScorer):
+            quality.run_quality(ExperimentConfig(), path, fsc=("own",))
+        self.assertEqual(seen, [("P1", "Women are equal.")])  # no shared paragraph scored
+        summary = json.loads((path.parent / "quality_summary.json").read_text(encoding="utf-8"))
+        self.assertEqual(summary["datasets"]["edos"]["rag"]["fsc_own"], 0.5)
+        self.assertIsNone(summary["datasets"]["edos"]["rag"]["fsc_shared"])
+        self.assertEqual(summary["settings"]["fsc_versions"], ["own"])
+
+    def test_run_quality_reference_metrics_and_table(self):
+        import counterspeech_experiment_tables as tables
+        from unito_amazon.counterspeech_experiment import quality
+
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        path = Path(directory.name) / "generations.jsonl"
+        rows = [{"id": f"{src}-{i}", "source": src, "generation_strategy": system, "hateful_message": f"hs {i} ",
+                 "generated_counter_speech": "Women are equal.", "generation_model": "qwen/qwen3",
+                 "evidence": [{"id": "c1", "text": "P1", "metadata": {"chunk_id": "c1"}}]}
+                for src in ("edos", "multiconan") for system in ("rag", "card_rag") for i in range(2)]
+        path.write_text("\n".join(json.dumps(r) for r in rows), encoding="utf-8")
+        calls = []
+
+        def fake_reference_scores(predictions, references, device, loaded):
+            calls.append(references)
+            return {"per_response": [{"rouge1": 0.5, "rouge2": 0.2, "rougeL": 0.4, "bertscore": 0.8}] * len(predictions),
+                    "meteor": 0.3}
+
+        class FakeScorer:
+            def __init__(self, **kwargs):
+                pass
+
+            def score(self, pairs):
+                return {pair: 0.5 for pair in pairs}
+
+        with mock.patch.object(quality, "chunk_documents", return_value=[Document(id="c1", text="P1")]), \
+                mock.patch.object(quality, "multiconan_references",
+                                  return_value={"hs 0": ["ref 0"], "hs 1": ["ref 1a", "ref 1b"]}), \
+                mock.patch.object(quality, "toxicity_scores", side_effect=lambda texts, device: [0.0] * len(texts)), \
+                mock.patch.object(quality, "EntailmentScorer", FakeScorer), \
+                mock.patch.object(quality, "reference_scores", side_effect=fake_reference_scores):
+            quality.run_quality(ExperimentConfig(), path, fsc=("own",))
+        self.assertEqual(len(calls), 2)  # Multi-Target CONAN only, once per system
+        self.assertEqual(calls[0], calls[1])  # the same references for every system
+        self.assertEqual(calls[0][0], "ref 0")
+        summary = json.loads((path.parent / "quality_summary.json").read_text(encoding="utf-8"))["datasets"]
+        self.assertEqual((summary["multiconan"]["rag"]["rouge2"], summary["multiconan"]["rag"]["meteor"]), (0.2, 0.3))
+        self.assertIsNone(summary["edos"]["rag"]["rouge1"])
+        records = [json.loads(line) for line in (path.parent / "quality_records.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual({r["bertscore"] for r in records if r["source"] == "multiconan"}, {0.8})
+        tables.write_quality_table(path.parent / "quality_summary.json")
+        table = (path.parent / "quality.tex").read_text(encoding="utf-8")
+        self.assertIn("qwen/qwen3", table)
+        self.assertIn(r"R-1$\uparrow$", table)
+        self.assertNotIn("shared", table.split(r"\toprule")[1])  # FSc shared not computed: no column
+        self.assertIn(r"RAG & -- & -- & -- & -- & --", table)  # EDOS: no references
+        self.assertIn(r"Card-RAG & \textbf{0.500}", table)

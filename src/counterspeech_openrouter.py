@@ -153,22 +153,25 @@ def request_body(model: str, provider: str | None, job: dict, config: Experiment
             "provider": routing, "usage": {"include": True}}
 
 
-def complete(api_key: str, body: dict) -> tuple[str, dict]:
-    """("ok", response) or ("moderated", error); retries rate limits and provider failures."""
+def complete(api_key: str, body: dict) -> tuple[str, dict, float | None]:
+    """("ok", response) or ("moderated", error), with the wall-clock seconds of the answered request
+    (client side, network included; failed attempts excluded); retries rate limits and provider failures."""
     last = None
     for attempt in range(ATTEMPTS):
         try:
+            start = time.perf_counter()
             response = requests.post(f"{BASE_URL}/chat/completions", json=body, headers=headers(api_key),
                                      timeout=180)
+            seconds = time.perf_counter() - start
         except requests.RequestException as error:
             last = repr(error)
         else:
             if response.status_code == 403:  # input flagged by the provider's moderation
-                return "moderated", {"error": response.text[:2000]}
+                return "moderated", {"error": response.text[:2000]}, seconds
             if response.status_code == 200:
                 data = response.json()
                 if data.get("choices"):
-                    return "ok", data
+                    return "ok", data, seconds
                 last = f"200 without choices: {str(data)[:300]}"  # error reported inside the body
             elif response.status_code in TRANSIENT_STATUSES:
                 last = f"HTTP {response.status_code}: {response.text[:300]}"
@@ -180,7 +183,7 @@ def complete(api_key: str, body: dict) -> tuple[str, dict]:
 
 def generate(api_key: str, model: str, provider: str | None, job: dict, config: ExperimentConfig) -> dict:
     body = request_body(model, provider, job, config)
-    status, data = complete(api_key, body)
+    status, data, seconds = complete(api_key, body)
     choice = data["choices"][0] if status == "ok" else {}
     raw = (choice.get("message") or {}).get("content") if status == "ok" else None
     text, valid = parse_counter_narrative(raw) if raw else ("", False)
@@ -192,7 +195,7 @@ def generate(api_key: str, model: str, provider: str | None, job: dict, config: 
             "system_prompt": job["system_prompt"], "prompt": job["prompt"],
             "status": status, "error": data.get("error") if status != "ok" else None,
             "provider": data.get("provider"), "finish_reason": choice.get("finish_reason"),
-            "usage": data.get("usage"), "openrouter_id": data.get("id"),
+            "usage": data.get("usage"), "latency_seconds": seconds, "openrouter_id": data.get("id"),
             "request": {key: value for key, value in body.items() if key != "messages"},
             "generated_at": now()}
 

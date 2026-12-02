@@ -76,13 +76,19 @@ LABEL_FIELD = {"rag_label": "predicted_edos_label", "rag_label_query": "predicte
                "hybrid_rag_gold_label": "gold_edos_label"}
 
 
-def plan_requests(config: ExperimentConfig) -> tuple[list[dict], dict]:
-    """Retrieve evidence for every message and build every prompt (embedding model only)."""
-    items = attach_predicted_labels(load_or_create_subset(config), config)
+def plan_requests(config: ExperimentConfig, items: list[dict] | None = None,
+                  retrievers: ExperimentRetrievers | None = None) -> tuple[list[dict], dict]:
+    """Retrieve evidence for every message and build every prompt (embedding model only).
+    Default: the messages of the experiment subset and retrievers loaded and closed here."""
+    if items is None:
+        items = attach_predicted_labels(load_or_create_subset(config), config)
     prompts = build_prompts(config)
-    retrievers = ExperimentRetrievers(config)
+    own_retrievers = retrievers is None
+    if own_retrievers:
+        retrievers = ExperimentRetrievers(config)
     try:
-        retrievers.load()
+        if own_retrievers:
+            retrievers.load()
         requests = []
         for position, item in enumerate(items, start=1):
             strategies = strategies_for(item["source"], config.strategies)
@@ -111,7 +117,8 @@ def plan_requests(config: ExperimentConfig) -> tuple[list[dict], dict]:
                 print(f"Retrieval: {position}/{len(items)} messages")
         return requests, retrievers.metadata()
     finally:
-        retrievers.close()
+        if own_retrievers:
+            retrievers.close()
 
 
 def evidence_records(results) -> list[dict]:
@@ -177,7 +184,9 @@ def run_generation(config: ExperimentConfig) -> None:
                 batch = todo[start:start + config.generation_batch_size]
                 llm_config = LLMGenerationConfig(**generation_config, system_prompt=batch[0]["system_prompt"])
                 response = llm.generate_batch([request["prompt"] for request in batch], config=llm_config)
-                for request, raw in zip(batch, response.texts, strict=True):
+                tokens_in = response.metadata.get("input_tokens") or [None] * len(batch)
+                tokens_out = response.metadata.get("output_tokens") or [None] * len(batch)
+                for request, raw, n_in, n_out in zip(batch, response.texts, tokens_in, tokens_out, strict=True):
                     text, valid = parse_counter_narrative(raw)
                     item = request["item"]
                     append_jsonl(config.generations_path, {
@@ -196,6 +205,8 @@ def run_generation(config: ExperimentConfig) -> None:
                         "context_length": measure_context(request["prompt"], len(request["results"]),
                                                           tokenizer, config.generator_model, request["context"]),
                         "generation_config": generation_config,
+                        # Tokens of this request (chat template included; no padding).
+                        "usage": {"input_tokens": n_in, "output_tokens": n_out},
                         "generated_at": datetime.now(timezone.utc).isoformat(),
                     })
                 print(f"[{strategy}] {min(start + len(batch), len(todo))}/{len(todo)} generated")

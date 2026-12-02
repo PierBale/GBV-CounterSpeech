@@ -12,6 +12,9 @@
 # Only some stages (default: all, in this order):
 #   STAGES="generate judge" sbatch run_counterspeech_experiment.sh
 #   STAGES="metrics" sbatch run_counterspeech_experiment.sh   # MultiCONAN reference-based metrics
+#   STAGES="quality" sbatch run_counterspeech_experiment.sh     # RR, distinct-n, novelty, toxicity, FSc
+#   STAGES="efficiency" sbatch run_counterspeech_experiment.sh  # latency, tokens, GPU memory per system
+#     (batch 1, 25 messages per dataset; not in the default stages, rerunning overwrites efficiency/)
 # Every stage resumes: finished outputs are reused, not recomputed.
 
 source ~/mambaforge/etc/profile.d/conda.sh
@@ -61,7 +64,7 @@ for stage in $STAGES; do
           bash "$PROJECT_DIR/EDOS Classifier/run_official_task_c.sh"
       fi
       ;;
-    sample|generate|judge|metrics)
+    sample|generate|judge|metrics|efficiency|quality)
       (cd "$SRC_DIR" && python counterspeech_experiment.py "$stage" --output-dir "$OUTPUT_DIR")
       ;;
     *)

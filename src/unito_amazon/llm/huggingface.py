@@ -136,6 +136,16 @@ class HuggingFaceLLM(BaseLLM):
             for i in range(len(prompts))
         ]
 
+        # Token counts per prompt: input without padding; output up to and including the first
+        # end/pad token (the rest of the row is padding added for the longer answers of the batch).
+        stop_ids = {generation_kwargs["pad_token_id"]}
+        eos = generation_kwargs["eos_token_id"]
+        stop_ids.update(eos if isinstance(eos, (list, tuple)) else [eos])
+        output_tokens = []
+        for row in outputs[:, input_length:].tolist():
+            ends = [position for position, token in enumerate(row) if token in stop_ids]
+            output_tokens.append(ends[0] + 1 if ends else len(row))
+
         return BatchLLMResponse(
             texts=texts,
             model_name=self.model_name,
@@ -143,6 +153,8 @@ class HuggingFaceLLM(BaseLLM):
             metadata={
                 "generation_config": config.model_dump(),
                 "formatted_prompts": formatted_prompts,
+                "input_tokens": inputs["attention_mask"].sum(dim=1).tolist(),
+                "output_tokens": output_tokens,
             },
         )
 
