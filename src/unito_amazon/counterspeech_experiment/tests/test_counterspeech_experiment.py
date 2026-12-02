@@ -202,6 +202,17 @@ class GenerationAndJudgeTests(unittest.TestCase):
             self.assertIsNone(by_strategy[strategy]["category_in_prompt"])
             self.assertEqual(by_strategy[strategy]["edos_label_used"], "2.1 descriptive attacks")
         self.assertEqual([e["id"] for e in by_strategy["rag_label_query"]["evidence"]], [f"c{i}" for i in range(16, 20)])
+        # With the label in the prompt (OpenRouter + EDOS generation systems): a "GBV:" line after HS.
+        prompt = generation.build_prompts(dataclasses.replace(config, label_in_prompt=True))["card_rag_label"]
+        results = [RetrievalResult(document=Document(id=f"e{i}", text=f"evidence {i}"), score=1.0, rank=i,
+                                   retriever_name="test") for i in range(1, 5)]
+        self.assertEqual(prompt.system_prompt, with_evidence)
+        self.assertEqual(
+            prompt.build("message 0", results, ("descriptive attacks", "definition 2.1")),
+            "EVIDENCE:\n[1] evidence 1\n\n[2] evidence 2\n\n[3] evidence 3\n\n[4] evidence 4\n"
+            f"{task} Ground your response in the EVIDENCE above and take into account the gender-based violence "
+            "category of the HS described in GBV. Avoid explicitly referring to the evidence or naming the category.\n"
+            "HS: message 0\nGBV: descriptive attacks: definition 2.1\n### Counter-speech:")
 
     def test_v4_guidelines_prompts_without_hybrid(self):
         config = dataclasses.replace(ExperimentConfig(), output_dir=Path(self.directory.name) / "v4",

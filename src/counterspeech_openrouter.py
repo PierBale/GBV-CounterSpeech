@@ -8,6 +8,11 @@ the API key OPENROUTER_API in the project .env or in the environment:
            --strategies rag rag_label_query card_rag card_rag_label  --evidence-from PATH  --workers 8
            --limit N (only the first N pending requests, printed in full: a quick test)
            --provider parasail (one OpenRouter provider for every request, no fallback; "any": routing)
+  python counterspeech_openrouter.py --per-dataset 25 --strategies rag_label_query_gen card_rag_label_gen
+
+Systems + EDOS in generation (LABEL_IN_PROMPT, only here): the evidence of rag_label_query /
+card_rag_label (the EDOS label steers retrieval) and the prompt with the EDOS category of the message
+(name and definition, "GBV:" line), for the comparison of RAG vs Card-RAG when both also state it.
 
 Messages: --per-dataset messages drawn at random (seed of the experiment, 42) from the whole pool of
 each dataset (EDOS: sexist test messages, 970; Multi-Target CONAN: target WOMEN, 560). With the same
@@ -58,8 +63,10 @@ DEFAULT_STRATEGIES = ("rag", "rag_label_query", "card_rag", "card_rag_label")
 DEFAULT_PROVIDER = "parasail"
 # Copied from the record of the evidence source (same message).
 ITEM_FIELDS = ("id", "source", "split", "target", "edos_label", "predicted_edos_label", "classifier",
-               "hateful_message", "reference_counter_speech", "category_in_prompt", "edos_label_used",
-               "edos_label_used_kind", "evidence")
+               "hateful_message", "reference_counter_speech", "edos_label_used", "edos_label_used_kind",
+               "evidence")
+# System -> system whose evidence it uses, with the EDOS category also stated in the prompt.
+LABEL_IN_PROMPT = {"rag_label_query_gen": "rag_label_query", "card_rag_label_gen": "card_rag_label"}
 ATTEMPTS = 8
 
 
@@ -90,7 +97,8 @@ def save_json(path: Path, value: dict, attempts: int = 10) -> None:
 def plan(config: ExperimentConfig, per_dataset: int, strategies, evidence_path: Path) -> tuple[list, list]:
     """The sampled messages, and one job (evidence record, system prompt, prompt) per message and system."""
     sample = build_subset(dataclasses.replace(config, sample_size=per_dataset))["items"]
-    wanted = {(item["id"], strategy) for item in sample for strategy in strategies}
+    evidence_of = {strategy: LABEL_IN_PROMPT.get(strategy, strategy) for strategy in strategies}
+    wanted = {(item["id"], evidence_of[strategy]) for item in sample for strategy in strategies}
     sources = {}
     for record in read_jsonl(evidence_path):
         key = (record["id"], record["generation_strategy"])
@@ -102,27 +110,33 @@ def plan(config: ExperimentConfig, per_dataset: int, strategies, evidence_path: 
                          f"(e.g. {missing[0]}): run the generate stage on the server first, or pass "
                          f"--evidence-from with the generations of a run with the same retrieval settings.")
     prompts = build_prompts(config)
+    label_prompts = build_prompts(dataclasses.replace(config, label_in_prompt=True))
     jobs, same_prompts = [], 0
     for item in sample:
         for strategy in strategies:
-            source, prompt = sources[(item["id"], strategy)], prompts[strategy]
+            base = evidence_of[strategy]
+            source = sources[(item["id"], base)]
+            prompt = label_prompts[base] if strategy in LABEL_IN_PROMPT else prompts[strategy]
+            if strategy in LABEL_IN_PROMPT and not prompt.uses_category:
+                raise ValueError(f"{strategy}: prompt style {config.prompt_style} has no category variant.")
             if source["hateful_message"] != item["hateful_message"]:
                 raise ValueError(f"{item['id']}: the hateful message differs in {evidence_path}.")
             results = [RetrievalResult(document=Document(id=e["id"], text=e["text"], metadata=e["metadata"]),
                                        score=e["score"], rank=e["rank"], retriever_name="recorded")
                        for e in source["evidence"]]
-            args = [results]
+            args, category = [results], None
             if prompt.uses_category:
                 if not source["category_in_prompt"]:
                     raise ValueError(f"{item['id']}, {strategy}: no EDOS category in {evidence_path}.")
-                args.append(tuple(source["category_in_prompt"]))
+                category = list(source["category_in_prompt"])
+                args.append(tuple(category))
             text = prompt.build(item["hateful_message"], *args)
             if source["system_prompt"] == prompt.system_prompt:
                 if source["prompt"] != text:
                     raise ValueError(f"{item['id']}, {strategy}: prompt differs from the one in {evidence_path}.")
                 same_prompts += 1
-            jobs.append({"source": source, "strategy": strategy, "system_prompt": prompt.system_prompt,
-                         "prompt": text})
+            jobs.append({"source": source, "strategy": strategy, "evidence_strategy": base,
+                         "category": category, "system_prompt": prompt.system_prompt, "prompt": text})
     print(f"Prompts identical to those of {evidence_path.name}: {same_prompts}/{len(jobs)} "
           f"(0 when that run used other prompts).")
     return sample, jobs
@@ -172,6 +186,7 @@ def generate(api_key: str, model: str, provider: str | None, job: dict, config: 
     text, valid = parse_counter_narrative(raw) if raw else ("", False)
     source = job["source"]
     return {**{field: source[field] for field in ITEM_FIELDS},
+            "category_in_prompt": job["category"], "evidence_strategy": job["evidence_strategy"],
             "generation_strategy": job["strategy"], "generation_model": model,
             "generated_counter_speech": text, "response_format_valid": valid, "raw_response": raw,
             "system_prompt": job["system_prompt"], "prompt": job["prompt"],
@@ -241,7 +256,12 @@ def main() -> None:
         "git": git_state(PROJECT_ROOT), "key_usage_before": usage_before,
     }
     out.mkdir(parents=True, exist_ok=True)
-    save_json(out / "manifest.json", manifest)
+    # One entry per run in "runs" (a manifest of a single run, as written before, becomes the first).
+    manifest_path = out / "manifest.json"
+    previous = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+    runs = previous.get("runs", [previous] if previous else [])
+    runs.append(manifest)
+    save_json(manifest_path, {"runs": runs})
 
     lock = threading.Lock()
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -263,9 +283,9 @@ def main() -> None:
 
     usage_after = key_usage(api_key)
     print_key_usage("Key usage after", usage_after)
-    manifest.update({"finished_at": now(), "key_usage_after": usage_after, "totals": totals(generations)})
-    save_json(out / "manifest.json", manifest)
-    print(f"Totals: {manifest['totals']}")
+    manifest.update({"finished_at": now(), "key_usage_after": usage_after})
+    save_json(manifest_path, {"runs": runs, "totals": totals(generations)})
+    print(f"Totals: {totals(generations)}")
     print(f"Generations written to {generations}")
 
 

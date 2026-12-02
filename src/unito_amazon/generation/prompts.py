@@ -389,7 +389,7 @@ class GuidelinesV5CounterSpeechPrompt(ShortCounterSpeechPrompt):
 class GuidelinesV5RAGCounterSpeechPrompt(GuidelinesRAGCounterSpeechPrompt):
     """counterspeech_v5 prompt with evidence: numbered items ([1], [2], ...), the same for chunks
     and cards (evidence_kind is accepted but not stated); the category variant states the EDOS
-    category and its definition once, before the items, as in v4."""
+    category (name without number) and its definition after the message, in a "GBV:" line."""
 
     @property
     def system_prompt(self) -> str:
@@ -397,15 +397,23 @@ class GuidelinesV5RAGCounterSpeechPrompt(GuidelinesRAGCounterSpeechPrompt):
 
     def _build(self, hateful_message, retrieval_results, category) -> str:
         evidence = self._checked_context(retrieval_results)
-        if category is not None:
+        task = guidelines_v5_task(self.max_sentences)
+        if category is None:
+            instructions = (f"{task} Ground your response in the EVIDENCE above. "
+                            f"Avoid explicitly referring to the evidence.")
+            gbv = ""
+        else:
             name, definition = (part.strip() for part in category)
             if not name or not definition:
                 raise ValueError("category name and definition cannot be empty.")
-            evidence = f"Category of gender-based violence: {name}. Definition: {definition}\n\n{evidence}"
+            instructions = (f"{task} Ground your response in the EVIDENCE above and take into account the "
+                            f"gender-based violence category of the HS described in GBV. "
+                            f"Avoid explicitly referring to the evidence or naming the category.")
+            gbv = f"GBV: {name}: {definition}\n"
         return (f"EVIDENCE:\n{evidence}\n"
-                f"{guidelines_v5_task(self.max_sentences)} Ground your response in the EVIDENCE above. "
-                f"Avoid explicitly referring to the evidence.\n"
+                f"{instructions}\n"
                 f"HS: {self._checked_message(hateful_message)}\n"
+                f"{gbv}"
                 f"### Counter-speech:")
 
 
