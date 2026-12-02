@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-02T15:58:45.810651+00:00",
+  "settings": {
+    "chunks": {
+      "corpus": "chunks",
+      "pool": "all",
+      "query": "message"
+    },
+    "card_chunks": {
+      "corpus": "chunks",
+      "pool": "cards",
+      "query": "message"
+    },
+    "cards": {
+      "corpus": "cards",
+      "pool": "all",
+      "query": "message"
+    },
+    "chunks_label_query": {
+      "corpus": "chunks",
+      "pool": "all",
+      "query": "label_query"
+    },
+    "card_chunks_label": {
+      "corpus": "chunks",
+      "pool": "label",
+      "query": "message"
+    },
+    "cards_label": {
+      "corpus": "cards",
+      "pool": "label",
+      "query": "message"
+    }
+  },
+  "gold_label_settings_on_edos": false,
+  "retrievers": {
+    "qwen3": {
+      "model": "Qwen/Qwen3-Embedding-8B",
+      "query_instruction": "Given a hateful message, retrieve evidence useful for writing a factual counter-speech that directly challenges its harmful idea.",
+      "indexes": [
+        "chunks_qwen3-embedding-8b.faiss",
+        "cards_evidence_qwen3-embedding-8b.faiss"
+      ]
+    },
+    "bge_m3": {
+      "model": "BAAI/bge-m3",
+      "query_instruction": null,
+      "indexes": [
+        "chunks_bge-m3.faiss",
+        "cards_evidence_bge-m3.faiss"
+      ]
+    }
+  },
+  "similarity": "cosine (normalized embeddings, FAISS IndexFlatIP, exact search)",
+  "pools": "whole corpus ranked, then restricted to the pool of the setting",
+  "index_dir": "/beegfs/home/moliveri/unito-projects/GBV-CounterSpeech/data/counterspeech_v5/indexes",
+  "k_max": 10,
+  "pool_sizes": {
+    "chunks": [
+      3493
+    ],
+    "card_chunks": [
+      82
+    ],
+    "cards": [
+      165
+    ],
+    "chunks_label_query": [
+      3493
+    ],
+    "card_chunks_label": [
+      15
+    ],
+    "cards_label": [
+      15
+    ]
+  },
+  "messages": {
+    "edos/dev": 100,
+    "edos/test": 100,
+    "multiconan/dev": 100,
+    "multiconan/test": 100
+  },
+  "chunks_path": "/beegfs/home/moliveri/unito-projects/GBV-CounterSpeech/data/card_creation_comparison_edos_v2_words_clean_v4_20261104/chunks.jsonl",
+  "chunks_sha256": "d453ba228322349ab7812221b6b1ac00ee6db9baefa8ae211ea9a3cef1f1ab55",
+  "cards_path": "/beegfs/home/moliveri/unito-projects/GBV-CounterSpeech/data/card_creation_comparison_edos_v2_words_clean_v4_20261104/generation/gpt-6.1-sol__qwen3-embedding-8b__qwen3-reranker-8b__top15__prompt-v4/cards.jsonl",
+  "cards_sha256": "f40c7c78e1afa9b945168750e691de918a4f568fa91ae3d77b90457bb0c7268d",
+  "config": {
+    "output_dir": "/beegfs/home/moliveri/unito-projects/GBV-CounterSpeech/data/context_relevance",
+    "datasets": [
+      "edos",
+      "multiconan"
+    ],
+    "splits": [
+      "dev",
+      "test"
+    ],
+    "messages_per_split": 100,
+    "gold": false,
+    "retrievers": [
+      "qwen3",
+      "bge_m3"
+    ],
+    "k_max": 10,
+    "eval_k": 5,
+    "judge_model": "anthropic/claude-haiku-5.5",
+    "judge_provider": "anthropic",
+    "judge_temperature": null,
+    "judge_seed": null,
+    "judge_reasoning_effort": "low",
+    "judge_workers": 8,
+    "judge_max_retries": 5,
+    "judges": 1
+  },
+  "rankings": 4800,
+  "passages": 1163
+}

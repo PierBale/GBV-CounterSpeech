@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Context relevance of the retrieved passages (test split; judge: anthropic/claude-haiku-5.5, custom ContextRelevance prompts of RAGAS, one rating per passage). CR@k: mean RAGAS score (0--1) of the top-$k$ passages; nDCG@k: graded relevance = judge rating (0--2), judgments pooled per message. Chunks (all): paragraphs of the whole document base; Chunks (cards): only the paragraphs the cards were made from; Cards: the evidence of the cards. + EDOS query: the EDOS category predicted by the classifier and its definition are added to the query; + EDOS filter: only the cards of the predicted category (or their paragraphs). Retrievers: exact cosine search with Qwen3-Embedding-8B or BGE-M3, no reranking. Best value per dataset in bold.}
+\label{tab:context-relevance}
+\begin{tabular}{llcccccc}
+\toprule
+\textbf{Setting} & \textbf{Retriever} & CR@1 & CR@3 & CR@5 & nDCG@1 & nDCG@3 & nDCG@5 \\
+\midrule
+\multicolumn{8}{l}{\textit{EDOS}} \\
+Chunks (all) & Qwen3-Embedding-8B & 0.550 & 0.500 & 0.488 & 0.620 & 0.618 & 0.643 \\
+Chunks (all) & BGE-M3 & 0.420 & 0.407 & 0.392 & 0.490 & 0.494 & 0.508 \\
+Cards & Qwen3-Embedding-8B & 0.580 & \textbf{0.593} & \textbf{0.594} & 0.660 & \textbf{0.719} & \textbf{0.768} \\
+Cards & BGE-M3 & 0.580 & 0.557 & 0.576 & 0.660 & 0.686 & 0.743 \\
+Chunks (all) + EDOS query & Qwen3-Embedding-8B & 0.530 & 0.527 & 0.522 & 0.610 & 0.651 & 0.689 \\
+Chunks (all) + EDOS query & BGE-M3 & 0.470 & 0.483 & 0.480 & 0.550 & 0.607 & 0.642 \\
+Cards + EDOS filter & Qwen3-Embedding-8B & \textbf{0.590} & 0.573 & 0.560 & \textbf{0.680} & 0.711 & 0.748 \\
+Cards + EDOS filter & BGE-M3 & 0.570 & 0.577 & 0.554 & 0.660 & 0.709 & 0.738 \\
+\midrule
+\multicolumn{8}{l}{\textit{Multi-Target CONAN}} \\
+Chunks (all) & Qwen3-Embedding-8B & 0.690 & 0.683 & 0.632 & 0.740 & 0.759 & 0.742 \\
+Chunks (all) & BGE-M3 & 0.620 & 0.557 & 0.508 & 0.670 & 0.635 & 0.614 \\
+Cards & Qwen3-Embedding-8B & \textbf{0.720} & \textbf{0.697} & \textbf{0.670} & \textbf{0.770} & \textbf{0.778} & \textbf{0.783} \\
+Cards & BGE-M3 & 0.640 & 0.643 & 0.628 & 0.690 & 0.716 & 0.731 \\
+Chunks (all) + EDOS query & Qwen3-Embedding-8B & 0.600 & 0.577 & 0.566 & 0.650 & 0.651 & 0.662 \\
+Chunks (all) + EDOS query & BGE-M3 & 0.480 & 0.493 & 0.474 & 0.520 & 0.559 & 0.567 \\
+Cards + EDOS filter & Qwen3-Embedding-8B & 0.620 & 0.620 & 0.606 & 0.670 & 0.692 & 0.707 \\
+Cards + EDOS filter & BGE-M3 & 0.630 & 0.590 & 0.580 & 0.680 & 0.671 & 0.685 \\
+\bottomrule
+\end{tabular}
+\end{table*}

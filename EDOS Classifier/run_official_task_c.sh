@@ -42,6 +42,21 @@ CHECKPOINT_ROOT="${CHECKPOINT_ROOT:-$HOME/edos_task_c_checkpoints}"
 OUTPUT_ROOT="${OUTPUT_ROOT:-$HOME/edos_task_c_outputs}"
 ANNOTATED_JSON="${ANNOTATED_JSON:-$OUTPUT_ROOT/conan/WOMAN-Multitarget-CONAN_EDOS_TASK_C_M7FE.json}"
 DEVICE="${DEVICE:-cuda:0}"
+# EDOS split (test: the official 970 sexist test messages, in $OUTPUT_ROOT/edos; dev: the 486
+# sexist dev messages, in $OUTPUT_ROOT/edos_dev) and datasets to run. A dataset whose m7fe.csv
+# already exists is skipped. EDOS dev only:
+#   EDOS_SPLIT=dev DATASETS=edos bash run_official_task_c.sh
+EDOS_SPLIT="${EDOS_SPLIT:-test}"
+DATASETS="${DATASETS:-edos conan}"
+if [[ "$EDOS_SPLIT" == "test" ]]; then EDOS_DIR="$OUTPUT_ROOT/edos"; else EDOS_DIR="$OUTPUT_ROOT/edos_$EDOS_SPLIT"; fi
+RUN_EDOS=0
+RUN_CONAN=0
+if [[ " $DATASETS " == *" edos "* && ! -f "$EDOS_DIR/m7fe.csv" ]]; then RUN_EDOS=1; fi
+if [[ " $DATASETS " == *" conan "* && ! -f "$OUTPUT_ROOT/conan/m7fe.csv" ]]; then RUN_CONAN=1; fi
+if (( RUN_EDOS == 0 && RUN_CONAN == 0 )); then
+  echo "M7-FE outputs already present for: $DATASETS (EDOS split $EDOS_SPLIT). Nothing to do."
+  exit 0
+fi
 MAX_LENGTH="${MAX_LENGTH:-150}"
 BASE_BATCH_SIZE="${BASE_BATCH_SIZE:-8}"
 MISTRAL_BATCH_SIZE="${MISTRAL_BATCH_SIZE:-2}"
@@ -90,7 +105,7 @@ if [[ "$ALLOW_UNSAFE_CHECKPOINT_LOAD" == "1" ]]; then
   checkpoint_load_args+=(--allow-unsafe-checkpoint-load)
 fi
 
-mkdir -p "$OUTPUT_ROOT/edos" "$OUTPUT_ROOT/conan"
+mkdir -p "$EDOS_DIR" "$OUTPUT_ROOT/conan"
 
 for model_key in deberta9 dtfn3 dtfn7 dtfn8 mistral; do
   batch_size="$BASE_BATCH_SIZE"
@@ -98,18 +113,21 @@ for model_key in deberta9 dtfn3 dtfn7 dtfn8 mistral; do
     batch_size="$MISTRAL_BATCH_SIZE"
   fi
 
+  if (( RUN_EDOS )); then
   "$PYTHON_BIN" scripts/12_infer_official_task_c.py \
     --model "$model_key" \
-    --dataset edos-test \
+    --dataset "edos-$EDOS_SPLIT" \
     --input "$EDOS_CSV" \
     --checkpoint-root "$CHECKPOINT_ROOT" \
-    --output-csv "$OUTPUT_ROOT/edos/${model_key}.csv" \
-    --metrics-json "$OUTPUT_ROOT/edos/${model_key}_metrics.json" \
+    --output-csv "$EDOS_DIR/${model_key}.csv" \
+    --metrics-json "$EDOS_DIR/${model_key}_metrics.json" \
     --batch-size "$batch_size" \
     --max-length "$MAX_LENGTH" \
     --device "$DEVICE" \
     "${checkpoint_load_args[@]}"
+  fi
 
+  if (( RUN_CONAN )); then
   "$PYTHON_BIN" scripts/12_infer_official_task_c.py \
     --model "$model_key" \
     --dataset conan \
@@ -120,17 +138,22 @@ for model_key in deberta9 dtfn3 dtfn7 dtfn8 mistral; do
     --max-length "$MAX_LENGTH" \
     --device "$DEVICE" \
     "${checkpoint_load_args[@]}"
+  fi
 done
 
+if (( RUN_EDOS )); then
 "$PYTHON_BIN" scripts/13_ensemble_official_task_c.py \
-  --deberta9 "$OUTPUT_ROOT/edos/deberta9.csv" \
-  --dtfn3 "$OUTPUT_ROOT/edos/dtfn3.csv" \
-  --dtfn7 "$OUTPUT_ROOT/edos/dtfn7.csv" \
-  --dtfn8 "$OUTPUT_ROOT/edos/dtfn8.csv" \
-  --mistral "$OUTPUT_ROOT/edos/mistral.csv" \
-  --output-csv "$OUTPUT_ROOT/edos/m7fe.csv" \
-  --metrics-json "$OUTPUT_ROOT/edos/m7fe_metrics.json"
+  --deberta9 "$EDOS_DIR/deberta9.csv" \
+  --dtfn3 "$EDOS_DIR/dtfn3.csv" \
+  --dtfn7 "$EDOS_DIR/dtfn7.csv" \
+  --dtfn8 "$EDOS_DIR/dtfn8.csv" \
+  --mistral "$EDOS_DIR/mistral.csv" \
+  --output-csv "$EDOS_DIR/m7fe.csv" \
+  --metrics-json "$EDOS_DIR/m7fe_metrics.json"
+echo "EDOS metrics: $EDOS_DIR/m7fe_metrics.json"
+fi
 
+if (( RUN_CONAN )); then
 "$PYTHON_BIN" scripts/13_ensemble_official_task_c.py \
   --deberta9 "$OUTPUT_ROOT/conan/deberta9.csv" \
   --dtfn3 "$OUTPUT_ROOT/conan/dtfn3.csv" \
@@ -140,6 +163,5 @@ done
   --output-csv "$OUTPUT_ROOT/conan/m7fe.csv" \
   --conan-json "$CONAN_JSON" \
   --annotated-json "$ANNOTATED_JSON"
-
-echo "EDOS metrics: $OUTPUT_ROOT/edos/m7fe_metrics.json"
 echo "Annotated CONAN: $ANNOTATED_JSON"
+fi

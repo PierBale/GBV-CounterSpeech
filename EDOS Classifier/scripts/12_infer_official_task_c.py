@@ -25,7 +25,7 @@ from edos_khan.official_task_c import (
     predict_probabilities,
     prediction_frame,
     read_conan_hate_speech,
-    read_edos_task_c_test,
+    read_edos_task_c,
     resolve_checkpoint,
 )
 
@@ -33,7 +33,7 @@ from edos_khan.official_task_c import (
 def parse_args():
     parser = argparse.ArgumentParser(
         description=(
-            "Run one official Khan et al. checkpoint on EDOS Task C test or CONAN."
+            "Run one official Khan et al. checkpoint on EDOS Task C test or dev, or CONAN."
         )
     )
     parser.add_argument(
@@ -41,7 +41,7 @@ def parse_args():
         choices=list(OFFICIAL_TASK_C_MODELS),
         required=True,
     )
-    parser.add_argument("--dataset", choices=["edos-test", "conan"], required=True)
+    parser.add_argument("--dataset", choices=["edos-test", "edos-dev", "conan"], required=True)
     parser.add_argument("--input", required=True)
     parser.add_argument(
         "--checkpoint-root",
@@ -67,11 +67,11 @@ def parse_args():
     return parser.parse_args()
 
 
-def evaluation_metrics(frame: pd.DataFrame):
+def evaluation_metrics(frame: pd.DataFrame, split: str = "test"):
     gold = frame["gold_id"].astype(int).tolist()
     predicted = frame["pred_id"].astype(int).tolist()
     return {
-        "dataset": "EDOS Task C official sexist test split",
+        "dataset": f"EDOS Task C official sexist {split} split",
         "num_examples": len(frame),
         "accuracy": float(accuracy_score(gold, predicted)),
         "macro_f1": float(f1_score(gold, predicted, average="macro")),
@@ -96,8 +96,8 @@ def evaluation_metrics(frame: pd.DataFrame):
 def main():
     args = parse_args()
     source = (
-        read_edos_task_c_test(Path(args.input))
-        if args.dataset == "edos-test"
+        read_edos_task_c(Path(args.input), args.dataset.removeprefix("edos-"))
+        if args.dataset.startswith("edos-")
         else read_conan_hate_speech(Path(args.input))
     )
     checkpoint = resolve_checkpoint(Path(args.checkpoint_root), args.model)
@@ -123,10 +123,10 @@ def main():
     output.to_csv(output_path, index=False)
     print(f"Saved {len(output)} predictions to {output_path}")
 
-    if args.dataset == "edos-test":
+    if args.dataset.startswith("edos-"):
         if not args.metrics_json:
-            raise ValueError("--metrics-json is required with --dataset edos-test")
-        metrics = evaluation_metrics(output)
+            raise ValueError(f"--metrics-json is required with --dataset {args.dataset}")
+        metrics = evaluation_metrics(output, args.dataset.removeprefix("edos-"))
         metrics["model_key"] = args.model
         metrics["model_repo"] = OFFICIAL_TASK_C_MODELS[args.model].repo_id
         metrics["checkpoint"] = str(checkpoint)

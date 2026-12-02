@@ -62,16 +62,28 @@ class DatasetLoader:
 
     @staticmethod
     def load_conan(split: Optional[str] = None, targets: Optional[list[str]] = None) -> pd.DataFrame:
+        """split: None (all rows) or our "dev"/"test" split of target WOMEN (splits.py);
+        MultiCONAN has no official train/dev/test split."""
+        assignment = None
         if split is not None:
-            raise ValueError(
-                "MultiCONAN does not provide official train/dev/test splits. "
-                "Load it with split=None."
-            )
+            from unito_amazon.dataset_manager.splits import SPLIT_TARGET, load_multiconan_split
+
+            if split not in {"dev", "test"}:
+                raise ValueError(f"MultiCONAN split must be 'dev' or 'test' (ours), not {split!r}.")
+            if targets != [SPLIT_TARGET]:
+                raise ValueError(f"The MultiCONAN dev/test split covers targets=[{SPLIT_TARGET!r}] only.")
+            assignment = load_multiconan_split()
 
         df = pd.read_json(CONAN_DATASET_PATH, orient="index")
 
         if targets is not None:
             df = df[df["TARGET"].isin(targets)]
+        if assignment is not None:
+            row_ids = "multiconan-" + df.index.astype(str)
+            unknown = set(row_ids) - set(assignment)
+            if unknown:
+                raise ValueError(f"{len(unknown)} MultiCONAN rows missing from the saved split.")
+            df = df[row_ids.map(assignment) == split]
 
         normalized = pd.DataFrame(
             {
@@ -80,7 +92,7 @@ class DatasetLoader:
                 "counter_speech": df["COUNTER_NARRATIVE"],
                 "edos_label": pd.NA,
                 "target": df["TARGET"],
-                "split": pd.NA,
+                "split": split if split is not None else pd.NA,
                 "source": "multiconan",
                 "label_sexist": pd.NA,
                 "label_category": pd.NA,

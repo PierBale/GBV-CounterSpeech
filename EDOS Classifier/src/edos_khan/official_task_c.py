@@ -165,7 +165,17 @@ class OfficialDTFN(nn.Module):
         return self.combine_head(combined_cls).view(-1, NUM_TASK_C_LABELS)
 
 
+# Sexist messages per official EDOS split (Task C is defined on the sexist messages only).
+EDOS_TASK_C_SIZES = {"dev": 486, "test": 970}
+
+
 def read_edos_task_c_test(path: Path) -> pd.DataFrame:
+    return read_edos_task_c(path, "test")
+
+
+def read_edos_task_c(path: Path, split: str = "test") -> pd.DataFrame:
+    if split not in EDOS_TASK_C_SIZES:
+        raise ValueError(f"EDOS split must be one of {sorted(EDOS_TASK_C_SIZES)}, not {split!r}.")
     frame = pd.read_csv(path)
     required = {
         "rewire_id",
@@ -179,16 +189,16 @@ def read_edos_task_c_test(path: Path) -> pd.DataFrame:
         raise ValueError(f"EDOS CSV missing columns: {sorted(missing)}")
 
     frame = frame[
-        (frame["split"].astype(str).str.strip() == "test")
+        (frame["split"].astype(str).str.strip() == split)
         & (frame["label_sexist"].astype(str).str.strip() == "sexist")
     ].copy()
     frame["label_vector"] = frame["label_vector"].astype(str).str.strip()
     unknown = sorted(set(frame["label_vector"]) - set(TASK_C_LABELS))
     if unknown:
         raise ValueError(f"Unknown EDOS Task C labels: {unknown}")
-    if len(frame) != 970:
+    if len(frame) != EDOS_TASK_C_SIZES[split]:
         raise ValueError(
-            "Expected the official 970 sexist Task C test examples, "
+            f"Expected the official {EDOS_TASK_C_SIZES[split]} sexist Task C {split} examples, "
             f"but found {len(frame)}. Check the EDOS file and filtering."
         )
 

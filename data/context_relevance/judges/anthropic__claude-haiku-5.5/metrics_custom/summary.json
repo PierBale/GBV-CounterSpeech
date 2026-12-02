@@ -1,0 +1,502 @@
+{
+  "generated_at": "2026-12-02T17:09:06.931141+00:00",
+  "judge_model": "anthropic/claude-haiku-5.5",
+  "version": "custom",
+  "prompt_sha256": "eecf42ae06dce113d29a3838a8b6dbdaf7345372d1f2bbc2da11151a6792dc46",
+  "judges": 1,
+  "eval_k": 5,
+  "retrievers": [
+    "qwen3",
+    "bge_m3"
+  ],
+  "settings": [
+    "chunks",
+    "cards",
+    "chunks_label_query",
+    "cards_label"
+  ],
+  "messages_per_split": 50,
+  "relevant": "mean rating >= 1 (sum of the 1 rating(s) >= 1)",
+  "metrics": {
+    "cr": "mean ragas ContextRelevance score (0-1) of the top-k passages",
+    "precision": "ranx precision@k (binary: relevant as above)",
+    "ndcg": "ranx ndcg@k, gain = sum of the ratings, qrels pooled per message"
+  },
+  "unjudged_pairs": 0,
+  "coverage": {
+    "edos/test/cards/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/cards/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/cards_label/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/cards_label/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/chunks/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/chunks/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/chunks_label_query/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "edos/test/chunks_label_query/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/cards/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/cards/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/cards_label/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/cards_label/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/chunks/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/chunks/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/chunks_label_query/bge_m3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    },
+    "multiconan/test/chunks_label_query/qwen3": {
+      "pairs": 250,
+      "judged": 250,
+      "rankings_shorter_than_eval_k": 0
+    }
+  },
+  "results": {
+    "edos": {
+      "test": {
+        "cards": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.58,
+              "2": 0.555,
+              "3": 0.5567,
+              "4": 0.5675,
+              "5": 0.576
+            },
+            "precision": {
+              "1": 0.96,
+              "2": 0.95,
+              "3": 0.9533,
+              "4": 0.96,
+              "5": 0.968
+            },
+            "ndcg": {
+              "1": 0.66,
+              "2": 0.6589,
+              "3": 0.6858,
+              "4": 0.7149,
+              "5": 0.743
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.58,
+              "2": 0.605,
+              "3": 0.5933,
+              "4": 0.5975,
+              "5": 0.594
+            },
+            "precision": {
+              "1": 0.98,
+              "2": 0.97,
+              "3": 0.9733,
+              "4": 0.975,
+              "5": 0.976
+            },
+            "ndcg": {
+              "1": 0.66,
+              "2": 0.7,
+              "3": 0.7193,
+              "4": 0.7471,
+              "5": 0.7681
+            }
+          }
+        },
+        "cards_label": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.57,
+              "2": 0.575,
+              "3": 0.5767,
+              "4": 0.565,
+              "5": 0.554
+            },
+            "precision": {
+              "1": 0.98,
+              "2": 0.98,
+              "3": 0.9867,
+              "4": 0.98,
+              "5": 0.972
+            },
+            "ndcg": {
+              "1": 0.66,
+              "2": 0.6777,
+              "3": 0.7085,
+              "4": 0.7261,
+              "5": 0.7377
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.59,
+              "2": 0.575,
+              "3": 0.5733,
+              "4": 0.57,
+              "5": 0.56
+            },
+            "precision": {
+              "1": 0.98,
+              "2": 0.98,
+              "3": 0.98,
+              "4": 0.985,
+              "5": 0.98
+            },
+            "ndcg": {
+              "1": 0.68,
+              "2": 0.6861,
+              "3": 0.7112,
+              "4": 0.7342,
+              "5": 0.7477
+            }
+          }
+        },
+        "chunks": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.42,
+              "2": 0.4,
+              "3": 0.4067,
+              "4": 0.4,
+              "5": 0.392
+            },
+            "precision": {
+              "1": 0.7,
+              "2": 0.68,
+              "3": 0.7067,
+              "4": 0.7,
+              "5": 0.68
+            },
+            "ndcg": {
+              "1": 0.49,
+              "2": 0.4734,
+              "3": 0.494,
+              "4": 0.5035,
+              "5": 0.5076
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.55,
+              "2": 0.525,
+              "3": 0.5,
+              "4": 0.49,
+              "5": 0.488
+            },
+            "precision": {
+              "1": 0.84,
+              "2": 0.86,
+              "3": 0.8467,
+              "4": 0.845,
+              "5": 0.852
+            },
+            "ndcg": {
+              "1": 0.62,
+              "2": 0.6141,
+              "3": 0.6177,
+              "4": 0.6272,
+              "5": 0.6435
+            }
+          }
+        },
+        "chunks_label_query": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.47,
+              "2": 0.48,
+              "3": 0.4833,
+              "4": 0.485,
+              "5": 0.48
+            },
+            "precision": {
+              "1": 0.92,
+              "2": 0.95,
+              "3": 0.9533,
+              "4": 0.955,
+              "5": 0.944
+            },
+            "ndcg": {
+              "1": 0.55,
+              "2": 0.5769,
+              "3": 0.6068,
+              "4": 0.6303,
+              "5": 0.6425
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.53,
+              "2": 0.54,
+              "3": 0.5267,
+              "4": 0.5225,
+              "5": 0.522
+            },
+            "precision": {
+              "1": 0.98,
+              "2": 0.96,
+              "3": 0.9533,
+              "4": 0.95,
+              "5": 0.952
+            },
+            "ndcg": {
+              "1": 0.61,
+              "2": 0.6375,
+              "3": 0.6512,
+              "4": 0.6691,
+              "5": 0.6893
+            }
+          }
+        }
+      }
+    },
+    "multiconan": {
+      "test": {
+        "cards": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.64,
+              "2": 0.645,
+              "3": 0.6433,
+              "4": 0.6325,
+              "5": 0.628
+            },
+            "precision": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 0.9933,
+              "4": 0.985,
+              "5": 0.988
+            },
+            "ndcg": {
+              "1": 0.69,
+              "2": 0.7083,
+              "3": 0.7157,
+              "4": 0.722,
+              "5": 0.7309
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.72,
+              "2": 0.715,
+              "3": 0.6967,
+              "4": 0.685,
+              "5": 0.67
+            },
+            "precision": {
+              "1": 0.98,
+              "2": 0.99,
+              "3": 0.9933,
+              "4": 0.995,
+              "5": 0.996
+            },
+            "ndcg": {
+              "1": 0.77,
+              "2": 0.7805,
+              "3": 0.7777,
+              "4": 0.782,
+              "5": 0.7831
+            }
+          }
+        },
+        "cards_label": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.63,
+              "2": 0.605,
+              "3": 0.59,
+              "4": 0.5825,
+              "5": 0.58
+            },
+            "precision": {
+              "1": 1.0,
+              "2": 0.98,
+              "3": 0.9733,
+              "4": 0.97,
+              "5": 0.976
+            },
+            "ndcg": {
+              "1": 0.68,
+              "2": 0.6712,
+              "3": 0.671,
+              "4": 0.6768,
+              "5": 0.6854
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.62,
+              "2": 0.625,
+              "3": 0.62,
+              "4": 0.6125,
+              "5": 0.606
+            },
+            "precision": {
+              "1": 1.0,
+              "2": 0.99,
+              "3": 0.9933,
+              "4": 0.995,
+              "5": 0.996
+            },
+            "ndcg": {
+              "1": 0.67,
+              "2": 0.6844,
+              "3": 0.692,
+              "4": 0.7003,
+              "5": 0.7073
+            }
+          }
+        },
+        "chunks": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.62,
+              "2": 0.565,
+              "3": 0.5567,
+              "4": 0.53,
+              "5": 0.508
+            },
+            "precision": {
+              "1": 0.92,
+              "2": 0.87,
+              "3": 0.8467,
+              "4": 0.825,
+              "5": 0.8
+            },
+            "ndcg": {
+              "1": 0.67,
+              "2": 0.6356,
+              "3": 0.635,
+              "4": 0.6237,
+              "5": 0.6136
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.69,
+              "2": 0.695,
+              "3": 0.6833,
+              "4": 0.665,
+              "5": 0.632
+            },
+            "precision": {
+              "1": 1.0,
+              "2": 0.99,
+              "3": 0.9667,
+              "4": 0.955,
+              "5": 0.928
+            },
+            "ndcg": {
+              "1": 0.74,
+              "2": 0.7588,
+              "3": 0.7592,
+              "4": 0.7557,
+              "5": 0.7421
+            }
+          }
+        },
+        "chunks_label_query": {
+          "bge_m3": {
+            "cr": {
+              "1": 0.48,
+              "2": 0.5,
+              "3": 0.4933,
+              "4": 0.4875,
+              "5": 0.474
+            },
+            "precision": {
+              "1": 0.94,
+              "2": 0.97,
+              "3": 0.9667,
+              "4": 0.96,
+              "5": 0.932
+            },
+            "ndcg": {
+              "1": 0.52,
+              "2": 0.5537,
+              "3": 0.5591,
+              "4": 0.5671,
+              "5": 0.5665
+            }
+          },
+          "qwen3": {
+            "cr": {
+              "1": 0.6,
+              "2": 0.58,
+              "3": 0.5767,
+              "4": 0.57,
+              "5": 0.566
+            },
+            "precision": {
+              "1": 1.0,
+              "2": 0.98,
+              "3": 0.9667,
+              "4": 0.95,
+              "5": 0.952
+            },
+            "ndcg": {
+              "1": 0.65,
+              "2": 0.645,
+              "3": 0.6508,
+              "4": 0.6539,
+              "5": 0.6622
+            }
+          }
+        }
+      }
+    }
+  }
+}

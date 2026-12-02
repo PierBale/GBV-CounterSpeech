@@ -92,32 +92,42 @@ def extends(smaller: dict, larger: dict) -> bool:
     return True
 
 
-def classifier_file(config: ExperimentConfig, source: str) -> Path:
-    return config.classifier_dir / ("edos" if source == "edos" else "conan") / "m7fe.csv"
+def classifier_file(config: ExperimentConfig, source: str, split: str | None = None) -> Path:
+    """M7-FE output: edos/ (EDOS test), edos_<split>/ (another EDOS split, e.g. edos_dev/), conan/
+    (every Multi-Target CONAN message, whatever our dev/test split)."""
+    if source == "edos":
+        folder = "edos" if split in (None, "test") else f"edos_{split}"
+    else:
+        folder = "conan"
+    return config.classifier_dir / folder / "m7fe.csv"
+
+
+def _classifier_key(item: dict) -> tuple[str, str | None]:
+    return item["source"], item.get("split") if item["source"] == "edos" else None
 
 
 def attach_predicted_labels(items: list[dict], config: ExperimentConfig) -> list[dict]:
     """Add the M7-FE prediction to every message, checking that the texts match."""
     predictions = {}
-    for source in sorted({item["source"] for item in items}):
-        path = classifier_file(config, source)
+    for key in sorted({_classifier_key(item) for item in items}, key=str):
+        path = classifier_file(config, *key)
         if not path.exists():
             raise FileNotFoundError(
                 f"Classifier output not found: {path}. Run EDOS Classifier/run_official_task_c.sh "
-                f"with OUTPUT_ROOT={config.classifier_dir} first.")
+                f"with OUTPUT_ROOT={config.classifier_dir} first (EDOS dev: EDOS_SPLIT=dev DATASETS=edos).")
         frame = pd.read_csv(path, dtype={"instance_id": str}, keep_default_na=False)
-        predictions[source] = {row["instance_id"]: row for _, row in frame.iterrows()}
+        predictions[key] = {row["instance_id"]: row for _, row in frame.iterrows()}
     labelled = []
     for item in items:
         instance_id = item["id"].removeprefix("multiconan-") if item["source"] == "multiconan" else item["id"]
-        row = predictions[item["source"]].get(instance_id)
+        row = predictions[_classifier_key(item)].get(instance_id)
         if row is None:
             raise ValueError(f"No classifier prediction for {item['source']} {item['id']}.")
         if str(row["text"]).strip() != item["hateful_message"].strip():
             raise ValueError(f"Classifier text differs from the dataset for {item['id']}.")
         labelled.append({**item, "predicted_edos_label": row["label_pred"], "classifier": {
             "method": "M7-FE official checkpoints (Khan et al., ACL 2025)",
-            "file": str(path_relative(classifier_file(config, item["source"]))),
+            "file": str(path_relative(classifier_file(config, *_classifier_key(item)))),
             "confidence": float(row["confidence"]), "confidence_kind": row["confidence_kind"],
             "used_fallback": str(row["used_fallback"]) == "True",
         }})
