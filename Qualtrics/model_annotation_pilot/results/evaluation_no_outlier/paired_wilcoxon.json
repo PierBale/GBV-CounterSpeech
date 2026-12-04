@@ -1,0 +1,42 @@
+{
+  "mean": {
+    "faithfulness": {
+      "pairs": 40,
+      "mean_difference_gpt_minus_deepseek": 0.05,
+      "gpt_better": 3,
+      "deepseek_better": 2,
+      "ties": 35,
+      "statistic": 5.0,
+      "p": 0.49624247444426295
+    },
+    "answer_relevance": {
+      "pairs": 40,
+      "mean_difference_gpt_minus_deepseek": 0.125,
+      "gpt_better": 12,
+      "deepseek_better": 6,
+      "ties": 22,
+      "statistic": 63.5,
+      "p": 0.3229312715238427
+    }
+  },
+  "harmonized": {
+    "faithfulness": {
+      "pairs": 40,
+      "mean_difference_gpt_minus_deepseek": 0.05,
+      "gpt_better": 3,
+      "deepseek_better": 2,
+      "ties": 35,
+      "statistic": 5.0,
+      "p": 0.49624247444426295
+    },
+    "answer_relevance": {
+      "pairs": 40,
+      "mean_difference_gpt_minus_deepseek": 0.125,
+      "gpt_better": 11,
+      "deepseek_better": 5,
+      "ties": 24,
+      "statistic": 50.0,
+      "p": 0.3326766784381947
+    }
+  }
+}

@@ -1,0 +1,221 @@
+configuration,label,judged@4,mean_relevance@4,nDCG@4,gold
+bge-m3__bge-reranker-v2-m3,1.1 threats of harm,4,1.0,0.5390874262348062,round1
+bge-m3__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,4,0.25,0.10272459231693522,round1
+bge-m3__bge-reranker-v2-m3,2.1 descriptive attacks,4,1.25,0.8495111923291456,round1
+bge-m3__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,4,0.5,0.3354350434265104,round1
+bge-m3__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.13445389546353415,round1
+bge-m3__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round1
+bge-m3__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,4,1.25,0.786895617614416,round1
+bge-m3__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,4,0.5,0.39038004999210174,round1
+bge-m3__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,0.5,0.34124370925347763,round1
+bge-m3__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5327609559639601,round1
+bge-m3__bge-reranker-v2-m3,3.3 backhanded gendered compliments,4,0.75,0.3606868528432478,round1
+bge-m3__qwen3-reranker-8b,1.1 threats of harm,4,1.0,0.5135312443624668,round1
+bge-m3__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,0.75,0.508267483075668,round1
+bge-m3__qwen3-reranker-8b,2.2 aggressive and emotive attacks,4,1.25,1.0,round1
+bge-m3__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round1
+bge-m3__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,1.25,0.5311164016814772,round1
+bge-m3__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,0.75,0.5606626602347022,round1
+bge-m3__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,4,1.0,0.5944571092412672,round1
+bge-m3__qwen3-reranker-8b,2.1 descriptive attacks,4,1.0,0.6109920753926033,round1
+bge-m3__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,1.0,0.4524659147594273,round1
+bge-m3__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,4,1.25,0.7087212693585176,round1
+bge-m3__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.4114356354945556,round1
+qwen3-embedding-8b__qwen3-reranker-8b,1.1 threats of harm,4,1.5,0.7792537931316096,round1
+qwen3-embedding-8b__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,1.25,0.8495111923291456,round1
+qwen3-embedding-8b__qwen3-reranker-8b,2.2 aggressive and emotive attacks,4,1.25,1.0,round1
+qwen3-embedding-8b__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.4262087647711681,round1
+qwen3-embedding-8b__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,1.0,0.4524659147594273,round1
+qwen3-embedding-8b__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round1
+qwen3-embedding-8b__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,0.75,0.3475582778491182,round1
+qwen3-embedding-8b__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,1.0,0.6951165556982364,round1
+qwen3-embedding-8b__qwen3-reranker-8b,2.1 descriptive attacks,4,1.25,0.7302516338608744,round1
+qwen3-embedding-8b__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,4,1.25,0.6561025987612447,round1
+qwen3-embedding-8b__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,4,1.0,0.6275270415439392,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,4,0.75,0.4037022076586439,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,2.1 descriptive attacks,4,1.0,0.6109920753926033,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5179878266873477,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.13445389546353415,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,3.3 backhanded gendered compliments,4,1.25,0.7589939133436738,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,0.5,0.34124370925347763,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,1.1 threats of harm,4,1.25,0.6366824387328317,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,4,0.5,0.3354350434265104,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,4,1.5,0.9082209380838204,round1
+qwen3-embedding-8b__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,4,1.0,0.5585075862632192,round1
+bge-m3__bge-reranker-v2-m3,1.1 threats of harm,4,1.0,0.5390874262348062,round2_mean
+bge-m3__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,4,0.25,0.1209219999036037,round2_mean
+bge-m3__bge-reranker-v2-m3,2.1 descriptive attacks,4,1.125,0.7896698726556461,round2_mean
+bge-m3__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,4,0.5,0.35931377795050373,round2_mean
+bge-m3__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.14202017593316651,round2_mean
+bge-m3__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_mean
+bge-m3__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,4,1.25,0.786895617614416,round2_mean
+bge-m3__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,4,1.25,0.6884244028148175,round2_mean
+bge-m3__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.125,0.6181472462003326,round2_mean
+bge-m3__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5627416329997256,round2_mean
+bge-m3__bge-reranker-v2-m3,3.3 backhanded gendered compliments,4,0.75,0.3448613282445228,round2_mean
+bge-m3__qwen3-reranker-8b,1.1 threats of harm,4,0.625,0.36713872561542854,round2_mean
+bge-m3__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,0.75,0.5983058112302518,round2_mean
+bge-m3__qwen3-reranker-8b,2.2 aggressive and emotive attacks,4,1.125,1.0,round2_mean
+bge-m3__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_mean
+bge-m3__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,1.125,0.4435358039436183,round2_mean
+bge-m3__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,0.5,0.4262087647711681,round2_mean
+bge-m3__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,4,0.875,0.51253260688401,round2_mean
+bge-m3__qwen3-reranker-8b,2.1 descriptive attacks,4,1.0,0.6607065455204543,round2_mean
+bge-m3__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,1.0,0.4779280555342708,round2_mean
+bge-m3__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,4,1.25,0.7087212693585176,round2_mean
+bge-m3__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.4345888316338042,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,1.1 threats of harm,4,1.5,0.7792537931316096,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,1.25,1.0,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,2.2 aggressive and emotive attacks,4,1.125,1.0,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.4501933063997804,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,0.875,0.40691796756768756,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,0.625,0.2680314907259401,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,1.0,0.6951165556982364,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,2.1 descriptive attacks,4,1.25,0.7896698726556461,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,4,1.25,0.6561025987612447,round2_mean
+qwen3-embedding-8b__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,4,1.0,0.5922134823329469,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,4,0.5,0.29806952783463886,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,2.1 descriptive attacks,4,0.875,0.5962248819528584,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.5,0.3861169057168198,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.14202017593316651,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,3.3 backhanded gendered compliments,4,1.375,0.7766307864234837,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.125,0.6181472462003326,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,1.1 threats of harm,4,1.25,0.6366824387328317,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,4,0.5,0.35931377795050373,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,4,1.5,0.9082209380838204,round2_mean
+qwen3-embedding-8b__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,4,1.0,0.5585075862632192,round2_mean
+bge-m3__bge-reranker-v2-m3,1.1 threats of harm,4,1.0,0.5390874262348062,round2_median3
+bge-m3__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,4,0.25,0.1209219999036037,round2_median3
+bge-m3__bge-reranker-v2-m3,2.1 descriptive attacks,4,1.25,0.8495111923291456,round2_median3
+bge-m3__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,4,0.5,0.3354350434265104,round2_median3
+bge-m3__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.13445389546353415,round2_median3
+bge-m3__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_median3
+bge-m3__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,4,1.25,0.786895617614416,round2_median3
+bge-m3__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,4,1.0,0.5975950124980255,round2_median3
+bge-m3__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.0,0.5797628261900201,round2_median3
+bge-m3__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5327609559639601,round2_median3
+bge-m3__bge-reranker-v2-m3,3.3 backhanded gendered compliments,4,0.75,0.3303661568762887,round2_median3
+bge-m3__qwen3-reranker-8b,1.1 threats of harm,4,0.75,0.4159362318644413,round2_median3
+bge-m3__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,0.75,0.5983058112302518,round2_median3
+bge-m3__qwen3-reranker-8b,2.2 aggressive and emotive attacks,4,1.25,1.0,round2_median3
+bge-m3__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_median3
+bge-m3__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,1.25,0.4864687556375333,round2_median3
+bge-m3__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,0.5,0.4262087647711681,round2_median3
+bge-m3__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,4,0.75,0.491732516924332,round2_median3
+bge-m3__qwen3-reranker-8b,2.1 descriptive attacks,4,1.0,0.6109920753926033,round2_median3
+bge-m3__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,1.0,0.4524659147594273,round2_median3
+bge-m3__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,4,1.25,0.7087212693585176,round2_median3
+bge-m3__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.4114356354945556,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,1.1 threats of harm,4,1.5,0.7792537931316096,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,1.25,1.0,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,2.2 aggressive and emotive attacks,4,1.25,1.0,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.4262087647711681,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,1.0,0.4524659147594273,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,0.75,0.31834121936641585,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,1.0,0.6951165556982364,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,2.1 descriptive attacks,4,1.25,0.7302516338608744,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,4,1.25,0.6561025987612447,round2_median3
+qwen3-embedding-8b__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,4,1.0,0.6275270415439392,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,4,0.5,0.29806952783463886,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,2.1 descriptive attacks,4,1.0,0.6109920753926033,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5179878266873477,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.13445389546353415,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,4,2.0,1.0,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,3.3 backhanded gendered compliments,4,1.5,0.7927850374940763,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.0,0.5797628261900201,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,1.1 threats of harm,4,1.25,0.6366824387328317,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,4,0.5,0.3354350434265104,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,4,1.5,0.9082209380838204,round2_median3
+qwen3-embedding-8b__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,4,1.0,0.5585075862632192,round2_median3
+bge-m3__bge-reranker-v2-m3,1.1 threats of harm,3,1.3333333333333333,0.6797433438396645,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,2,0.0,0.2800540059703712,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,2.1 descriptive attacks,3,1.1666666666666667,1.0,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,3,0.6666666666666666,0.6461369845040974,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",3,0.3333333333333333,0.37325554514565606,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,3,1.6666666666666667,0.8475582778491182,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,3,0.3333333333333333,0.31177477817498245,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.0,0.5913449322335814,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5367255136636648,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,3.3 backhanded gendered compliments,2,1.0,0.608012413454392,no_outlier_round1
+bge-m3__qwen3-reranker-8b,1.1 threats of harm,4,1.0,0.5494017249065464,no_outlier_round1
+bge-m3__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,0.625,0.46825678161473755,no_outlier_round1
+bge-m3__qwen3-reranker-8b,2.2 aggressive and emotive attacks,3,1.6666666666666667,1.0,no_outlier_round1
+bge-m3__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round1
+bge-m3__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,1.0,0.3966625062179431,no_outlier_round1
+bge-m3__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,0.625,0.4934357125029352,no_outlier_round1
+bge-m3__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,3,1.3333333333333333,0.7085461045337096,no_outlier_round1
+bge-m3__qwen3-reranker-8b,2.1 descriptive attacks,4,1.0,0.8366870364428487,no_outlier_round1
+bge-m3__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",3,1.3333333333333333,0.6093142324581886,no_outlier_round1
+bge-m3__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,2,0.5,0.45178949861556966,no_outlier_round1
+bge-m3__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,2,0.5,0.36380545725672553,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,1.1 threats of harm,2,1.75,0.7930045643465644,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,1.2 incitement and encouragement of harm,3,1.1666666666666667,0.8208266471142757,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,2.2 aggressive and emotive attacks,3,1.6666666666666667,1.0,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,3,0.6666666666666666,0.3787812553893231,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,0.625,0.29589124207547496,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,3.3 backhanded gendered compliments,3,0.6666666666666666,0.3140613504933815,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,1.0,0.6951165556982364,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,2.1 descriptive attacks,3,1.0,0.8542708027012386,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,2,0.5,0.3325910821536541,no_outlier_round1
+qwen3-embedding-8b__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,2,1.5,0.7535445465724563,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,3,0.8333333333333334,0.47303839508957685,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,2.1 descriptive attacks,3,1.0,0.8542708027012386,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,3,1.0,0.5755150010392348,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.15863675569866778,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,3.3 backhanded gendered compliments,3,1.1666666666666667,0.6873620053640419,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.0,0.5913449322335814,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,1.1 threats of harm,4,1.25,0.6646175672697221,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,2,1.0,0.7172004731787943,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,3,2.0,0.9357546566586744,no_outlier_round1
+qwen3-embedding-8b__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,3,0.6666666666666666,0.36933457977404155,no_outlier_round1
+bge-m3__bge-reranker-v2-m3,1.1 threats of harm,3,1.3333333333333333,0.6879916815813055,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,2,0.0,0.3048594433927886,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,2.1 descriptive attacks,3,1.1666666666666667,0.9824162337416101,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,3,0.6666666666666666,0.67169461845782,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",3,0.3333333333333333,0.35839444947159743,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,3,1.6666666666666667,0.8383803716575002,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,3,1.0,0.588279927030611,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.125,0.6181472462003326,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,4,0.75,0.5627416329997256,no_outlier_round2
+bge-m3__bge-reranker-v2-m3,3.3 backhanded gendered compliments,2,1.0,0.6287425270709451,no_outlier_round2
+bge-m3__qwen3-reranker-8b,1.1 threats of harm,4,0.625,0.4008343734455142,no_outlier_round2
+bge-m3__qwen3-reranker-8b,1.2 incitement and encouragement of harm,4,0.75,0.5983058112302518,no_outlier_round2
+bge-m3__qwen3-reranker-8b,2.2 aggressive and emotive attacks,3,1.5,1.0,no_outlier_round2
+bge-m3__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round2
+bge-m3__qwen3-reranker-8b,3.3 backhanded gendered compliments,4,1.125,0.4435358039436183,no_outlier_round2
+bge-m3__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,0.5,0.4262087647711681,no_outlier_round2
+bge-m3__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,3,1.1666666666666667,0.6619663264171339,no_outlier_round2
+bge-m3__qwen3-reranker-8b,2.1 descriptive attacks,4,1.0,0.8366870364428487,no_outlier_round2
+bge-m3__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",3,1.3333333333333333,0.5697269124624538,no_outlier_round2
+bge-m3__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,2,0.5,0.42938829057877437,no_outlier_round2
+bge-m3__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,2,0.5,0.3515123543670805,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,1.1 threats of harm,2,1.5,0.6945099445008361,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,1.2 incitement and encouragement of harm,3,1.3333333333333333,0.9516312000385585,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,2.2 aggressive and emotive attacks,3,1.5,1.0,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,2.3 dehumanising attacks and overt sexual objectification,3,0.6666666666666666,0.38098420370030195,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,"3.1 casual use of gendered slurs, profanities, and insults",4,0.875,0.40691796756768756,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,3.3 backhanded gendered compliments,3,0.8333333333333334,0.3821092943174309,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,3.4 condescending explanations or unwelcome advice,4,1.0,0.6951165556982364,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,2.1 descriptive attacks,3,1.0,0.8366870364428487,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,4.1 supporting mistreatment of individual women,2,0.5,0.33419523672671425,no_outlier_round2
+qwen3-embedding-8b__qwen3-reranker-8b,4.2 supporting systemic discrimination against women as a group,2,1.5,0.7535445465724563,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,1.2 incitement and encouragement of harm,3,0.6666666666666666,0.4384556222677111,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,2.1 descriptive attacks,3,0.8333333333333334,0.7726143209226628,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,2.3 dehumanising attacks and overt sexual objectification,3,0.6666666666666666,0.4908629949337768,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,"3.1 casual use of gendered slurs, profanities, and insults",4,0.25,0.14202017593316651,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,3.2 immutable gender differences and gender stereotypes,3,2.0,1.0,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,3.3 backhanded gendered compliments,3,1.5,0.7678555707625998,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,4.2 supporting systemic discrimination against women as a group,4,1.125,0.6181472462003326,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,1.1 threats of harm,4,1.25,0.6951165556982364,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,2.2 aggressive and emotive attacks,2,1.0,0.7351298773612386,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,3.4 condescending explanations or unwelcome advice,3,2.0,0.9265767504670563,no_outlier_round2
+qwen3-embedding-8b__bge-reranker-v2-m3,4.1 supporting mistreatment of individual women,3,0.6666666666666666,0.33198196340142033,no_outlier_round2

@@ -1,0 +1,96 @@
+{
+  "faithfulness": {
+    "before_discussion": {
+      "n_items": 45,
+      "n_ratings": 90,
+      "n_items_ge2_raters": 45,
+      "alpha_ordinal": 0.2936507936507936,
+      "alpha_ci_low": -0.07228915662650603,
+      "alpha_ci_high": 0.7905882352941177,
+      "alpha_bootstrap_valid": 9965,
+      "alpha_nominal": 0.2936507936507936,
+      "pairwise_exact_agreement": 0.9111111111111111,
+      "pairwise_extreme_disagreement": 0.0,
+      "all_raters_exact_agreement": 0.9111111111111111,
+      "cohen_kappa_unweighted": 0.2913385826771654,
+      "cohen_kappa_linear": 0.2913385826771654,
+      "cohen_kappa_quadratic": 0.2913385826771654
+    },
+    "after_discussion": {
+      "n_items": 45,
+      "n_ratings": 90,
+      "n_items_ge2_raters": 45,
+      "alpha_ordinal": 0.2936507936507936,
+      "alpha_ci_low": -0.07228915662650603,
+      "alpha_ci_high": 0.7905882352941177,
+      "alpha_bootstrap_valid": 9951,
+      "alpha_nominal": 0.2936507936507936,
+      "pairwise_exact_agreement": 0.9111111111111111,
+      "pairwise_extreme_disagreement": 0.0,
+      "all_raters_exact_agreement": 0.9111111111111111,
+      "cohen_kappa_unweighted": 0.2913385826771654,
+      "cohen_kappa_linear": 0.2913385826771654,
+      "cohen_kappa_quadratic": 0.2913385826771654
+    },
+    "n_discussed_items": 0,
+    "score_distribution": {
+      "marem": {
+        "0": 0,
+        "1": 4,
+        "2": 41
+      },
+      "marta": {
+        "0": 0,
+        "1": 2,
+        "2": 43
+      }
+    }
+  },
+  "answer_relevance": {
+    "before_discussion": {
+      "n_items": 45,
+      "n_ratings": 90,
+      "n_items_ge2_raters": 45,
+      "alpha_ordinal": 0.7042965367965368,
+      "alpha_ci_low": 0.4921410267348273,
+      "alpha_ci_high": 0.855470139919834,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": 0.548223350253807,
+      "pairwise_exact_agreement": 0.7333333333333333,
+      "pairwise_extreme_disagreement": 0.0,
+      "all_raters_exact_agreement": 0.7333333333333333,
+      "cohen_kappa_unweighted": 0.5431472081218274,
+      "cohen_kappa_linear": 0.6175637393767706,
+      "cohen_kappa_quadratic": 0.7115384615384616
+    },
+    "after_discussion": {
+      "n_items": 45,
+      "n_ratings": 90,
+      "n_items_ge2_raters": 45,
+      "alpha_ordinal": 0.7833221594036124,
+      "alpha_ci_low": 0.6056178305322871,
+      "alpha_ci_high": 0.9122335673963866,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": 0.6674968866749689,
+      "pairwise_exact_agreement": 0.8,
+      "pairwise_extreme_disagreement": 0.0,
+      "all_raters_exact_agreement": 0.8,
+      "cohen_kappa_unweighted": 0.664179104477612,
+      "cohen_kappa_linear": 0.7204968944099379,
+      "cohen_kappa_quadratic": 0.7906976744186046
+    },
+    "n_discussed_items": 6,
+    "score_distribution": {
+      "marem": {
+        "0": 5,
+        "1": 17,
+        "2": 23
+      },
+      "marta": {
+        "0": 5,
+        "1": 17,
+        "2": 23
+      }
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "round2_marem-marta": {
+    "all_items": {
+      "n_items": 29,
+      "n_ratings": 58,
+      "n_items_ge2_raters": 29,
+      "alpha_ordinal": 0.48227098571926164,
+      "alpha_ci_low": 0.15222458441235218,
+      "alpha_ci_high": 0.7165594462719843,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": 0.2645161290322581,
+      "pairwise_exact_agreement": 0.5172413793103449,
+      "pairwise_extreme_disagreement": 0.034482758620689655,
+      "all_raters_exact_agreement": 0.5172413793103449,
+      "cohen_kappa_unweighted": 0.2564102564102564,
+      "cohen_kappa_linear": 0.3555555555555555,
+      "cohen_kappa_quadratic": 0.47159699892818874
+    },
+    "not_discussed": {
+      "n_items": 19,
+      "n_ratings": 38,
+      "n_items_ge2_raters": 19,
+      "alpha_ordinal": 0.5348571428571429,
+      "alpha_ci_low": 0.10798743519293086,
+      "alpha_ci_high": 0.8216969259563104,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": 0.35791757049891537,
+      "pairwise_exact_agreement": 0.5789473684210527,
+      "pairwise_extreme_disagreement": 0.05263157894736842,
+      "all_raters_exact_agreement": 0.5789473684210527,
+      "cohen_kappa_unweighted": 0.34482758620689646,
+      "cohen_kappa_linear": 0.43189368770764114,
+      "cohen_kappa_quadratic": 0.5239179954441913
+    },
+    "discussed": {
+      "n_items": 10,
+      "n_ratings": 20,
+      "n_items_ge2_raters": 10,
+      "alpha_ordinal": 0.2819117647058824,
+      "alpha_ci_low": -0.20510204081632621,
+      "alpha_ci_high": 0.6109523809523809,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": -0.027027027027026973,
+      "pairwise_exact_agreement": 0.4,
+      "pairwise_extreme_disagreement": 0.0,
+      "all_raters_exact_agreement": 0.4,
+      "cohen_kappa_unweighted": -0.016949152542372836,
+      "cohen_kappa_linear": 0.11764705882352955,
+      "cohen_kappa_quadratic": 0.3023255813953488
+    }
+  },
+  "round1_marem-marta": {
+    "all_items": {
+      "n_items": 29,
+      "n_ratings": 58,
+      "n_items_ge2_raters": 29,
+      "alpha_ordinal": 0.35019559547957113,
+      "alpha_ci_low": 0.008706423293228313,
+      "alpha_ci_high": 0.6257149644573581,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": 0.122282608695652,
+      "pairwise_exact_agreement": 0.41379310344827586,
+      "pairwise_extreme_disagreement": 0.10344827586206896,
+      "all_raters_exact_agreement": 0.41379310344827586,
+      "cohen_kappa_unweighted": 0.11648745519713255,
+      "cohen_kappa_linear": 0.23076923076923073,
+      "cohen_kappa_quadratic": 0.3420593368237348
+    },
+    "not_discussed": {
+      "n_items": 19,
+      "n_ratings": 38,
+      "n_items_ge2_raters": 19,
+      "alpha_ordinal": 0.6001993620414674,
+      "alpha_ci_low": 0.2697368421052633,
+      "alpha_ci_high": 0.7948308270676692,
+      "alpha_bootstrap_valid": 10000,
+      "alpha_nominal": 0.2025862068965517,
+      "pairwise_exact_agreement": 0.47368421052631576,
+      "pairwise_extreme_disagreement": 0.0,
+      "all_raters_exact_agreement": 0.47368421052631576,
+      "cohen_kappa_unweighted": 0.2016806722689075,
+      "cohen_kappa_linear": 0.3790849673202614,
+      "cohen_kappa_quadratic": 0.5701357466063348
+    }
+  },
+  "round1_all_three": {
+    "n_items": 29,
+    "n_ratings": 87,
+    "n_items_ge2_raters": 29,
+    "alpha_ordinal": 0.2343692263570245,
+    "alpha_ci_low": -0.003456275914648007,
+    "alpha_ci_high": 0.45235496638954925,
+    "alpha_bootstrap_valid": 10000,
+    "alpha_nominal": 0.1585463258785943,
+    "pairwise_exact_agreement": 0.4367816091954023,
+    "pairwise_extreme_disagreement": 0.1724137931034483,
+    "all_raters_exact_agreement": 0.2413793103448276
+  },
+  "test_retest": {
+    "marem": {
+      "all_items": {
+        "n_items": 29,
+        "n_ratings": 58,
+        "n_items_ge2_raters": 29,
+        "alpha_ordinal": 0.298440065681445,
+        "alpha_ci_low": -0.08062091226736387,
+        "alpha_ci_high": 0.592722148541114,
+        "alpha_bootstrap_valid": 10000,
+        "alpha_nominal": 0.12859712230215825,
+        "pairwise_exact_agreement": 0.41379310344827586,
+        "pairwise_extreme_disagreement": 0.10344827586206896,
+        "all_raters_exact_agreement": 0.41379310344827586,
+        "cohen_kappa_unweighted": 0.1350877192982456,
+        "cohen_kappa_linear": 0.20110192837465568,
+        "cohen_kappa_quadratic": 0.2736030828516378
+      },
+      "not_discussed": {
+        "n_items": 19,
+        "n_ratings": 38,
+        "n_items_ge2_raters": 19,
+        "alpha_ordinal": 0.5549398069843796,
+        "alpha_ci_low": 0.11826029014844822,
+        "alpha_ci_high": 0.844216848940533,
+        "alpha_bootstrap_valid": 10000,
+        "alpha_nominal": 0.36344086021505384,
+        "pairwise_exact_agreement": 0.5789473684210527,
+        "pairwise_extreme_disagreement": 0.05263157894736842,
+        "all_raters_exact_agreement": 0.5789473684210527,
+        "cohen_kappa_unweighted": 0.35593220338983045,
+        "cohen_kappa_linear": 0.42809364548494977,
+        "cohen_kappa_quadratic": 0.5082352941176471
+      }
+    },
+    "marta": {
+      "all_items": {
+        "n_items": 29,
+        "n_ratings": 58,
+        "n_items_ge2_raters": 29,
+        "alpha_ordinal": 0.5121795223215102,
+        "alpha_ci_low": 0.15015656001923045,
+        "alpha_ci_high": 0.7805145046524357,
+        "alpha_bootstrap_valid": 10000,
+        "alpha_nominal": 0.4242424242424243,
+        "pairwise_exact_agreement": 0.6206896551724138,
+        "pairwise_extreme_disagreement": 0.06896551724137931,
+        "all_raters_exact_agreement": 0.6206896551724138,
+        "cohen_kappa_unweighted": 0.4157509157509157,
+        "cohen_kappa_linear": 0.4637268847795163,
+        "cohen_kappa_quadratic": 0.5152409046214357
+      },
+      "not_discussed": {
+        "n_items": 19,
+        "n_ratings": 38,
+        "n_items_ge2_raters": 19,
+        "alpha_ordinal": 0.4132928475033738,
+        "alpha_ci_low": -0.06112762011128625,
+        "alpha_ci_high": 0.769432560607568,
+        "alpha_bootstrap_valid": 10000,
+        "alpha_nominal": 0.3508771929824561,
+        "pairwise_exact_agreement": 0.5789473684210527,
+        "pairwise_extreme_disagreement": 0.10526315789473684,
+        "all_raters_exact_agreement": 0.5789473684210527,
+        "cohen_kappa_unweighted": 0.3391304347826086,
+        "cohen_kappa_linear": 0.375,
+        "cohen_kappa_quadratic": 0.41150442477876104
+      }
+    }
+  },
+  "round2_vs_harmonized_on_discussed": {
+    "marem": 0.7,
+    "marta": 0.7
+  },
+  "score_distribution": {
+    "round1_marem": {
+      "0": 11,
+      "1": 8,
+      "2": 10
+    },
+    "round1_marta": {
+      "0": 13,
+      "1": 10,
+      "2": 6
+    },
+    "round2_marem": {
+      "0": 9,
+      "1": 14,
+      "2": 6
+    },
+    "round2_marta": {
+      "0": 11,
+      "1": 11,
+      "2": 7
+    }
+  },
+  "n_discussed_items": 10
+}

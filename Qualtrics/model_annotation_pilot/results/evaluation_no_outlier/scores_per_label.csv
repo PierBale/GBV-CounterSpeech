@@ -1,0 +1,45 @@
+generator_model,label,faithfulness,answer_relevance,gold
+deepseek/deepseek-v4.1-flash-1017,1.1 threats of harm,2.0,2.0,mean
+deepseek/deepseek-v4.1-flash-1017,1.2 incitement and encouragement of harm,2.0,1.2,mean
+deepseek/deepseek-v4.1-flash-1017,2.1 descriptive attacks,2.0,1.6,mean
+deepseek/deepseek-v4.1-flash-1017,2.2 aggressive and emotive attacks,2.0,0.5,mean
+deepseek/deepseek-v4.1-flash-1017,2.3 dehumanising attacks and overt sexual objectification,2.0,1.5,mean
+deepseek/deepseek-v4.1-flash-1017,"3.1 casual use of gendered slurs, profanities, and insults",1.3333333333333333,1.0,mean
+deepseek/deepseek-v4.1-flash-1017,3.2 immutable gender differences and gender stereotypes,2.0,2.0,mean
+deepseek/deepseek-v4.1-flash-1017,3.3 backhanded gendered compliments,1.8,1.1,mean
+deepseek/deepseek-v4.1-flash-1017,3.4 condescending explanations or unwelcome advice,1.8,0.9,mean
+deepseek/deepseek-v4.1-flash-1017,4.1 supporting mistreatment of individual women,1.875,1.25,mean
+deepseek/deepseek-v4.1-flash-1017,4.2 supporting systemic discrimination against women as a group,1.9,1.7,mean
+openai/gpt-6.1-sol,1.1 threats of harm,2.0,1.3333333333333333,mean
+openai/gpt-6.1-sol,1.2 incitement and encouragement of harm,2.0,1.75,mean
+openai/gpt-6.1-sol,2.1 descriptive attacks,2.0,1.5,mean
+openai/gpt-6.1-sol,2.2 aggressive and emotive attacks,2.0,0.75,mean
+openai/gpt-6.1-sol,2.3 dehumanising attacks and overt sexual objectification,2.0,0.8,mean
+openai/gpt-6.1-sol,"3.1 casual use of gendered slurs, profanities, and insults",1.5,1.0,mean
+openai/gpt-6.1-sol,3.2 immutable gender differences and gender stereotypes,1.9,2.0,mean
+openai/gpt-6.1-sol,3.3 backhanded gendered compliments,2.0,1.7,mean
+openai/gpt-6.1-sol,3.4 condescending explanations or unwelcome advice,1.875,1.5,mean
+openai/gpt-6.1-sol,4.1 supporting mistreatment of individual women,1.8333333333333333,1.25,mean
+openai/gpt-6.1-sol,4.2 supporting systemic discrimination against women as a group,2.0,2.0,mean
+deepseek/deepseek-v4.1-flash-1017,1.1 threats of harm,2.0,2.0,harmonized
+deepseek/deepseek-v4.1-flash-1017,1.2 incitement and encouragement of harm,2.0,1.2,harmonized
+deepseek/deepseek-v4.1-flash-1017,2.1 descriptive attacks,2.0,1.6,harmonized
+deepseek/deepseek-v4.1-flash-1017,2.2 aggressive and emotive attacks,2.0,0.5,harmonized
+deepseek/deepseek-v4.1-flash-1017,2.3 dehumanising attacks and overt sexual objectification,2.0,1.5,harmonized
+deepseek/deepseek-v4.1-flash-1017,"3.1 casual use of gendered slurs, profanities, and insults",1.3333333333333333,1.0,harmonized
+deepseek/deepseek-v4.1-flash-1017,3.2 immutable gender differences and gender stereotypes,2.0,2.0,harmonized
+deepseek/deepseek-v4.1-flash-1017,3.3 backhanded gendered compliments,1.8,1.1,harmonized
+deepseek/deepseek-v4.1-flash-1017,3.4 condescending explanations or unwelcome advice,1.8,0.8,harmonized
+deepseek/deepseek-v4.1-flash-1017,4.1 supporting mistreatment of individual women,1.875,1.25,harmonized
+deepseek/deepseek-v4.1-flash-1017,4.2 supporting systemic discrimination against women as a group,1.9,1.7,harmonized
+openai/gpt-6.1-sol,1.1 threats of harm,2.0,1.3333333333333333,harmonized
+openai/gpt-6.1-sol,1.2 incitement and encouragement of harm,2.0,1.75,harmonized
+openai/gpt-6.1-sol,2.1 descriptive attacks,2.0,1.5,harmonized
+openai/gpt-6.1-sol,2.2 aggressive and emotive attacks,2.0,0.75,harmonized
+openai/gpt-6.1-sol,2.3 dehumanising attacks and overt sexual objectification,2.0,0.8,harmonized
+openai/gpt-6.1-sol,"3.1 casual use of gendered slurs, profanities, and insults",1.5,0.8333333333333334,harmonized
+openai/gpt-6.1-sol,3.2 immutable gender differences and gender stereotypes,1.9,2.0,harmonized
+openai/gpt-6.1-sol,3.3 backhanded gendered compliments,2.0,1.7,harmonized
+openai/gpt-6.1-sol,3.4 condescending explanations or unwelcome advice,1.875,1.5,harmonized
+openai/gpt-6.1-sol,4.1 supporting mistreatment of individual women,1.8333333333333333,1.25,harmonized
+openai/gpt-6.1-sol,4.2 supporting systemic discrimination against women as a group,2.0,2.0,harmonized

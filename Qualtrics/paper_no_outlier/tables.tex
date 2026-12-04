@@ -1,0 +1,69 @@
+% Paragraph Retrieval
+
+\begin{table}[t]
+\centering
+\small
+\caption{Inter-annotator agreement on context relevance, on the 29 items annotated by both annotators (A1, A2). $\alpha$: ordinal Krippendorff's alpha; $\kappa_w$: Cohen's kappa with quadratic weights; Exact: exact match, the share of items with the same score. After the discussion, both annotators annotated the 29 items again. $\uparrow$: higher is better.}
+\label{tab:context-relevance-agreement}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Annotators} & \textbf{$\alpha$} $\uparrow$ & \textbf{$\kappa_w$} $\uparrow$ & \textbf{Exact} $\uparrow$ \\
+\midrule
+\multicolumn{4}{l}{\textit{Before discussion}} \\
+A1--A2 & 0.35 & 0.34 & 0.41 \\
+\midrule
+\multicolumn{4}{l}{\textit{After discussion}} \\
+A1--A2 & 0.48 & 0.47 & 0.52 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Context relevance of the paragraphs retrieved by each embedder--reranker configuration. Mean@4 is the mean relevance of the top-4 paragraphs, from 0 (none relevant) to 2 (all relevant). nDCG@4 uses the same gains and ranges from 0 to 1 (1: the four most relevant judged paragraphs of the label, in the best order). Only the paragraphs judged by A1 or A2 count (on average 3.1 of the top-4); mean $\pm$ standard deviation over the 11 EDOS labels. $\uparrow$: higher is better; best mean in bold.}
+\label{tab:context-relevance}
+\begin{tabular}{llcc}
+\toprule
+\textbf{Embedder} & \textbf{Reranker} & \textbf{Mean@4} $\uparrow$ & \textbf{nDCG@4} $\uparrow$ \\
+\midrule
+Q3-Emb8B & Q3-Rer8B & \textbf{1.16} $\pm$ 0.45 & \textbf{0.68} $\pm$ 0.26 \\
+Q3-Emb8B & BGE-Rer & 1.09 $\pm$ 0.56 & 0.63 $\pm$ 0.26 \\
+BGE & BGE-Rer & 1.00 $\pm$ 0.57 & 0.66 $\pm$ 0.22 \\
+BGE & Q3-Rer8B & 1.00 $\pm$ 0.49 & 0.61 $\pm$ 0.24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Argument Generation
+
+\begin{table}[t]
+\centering
+\small
+\caption{Inter-annotator agreement on the cards, on the 45 cards annotated by both annotators (A1, A2), before discussion. $\alpha$: ordinal Krippendorff's alpha; $\kappa_w$: Cohen's kappa with quadratic weights; Exact: exact match, the share of cards with the same score. $\uparrow$: higher is better.}
+\label{tab:cards-agreement}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Faithfulness}} & \multicolumn{3}{c}{\textbf{Answer Relevance}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\textbf{Annotators} & \textbf{$\alpha$} $\uparrow$ & \textbf{$\kappa_w$} $\uparrow$ & \textbf{Exact} $\uparrow$ & \textbf{$\alpha$} $\uparrow$ & \textbf{$\kappa_w$} $\uparrow$ & \textbf{Exact} $\uparrow$ \\
+\midrule
+A1--A2 & 0.29 & 0.29 & 0.91 & 0.70 & 0.71 & 0.73 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Human evaluation of the cards produced by each generator. Faithfulness: support of the argument by its paragraph; Answer Relevance: relevance of the argument to the EDOS label. Both range from 0 (not relevant) to 2 (relevant). Cards judged by A1 or A2 (103 of 132); mean $\pm$ standard deviation over the 11 EDOS labels. $\uparrow$: higher is better; best mean in bold.}
+\label{tab:cards-human}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Generator} & \textbf{Faithfulness} $\uparrow$ & \textbf{Answer Relevance} $\uparrow$ \\
+\midrule
+GPT-6.1 Sol & \textbf{1.92} $\pm$ 0.15 & \textbf{1.40} $\pm$ 0.46 \\
+DeepSeek-v4.1-flash & 1.88 $\pm$ 0.20 & 1.33 $\pm$ 0.48 \\
+\bottomrule
+\end{tabular}
+\end{table}
