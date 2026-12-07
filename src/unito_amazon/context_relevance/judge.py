@@ -267,12 +267,14 @@ def annotated_pairs(config: RelevanceConfig) -> set[tuple[str, str]]:
 
 
 def run_judge(config: RelevanceConfig, versions=DEFAULT_VERSIONS, limit: int | None = None, dry_run: bool = False,
-              only_annotated: bool = False, only_previous: bool = False, repeat: bool = False) -> None:
+              only_annotated: bool = False, only_previous: bool = False, repeat: bool = False,
+              only_judged_by: str | None = None) -> None:
     """only_annotated: judge only the pairs of the human-annotation workbook (e.g. the ragas version,
     to compare it with the custom one against the annotators); only_previous: only the pairs judged
     before with other prompts (e.g. a pilot sample, judged again after a change of the prompts);
     repeat: judge again, with the same prompts, the pairs already judged with them, into
-    judgments_<run>_repeat.jsonl (self-consistency of the judge; not used by the metrics)."""
+    judgments_<run>_repeat.jsonl (self-consistency of the judge; not used by the metrics);
+    only_judged_by: only the pairs another judge model judged with the same prompts (to compare judges)."""
     if not config.judge_model:
         raise ValueError("Choose the judge model (--judge-model, an OpenRouter model id).")
     pairs = pairs_to_judge(config)
@@ -286,6 +288,11 @@ def run_judge(config: RelevanceConfig, versions=DEFAULT_VERSIONS, limit: int | N
         prompt_id = prompt_sha256(prompts, input_model)
         done = judged_keys(path, prompt_id)
         pending = [pair for pair in pairs if (pair["message_id"], pair["passage_id"]) not in done]
+        if only_judged_by:
+            other = judged_keys(config.judgments_path(only_judged_by, version), prompt_id)
+            if not other:
+                raise FileNotFoundError(f"no {version} judgments of {only_judged_by} with these prompts")
+            pending = [pair for pair in pending if (pair["message_id"], pair["passage_id"]) in other]
         if only_previous:
             previous = judged_keys(path)
             pending = [pair for pair in pending if (pair["message_id"], pair["passage_id"]) in previous]

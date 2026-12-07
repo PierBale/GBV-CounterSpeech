@@ -429,6 +429,25 @@ class GuidelinesV5CategoryRAGCounterSpeechPrompt(GuidelinesV5RAGCounterSpeechPro
         return self._build(hateful_message, retrieval_results, category)
 
 
+class GuidelinesV5CategoryCounterSpeechPrompt(GuidelinesV5CounterSpeechPrompt):
+    """counterspeech_v5 zero-shot prompt with the EDOS category of the message (no evidence): the
+    "GBV:" line and the instruction of GuidelinesV5CategoryRAGCounterSpeechPrompt, without the evidence."""
+
+    uses_category = True
+
+    def build(self, hateful_message: str, category: tuple[str, str] | None = None) -> str:
+        if category is None:
+            raise ValueError("A category (name, definition) is required.")
+        name, definition = (part.strip() for part in category)
+        if not name or not definition:
+            raise ValueError("category name and definition cannot be empty.")
+        return (f"{guidelines_v5_task(self.max_sentences)} Take into account the gender-based violence category of "
+                f"the HS described in GBV. Avoid explicitly naming the category.\n"
+                f"HS: {self._checked_message(hateful_message)}\n"
+                f"GBV: {name}: {definition}\n"
+                f"### Counter-speech:")
+
+
 class CategoryRAGCounterSpeechPrompt(RAGCounterSpeechPrompt):
     """RAG prompt that also states the (predicted) category of the statement."""
 

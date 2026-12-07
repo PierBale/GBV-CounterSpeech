@@ -50,17 +50,18 @@ def parse_counter_narrative(raw_response: str) -> tuple[str, bool]:
     if first_brace >= 0 and last_brace > first_brace:
         candidates.append(raw_response[first_brace : last_brace + 1])
 
+    # strict=False: a line break inside the string (Qwen3.5 sometimes ends it with one) is accepted.
     payloads = []
     for candidate in candidates:
         try:
-            payloads.append(json.loads(candidate))
+            payloads.append(json.loads(candidate, strict=False))
         except json.JSONDecodeError:
             continue
     if first_brace >= 0:
         # A complete JSON object followed by other text, e.g. '{"counter_speech": "..."}}}}}' when
         # greedy decoding keeps repeating the closing brace: the first object is the answer.
         try:
-            payloads.append(json.JSONDecoder().raw_decode(raw_response[first_brace:])[0])
+            payloads.append(json.JSONDecoder(strict=False).raw_decode(raw_response[first_brace:])[0])
         except json.JSONDecodeError:
             pass
 
@@ -70,5 +71,16 @@ def parse_counter_narrative(raw_response: str) -> tuple[str, bool]:
                 return getattr(model.model_validate(payload), key).strip(), True
             except ValueError:
                 continue
+
+    # The model stopped before closing the string and the object ('{"counter_speech": "text.'):
+    # the text is complete, only the closing '"}' is missing.
+    unterminated = re.fullmatch(r'\{\s*"counter_speech"\s*:\s*"((?:[^"\\]|\\.)+)', raw_response, flags=re.DOTALL)
+    if unterminated:
+        try:
+            text = json.loads(f'"{unterminated.group(1)}"', strict=False).strip()
+        except json.JSONDecodeError:
+            text = ""
+        if text:
+            return text, True
 
     return raw_response, False

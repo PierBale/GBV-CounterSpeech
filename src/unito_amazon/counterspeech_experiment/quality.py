@@ -203,7 +203,12 @@ def run_quality(config: ExperimentConfig, generations_path: Path | None = None,
     """fsc: the Factuality Score versions to compute (the others are None)."""
     path = generations_path or config.generations_path
     out = path.parent
-    records = [r for r in read_jsonl(path) if r.get("status", "ok") == "ok"]
+    if path.suffix == ".csv":  # counterspeech ablation (ablation.py): evidence ids -> texts
+        from .ablation import read_generations
+
+        records = read_generations(path)
+    else:
+        records = [r for r in read_jsonl(path) if r.get("status", "ok") == "ok"]
     texts = [r["generated_counter_speech"] or "" for r in records]
     chunk_text = {document.id: document.text for document in chunk_documents(config)}
     own, shared = premises_of(records, chunk_text)

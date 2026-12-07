@@ -24,6 +24,7 @@ Run from src:
   python context_relevance.py annotate [--per-setting 20]                       # human-validation workbook
   python context_relevance.py judge --versions ragas --only-annotated           # original ragas prompt,
                                                                                 # annotated pairs only
+  python context_relevance.py judge --judge-model deepseek/deepseek-v4.1-flash-1017 --judge-provider deepinfra/fp8       --reasoning-effort low --only-judged-by anthropic/claude-haiku-5.5   # second judge, same pairs
   python context_relevance.py agreement --versions custom ragas --workbooks A.xlsx B.xlsx
 Common options: --output-dir (default data/context_relevance), --messages-per-split N|all,
 --splits dev test, --datasets edos multiconan, --retrievers qwen3 bge_m3, --k-max 10, --eval-k 5. EDOS dev labels: EDOS Classifier/
@@ -57,6 +58,9 @@ def main() -> None:
                         help="judge: only the pairs already judged with other prompts (e.g. a pilot, after a prompt change)")
     parser.add_argument("--only-annotated", action="store_true",
                         help="judge: only the pairs of the annotation workbook (e.g. --versions ragas)")
+    parser.add_argument("--only-judged-by", metavar="MODEL",
+                        help="judge: only the pairs this other judge model judged with the same prompts "
+                             "(e.g. anthropic/claude-haiku-5.5, to compare two judges)")
     parser.add_argument("--settings", nargs="+", choices=list(SETTINGS),
                         help="judge/metrics/annotate: only these settings (default: all six)")
     parser.add_argument("--gold", action="store_true", help="EDOS: also the label settings with the gold label")
@@ -129,7 +133,7 @@ def main() -> None:
         from unito_amazon.context_relevance.judge import run_judge
 
         run_judge(config, tuple(args.versions), args.limit, args.dry_run, args.only_annotated, args.only_previous,
-                  args.repeat)
+                  args.repeat, args.only_judged_by)
     elif args.stage == "metrics":
         from unito_amazon.context_relevance.metrics import run_metrics
 

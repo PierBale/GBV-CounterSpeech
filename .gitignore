@@ -33,3 +33,4 @@ data/counterspeech_v4/indexes/chunks_qwen3-embedding-8b.faiss
 data/counterspeech_v4/indexes/chunks_qwen3-embedding-8b.faiss.json
 data/counterspeech_v4/generations.jsonl
 data/counterspeech_v4/judgments.jsonl
+CSEval prompt/runs-200/*
