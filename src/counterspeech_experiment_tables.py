@@ -425,6 +425,11 @@ def write_quality_table(summary_path) -> None:
     summary = json.loads(summary_path.read_text(encoding="utf-8"))
     generations = summary_path.parent / "generations.jsonl"
     first = next(iter(read_jsonl(generations)), {}) if generations.exists() else {}
+    if not first and (csv_path := summary_path.parent / "generations.csv").exists():  # counterspeech ablation
+        import csv
+
+        with csv_path.open(newline="", encoding="utf-8") as stream:
+            first = next(csv.DictReader(stream), {})
     model = first.get("generation_model", "generated")
     model = {"google/gemma-4-E4B-it": "Gemma-4-E4B"}.get(model, model)
     out = summary_path.parent / "quality.tex"

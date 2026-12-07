@@ -12,7 +12,8 @@
 #   sbatch run_counterspeech_ablation.sh                         # retrieve, plan, generate
 #   STAGES="generate" sbatch run_counterspeech_ablation.sh
 #   STAGES="generate" EXTRA="--limit 42" sbatch run_counterspeech_ablation.sh   # quick test
-#   STAGES="quality" sbatch run_counterspeech_ablation.sh        # toxicity, FSC, intrinsic metrics
+#   STAGES="quality" sbatch run_counterspeech_ablation.sh        # toxicity, FSC own, reference-free
+#     and reference-based (Multi-Target CONAN) metrics
 # Every stage resumes, except retrieve, which rewrites the rankings (skipped if they exist).
 
 source ~/mambaforge/etc/profile.d/conda.sh
@@ -69,7 +70,8 @@ for stage in $STAGES; do
         --output-dir "$OUTPUT_DIR" --messages-per-dataset "$MESSAGES" --generators "$GENERATOR" $EXTRA)
       ;;
     quality)
-      (cd "$SRC_DIR" && python counterspeech_experiment.py quality \
+      # FSC only against the evidence given to each system (own); zero-shot has none.
+      (cd "$SRC_DIR" && python counterspeech_experiment.py quality --fsc own \
         --generations "$OUTPUT_DIR/$GENERATOR/generations.csv")
       ;;
     *)
