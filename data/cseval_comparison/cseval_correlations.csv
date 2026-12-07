@@ -1,0 +1,16 @@
+source,level,judge,relevance_rho,relevance_tau,aggressiveness_rho,aggressiveness_tau,coherence_rho,coherence_tau,suitableness_rho,suitableness_tau,avg_rho,avg_tau
+paper,sample,GPT-4 (Auto-CSEval),0.687,0.637,0.447,0.425,0.600,0.506,0.567,0.504,0.575,0.518
+paper,sample,GPT-4 (G-EVAL),0.626,0.572,0.379,0.351,0.582,0.488,0.524,0.464,0.528,0.469
+paper,sample,Mistral (Auto-CSEval),0.372,0.332,0.291,0.268,0.349,0.293,0.363,0.333,0.344,0.306
+ours,sample,GPT-6 Luna (G-EVAL),0.224,0.203,0.042,0.025,0.440,0.403,0.435,0.414,0.285,0.261
+ours,sample,GPT-6 Luna (Auto-CSEval),0.511,0.480,-0.069,-0.085,0.473,0.436,0.406,0.386,0.330,0.304
+ours,sample,Claude Haiku 5.5 (G-EVAL),0.229,0.195,-0.006,-0.022,0.286,0.264,0.239,0.228,0.187,0.166
+ours,sample,Claude Haiku 5.5 (Auto-CSEval),0.225,0.203,-0.013,-0.024,0.282,0.254,0.253,0.240,0.187,0.168
+ours,sample,DeepSeek v4.1 Flash (G-EVAL),0.282,0.247,-0.031,-0.056,0.247,0.223,0.425,0.414,0.231,0.207
+ours,sample,DeepSeek v4.1 Flash (Auto-CSEval),0.300,0.271,-0.067,-0.085,0.275,0.248,0.374,0.350,0.220,0.196
+ours,dataset,GPT-6 Luna (G-EVAL),0.359,0.316,0.106,0.094,0.356,0.296,0.359,0.325,0.295,0.258
+ours,dataset,GPT-6 Luna (Auto-CSEval),0.387,0.342,0.027,0.024,0.404,0.349,0.445,0.401,0.316,0.279
+ours,dataset,Claude Haiku 5.5 (G-EVAL),0.327,0.278,0.087,0.076,0.320,0.276,0.305,0.275,0.260,0.226
+ours,dataset,Claude Haiku 5.5 (Auto-CSEval),0.324,0.278,0.068,0.060,0.316,0.274,0.298,0.272,0.252,0.221
+ours,dataset,DeepSeek v4.1 Flash (G-EVAL),0.357,0.296,0.077,0.067,0.375,0.322,0.371,0.337,0.295,0.256
+ours,dataset,DeepSeek v4.1 Flash (Auto-CSEval),0.367,0.311,0.049,0.044,0.380,0.332,0.374,0.329,0.292,0.254

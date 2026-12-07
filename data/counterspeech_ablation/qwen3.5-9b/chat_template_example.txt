@@ -1,0 +1,106 @@
+<|im_start|>system
+Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.
+GUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Counter HS with evidence and reliable sources. Respond with kindness and respect.
+
+Return valid JSON only:
+{
+  "counter_speech": "string"
+}<|im_end|>
+<|im_start|>user
+EVIDENCE:
+[1] Section: Femicide > Introduction
+
+Femicide is not an isolated crime. It is the most visible and irreversible expression of the system of male violence that limits women’s freedom and equality in all areas of life. Naming it, documenting it, and understanding its patterns are crucial steps in preventing future killings and achieving justice for all women whose lives have been taken by gender-based violence (GBV).
+
+Feminist organisations have been central to naming, documenting, and politicising femicide. Long before official data collection began, women’s rights groups exposed the scale and patterns of gender-related killings of women and girls, challenging the silence of state institutions and the normalisation of male violence. Their activism continues to drive visibility, accountability, and policy change at local, national, and international levels.
+
+[2] Section: What is sexism?
+
+Sexism is linked to beliefs around the fundamental nature of women and men and the roles they should play in society. Sexist assumptions about women and men, which manifest themselves as gender stereotypes, can rank one gender as superior to another. Such hierarchical thinking can be conscious and hostile, or it can be unconscious, manifesting itself as unconscious bias. Sexism can touch everyone, but women are particularly affected.
+
+Despite legal frameworks set up across the EU to prevent discrimination and promote equality, women are still under-represented in decision-making roles, left out of certain sectors of the economy, primarily responsible for unpaid care work, paid less than men and disproportionately subject to gender-based violence. Sexist attitudes, practices and behaviour contribute to these inequalities.
+
+[3] Section: ALERT! > ANTI-FEMINIST TACTICS AND NARRATIVES ONLINE
+
+Tactics are the different methods of attack used by men’s groups to oppose
+gender equality. Narratives are the discourses they create and spread to discredit
+feminists and promote a patriarchal agenda. The figure below shows the most
+prominent narratives and tactics used in the so-called manosphere globally. The
+research mentioned above found that online tactics are consistent with the tactics
+outlined in the sources below.
+
+TACTICS
+
+DEFLECT
+
+Shifting the focus away from women’s rights issues
+
+DENY
+
+Denying the validity of gender equality and women’s rights issues
+
+DISCOUNT
+
+Minimizing the importance of gender equality and women’s rights issues
+
+THREATEN
+
+Threatening to harm women and women’s rights activists
+
+FLIPPING THE NARRATIVE
+
+Countering feminist claims with opposing narratives (positively) centring on men
+
+DISCREDIT
+
+Casting doubts on the legitimacy, motives and methods of women’s rights activists
+
+DIVIDE
+
+Disrupting the unity between women’s rights activists
+
+NARRATIVES
+
+JUSTIFYING VIOLENCE AND
+HOSTILITY TOWARDS WOMEN !
+
+JUSTIFYING THE BELITTLING
+OF WOMEN
+
+PORTRAYING MEN AS VICTIMS
+OF GENDER EQUALITY
+
+JUSTIFYING THE EXCLUSION
+OF WOMEN
+
+PROMOTION OF PATRIARCHY AND
+MALE PRIVILEGE
+
+https://t.ly/MotxS Source: UN Women. 2021. ''Online Opposition to Gender Equality: Understanding opposition to gender equality and feminism in the virtual space''. Unpublished report.
+
+[4] Section: Why women’s specialist services matter > The threat of gender neutrality
+
+Despite decades of evidence that gender-responsive specialist services are more effective than generic approaches in supporting survivors of VAWG, Europe faces a growing threat from gender-neutral policies. This shift has moved beyond far-right politics into mainstream discourse, making it more insidious.
+
+Politically, gender neutrality serves to diminish the perceived impact of VAWG by claiming gender equality has been achieved. It falsely equates VAWG with violence against men, ignoring that approximately 90% of perpetrators of gender-based violence against women (GBVAW) are men, and women face disproportionate risks across every form of violence.
+
+Gender neutrality also ignores that societal gender inequality persists across employment, leadership, pay equity, care responsibilities, political representation, and online violence. True progress requires equity, investing more in women’s rights and dismantling structures that undervalue women. We cannot reach equality by treating everyone identically when starting conditions are fundamentally unequal.
+
+Economically, gender-neutral approaches are presented as cost-saving measures in times of austerity, allowing governments to consolidate services and reduce spending. This logic treats WSS as expendable, positioning generic victim support as adequate. It is not. Evidence shows that this apparent cost-saving is a false economy that will ultimately cost Europe far more.
+
+[5] Section: CM/Rec(2019)1<sup>1</sup>
+
+Affirming that sexism is reinforced by gender stereotypes affecting women and men, girls and boys, and runs counter to achieving gender equality and inclusive societies;
+
+Noting that sexism constitutes a barrier to the empowerment of women and girls, who are disproportionately affected by sexist behaviour; and further noting that gender stereotypes and inherent biases shape the norms, behaviour and expectations of men and boys, and therefore lead to sexist acts;
+
+Concerned that sexism is linked to violence against women and girls, whereby acts of “everyday” sexism are part of a continuum of violence creating a climate of intimidation, fear, discrimination, exclusion and insecurity which limits opportunities and freedom;
+Respond to the hateful message (HS) below by writing a short counter-speech that is respectful, persuasive, self-contained, and suitable for social media (maximum 2 sentences). Ground your response in the EVIDENCE above and take into account the gender-based violence category of the HS described in GBV. Avoid explicitly referring to the evidence or naming the category.
+HS: Feminism is a political ideology and philosophy and a distraction from the real issues that we face.
+GBV: supporting systemic discrimination against women as a group: Expressing support for systemic discrimination of women as a group. Support can be shown by denying, understating, or seeking to justify such discrimination.
+### Counter-speech:<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

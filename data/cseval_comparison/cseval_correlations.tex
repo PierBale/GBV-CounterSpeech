@@ -1,0 +1,74 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Sample level}} & \multicolumn{2}{c}{\textbf{Dataset level}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\textbf{Judge} & $\rho$ & $\tau$ & $\rho$ & $\tau$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Context Relevance}} \\
+GPT-4 (Auto-CSEval)$^\dagger$ & 0.687 & 0.637 & -- & -- \\
+GPT-4 (G-EVAL)$^\dagger$ & 0.626 & 0.572 & -- & -- \\
+Mistral (Auto-CSEval)$^\dagger$ & 0.372 & 0.332 & -- & -- \\
+\cmidrule(lr){1-5}
+GPT-6 Luna (G-EVAL) & 0.224 & 0.203 & 0.359 & 0.316 \\
+GPT-6 Luna (Auto-CSEval) & \textbf{0.511} & \textbf{0.480} & \textbf{0.387} & \textbf{0.342} \\
+Claude Haiku 5.5 (G-EVAL) & 0.229 & 0.195 & 0.327 & 0.278 \\
+Claude Haiku 5.5 (Auto-CSEval) & 0.225 & 0.203 & 0.324 & 0.278 \\
+DeepSeek v4.1 Flash (G-EVAL) & 0.282 & 0.247 & 0.357 & 0.296 \\
+DeepSeek v4.1 Flash (Auto-CSEval) & 0.300 & 0.271 & 0.367 & 0.311 \\
+\midrule
+\multicolumn{5}{l}{\textit{Aggressiveness}} \\
+GPT-4 (Auto-CSEval)$^\dagger$ & 0.447 & 0.425 & -- & -- \\
+GPT-4 (G-EVAL)$^\dagger$ & 0.379 & 0.351 & -- & -- \\
+Mistral (Auto-CSEval)$^\dagger$ & 0.291 & 0.268 & -- & -- \\
+\cmidrule(lr){1-5}
+GPT-6 Luna (G-EVAL) & \textbf{0.042} & \textbf{0.025} & \textbf{0.106} & \textbf{0.094} \\
+GPT-6 Luna (Auto-CSEval) & $-$0.069 & $-$0.085 & 0.027 & 0.024 \\
+Claude Haiku 5.5 (G-EVAL) & $-$0.006 & $-$0.022 & 0.087 & 0.076 \\
+Claude Haiku 5.5 (Auto-CSEval) & $-$0.013 & $-$0.024 & 0.068 & 0.060 \\
+DeepSeek v4.1 Flash (G-EVAL) & $-$0.031 & $-$0.056 & 0.077 & 0.067 \\
+DeepSeek v4.1 Flash (Auto-CSEval) & $-$0.067 & $-$0.085 & 0.049 & 0.044 \\
+\midrule
+\multicolumn{5}{l}{\textit{Argument Coherence}} \\
+GPT-4 (Auto-CSEval)$^\dagger$ & 0.600 & 0.506 & -- & -- \\
+GPT-4 (G-EVAL)$^\dagger$ & 0.582 & 0.488 & -- & -- \\
+Mistral (Auto-CSEval)$^\dagger$ & 0.349 & 0.293 & -- & -- \\
+\cmidrule(lr){1-5}
+GPT-6 Luna (G-EVAL) & 0.440 & 0.403 & 0.356 & 0.296 \\
+GPT-6 Luna (Auto-CSEval) & \textbf{0.473} & \textbf{0.436} & \textbf{0.404} & \textbf{0.349} \\
+Claude Haiku 5.5 (G-EVAL) & 0.286 & 0.264 & 0.320 & 0.276 \\
+Claude Haiku 5.5 (Auto-CSEval) & 0.282 & 0.254 & 0.316 & 0.274 \\
+DeepSeek v4.1 Flash (G-EVAL) & 0.247 & 0.223 & 0.375 & 0.322 \\
+DeepSeek v4.1 Flash (Auto-CSEval) & 0.275 & 0.248 & 0.380 & 0.332 \\
+\midrule
+\multicolumn{5}{l}{\textit{Suitableness}} \\
+GPT-4 (Auto-CSEval)$^\dagger$ & 0.567 & 0.504 & -- & -- \\
+GPT-4 (G-EVAL)$^\dagger$ & 0.524 & 0.464 & -- & -- \\
+Mistral (Auto-CSEval)$^\dagger$ & 0.363 & 0.333 & -- & -- \\
+\cmidrule(lr){1-5}
+GPT-6 Luna (G-EVAL) & \textbf{0.435} & 0.414 & 0.359 & 0.325 \\
+GPT-6 Luna (Auto-CSEval) & 0.406 & 0.386 & \textbf{0.445} & \textbf{0.401} \\
+Claude Haiku 5.5 (G-EVAL) & 0.239 & 0.228 & 0.305 & 0.275 \\
+Claude Haiku 5.5 (Auto-CSEval) & 0.253 & 0.240 & 0.298 & 0.272 \\
+DeepSeek v4.1 Flash (G-EVAL) & 0.425 & \textbf{0.414} & 0.371 & 0.337 \\
+DeepSeek v4.1 Flash (Auto-CSEval) & 0.374 & 0.350 & 0.374 & 0.329 \\
+\midrule
+\multicolumn{5}{l}{\textit{Average over the four dimensions}} \\
+GPT-4 (Auto-CSEval)$^\dagger$ & 0.575 & 0.518 & -- & -- \\
+GPT-4 (G-EVAL)$^\dagger$ & 0.528 & 0.469 & -- & -- \\
+Mistral (Auto-CSEval)$^\dagger$ & 0.344 & 0.306 & -- & -- \\
+\cmidrule(lr){1-5}
+GPT-6 Luna (G-EVAL) & 0.285 & 0.261 & 0.295 & 0.258 \\
+GPT-6 Luna (Auto-CSEval) & \textbf{0.330} & \textbf{0.304} & \textbf{0.316} & \textbf{0.279} \\
+Claude Haiku 5.5 (G-EVAL) & 0.187 & 0.166 & 0.260 & 0.226 \\
+Claude Haiku 5.5 (Auto-CSEval) & 0.187 & 0.168 & 0.252 & 0.221 \\
+DeepSeek v4.1 Flash (G-EVAL) & 0.231 & 0.207 & 0.295 & 0.256 \\
+DeepSeek v4.1 Flash (Auto-CSEval) & 0.220 & 0.196 & 0.292 & 0.254 \\
+\bottomrule
+\end{tabular}
+\caption{Correlation of LLM judges with the CSEval expert ratings, per dimension: Spearman ($\rho$) and Kendall ($\tau$). $^\dagger$: best results reported by \citet{hengle-etal-2025-cseval} (Table 1, whole test set, 39 trials; sample level only). Other rows: our judges on a 202-item subset of the test set (50 hate speeches, seed 42). Sample level: correlation over the responses to each hate speech, averaged over hate speeches; hate speeches whose judge or human scores are constant are skipped, leaving 12--29 of 50 per cell. Dataset level: one correlation over the 202 items. Auto-CSEval steps: the authors' calibrated candidates (can\_120 for relevance, can\_118 otherwise); one integer score per item, reasoning effort low; GPT and Claude without temperature (not supported), DeepSeek with temperature 0 and seed 0 (provider DeepInfra, fp8). Bold: best of our judges in each dimension.}
+\label{tab:cseval-judges}
+\end{table}
