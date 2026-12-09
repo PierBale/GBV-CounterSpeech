@@ -34,7 +34,7 @@ PROJECT_DIR="$(cd "$SRC_DIR/.." && pwd)"
 RANKINGS_DIR="${RANKINGS_DIR:-$PROJECT_DIR/data/context_relevance_ablation}"
 OUTPUT_DIR="${OUTPUT_DIR:-$PROJECT_DIR/data/counterspeech_ablation}"
 MESSAGES="${MESSAGES:-all}"
-GENERATOR="${GENERATOR:-qwen3.5-9b}"
+GENERATOR="${GENERATOR:-qwen3-235b-a22b-2507}"
 STAGES="${STAGES:-retrieve plan generate}"
 EXTRA="${EXTRA:-}"
 

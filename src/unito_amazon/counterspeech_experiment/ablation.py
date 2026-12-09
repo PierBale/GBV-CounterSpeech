@@ -42,7 +42,7 @@ from .retrieval import card_documents, chunk_documents, label_definitions
 
 # Generators (HuggingFace, greedy decoding). "enabled": False -> refused unless switched on here.
 GENERATORS = {
-    "qwen3.5-9b": {"model": "Qwen/Qwen3.5-9B", "dtype": "bfloat16", "batch_size": 16, "enabled": True},
+    "qwen3.5-9b": {"model": "Qwen/Qwen3.5-9B", "dtype": "bfloat16", "batch_size": 16, "enabled": False},
     # 235B parameters (22B active): several GPUs (device_map="auto"); in bfloat16 about 470 GB of weights.
     "qwen3-235b-a22b-2507": {"model": "Qwen/Qwen3-235B-A22B-Instruct-2507", "dtype": "bfloat16", "batch_size": 8,
                              "enabled": True},
