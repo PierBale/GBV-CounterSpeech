@@ -160,7 +160,7 @@ def write_workbook(path: Path, rows: list[dict], sheets: list[str], guidelines: 
 def read_annotations(path: Path, key_path: Path) -> tuple[list[dict], list[str]]:
     """The annotated workbook joined with its key: one record per answered id with the preferred
     system, and the ids left unanswered. Sheets without the evaluation columns (e.g. the
-    "Export Summary" that Numbers adds when exporting to Excel) are ignored."""
+    "Export Summary" that Numbers adds when exporting to Excel, or the Guidelines) are ignored."""
     from openpyxl import load_workbook
 
     # Keys with a "sheet" column (--generations workbooks): ids repeat across sheets.
@@ -171,7 +171,8 @@ def read_annotations(path: Path, key_path: Path) -> tuple[list[dict], list[str]]
     for sheet in workbook.worksheets:
         rows = sheet.iter_rows(values_only=True)
         header = [str(value).strip() if value is not None else "" for value in next(rows, ())]
-        if not any(header[:len(HEADERS)] == list(headers(answers)) for answers in (ANSWERS, ANSWERS_NEITHER)):
+        # Only the first five columns: the comment headers may be in Italian or English.
+        if not any(header[:5] == list(headers(answers))[:5] for answers in (ANSWERS, ANSWERS_NEITHER)):
             continue
         for values in rows:
             if values[0] is None:

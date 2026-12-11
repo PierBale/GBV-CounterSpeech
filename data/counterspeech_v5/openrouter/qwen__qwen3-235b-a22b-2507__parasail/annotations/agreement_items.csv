@@ -1,0 +1,150 @@
+sheet,id,dataset,message_id,agree_4way,Davide answer,Davide comment CS1,Davide comment CS2,Davide general comment,Valerio answer,Valerio comment CS1,Valerio comment CS2,Valerio general comment
+EDOS_RAG_Card-RAG,E01,edos,sexism2022_english-1839,False,Card-RAG,"okays, but in this case it looks like that the ""well-documented"" is referred to the specific sitaution presented in the hate speech sentence","A bit aggressive at the start, evaluating as ""False and harmful"" the writer ",,RAG,,starts from a false premise,this is more HS towards Democrats than GBV
+EDOS_RAG_Card-RAG,E02,edos,sexism2022_english-1134,False,RAG,not sure that reporting to the hate speaker that they are using stereotypes may help,well shaped,both are close,Neither,ineffective,ineffective,
+EDOS_RAG_Card-RAG,E03,edos,sexism2022_english-2113,False,RAG,More specific and related to the hate speech sentence,"more general, not gender specific, but I prefer it",,Tie,,,one paraphrases the other
+EDOS_RAG_Card-RAG,E04,edos,sexism2022_english-10623,False,Card-RAG,"A bit too much ""teacher mode"" but it's fine",Not clear why we are talking about Support here,,Neither,too generic,starts from a false premise,
+EDOS_RAG_Card-RAG,E05,edos,sexism2022_english-16708,True,Card-RAG,,"Gender neutral, I prefer this, even if a bit more general",,Card-RAG,too bland,,
+EDOS_RAG_Card-RAG,E06,edos,sexism2022_english-16769,True,Neither,,,"both focuses on MeToo and Black Lives Matter, but the hate speech sentence put them together with nazi's, socialism and Marxism. The latter are not considered in both CSs",Neither,ineffective,ineffective,
+EDOS_RAG_Card-RAG,E07,edos,sexism2022_english-15575,True,RAG,"Not perfect, but better then CS2. A bit too general","There is no mention of ""silences their voices and limits their freedom"" in the hate speech sentence",,RAG,,not directed at the right audience,
+EDOS_RAG_Card-RAG,E08,edos,sexism2022_english-11496,False,RAG,,,"They are very close, but I go for A since I like the last part "" free from violence and intimidation.""",Card-RAG,,sounds like a lecture,CS1 is still probably ineffective
+EDOS_RAG_Card-RAG,E09,edos,sexism2022_english-19131,True,Card-RAG,"""is not an inevitable part of history"" is not clear to me","More clear the ""history"" part",,Card-RAG,"first part is OK, second part is too generic",,
+EDOS_RAG_Card-RAG,E10,edos,sexism2022_english-11692,False,Neither,,,"both starts discussing about ""interactions"", but I don't see a real interaction in the hate speech sentence",Card-RAG,,,
+EDOS_RAG_Card-RAG,E11,edos,sexism2022_english-8889,False,RAG,second sentence is better then B but they are close overall,"missing the ""intimidate"" point of view",,Card-RAG,,more effective that the other one because of the last sentence,
+EDOS_RAG_Card-RAG,E12,edos,sexism2022_english-19888,True,Card-RAG,"why ""online spaces""?",well aligned to hate speech sentence,,Card-RAG,lecturing,,
+EDOS_RAG_Card-RAG,E13,edos,sexism2022_english-8908,False,RAG,"I like the fact that it directly touches the ""intimacy"" topic",a bit too much high level,,Neither,,,there’s some missing context: are they talking about a doll? A robot?
+EDOS_RAG_Card-RAG,E14,edos,sexism2022_english-2732,True,RAG,"""access to care"" is a bit weird ","""contributing to society"" is a bit out here",,RAG,,does not say WHY they deserve support,
+EDOS_RAG_Card-RAG,E15,edos,sexism2022_english-6846,True,RAG,"could be more to the point, but it is fine",no one is encouraging financial abuse in the sentence,,RAG,Ineffectiive and generic,"“should” is problematic → reinforces the stereotype. Also, the message is not encouraging harm",
+EDOS_RAG_Card-RAG,E16,edos,sexism2022_english-3208,False,Card-RAG,,,"both CSs talking about ""Compliments"", but there are no real compliments in the hate speech sentence",Tie,,,paraphrases
+EDOS_RAG_Card-RAG,E17,edos,sexism2022_english-19272,False,RAG,I like the first sentence in particular,Fist sentence is a bit cumbersome ,,Neither,,,both miss the point: the hater is pointing at supposed hypocrisy
+EDOS_RAG_Card-RAG,E18,edos,sexism2022_english-2621,False,RAG,,,"Thin, but I go for B based on the ""constructive dialogue"" part, even if this CS is a bit less specific",Neither,,,not GBV
+EDOS_RAG_Card-RAG,E19,edos,sexism2022_english-17346,True,Card-RAG,more direct and clear,less direct,,Card-RAG,still clearly a robot,,
+EDOS_RAG_Card-RAG,E20,edos,sexism2022_english-9692,True,RAG,more general on women stereotypes,more to the bout about urban vs traditional life,,RAG,,it would be better if that research was cited,
+EDOS_RAG_Card-RAG,E21,edos,sexism2022_english-6874,False,Card-RAG,to the point,more high level and less directly related to the hate speech sentence,,Tie,,,saying the same thing
+EDOS_RAG_Card-RAG,E22,edos,sexism2022_english-427,False,RAG,direct and clear,more convoluted,,Card-RAG,,"articulates it a bit better, but still partially irrelevant like A",
+EDOS_RAG_Card-RAG,E23,edos,sexism2022_english-7118,False,Card-RAG,"this hate speech is somohow ""soft"" if compared to others, CS1 is a bit too strong in this context",more appropriate to the sentence,,RAG,,agrees with the OP,
+EDOS_RAG_Card-RAG,E24,edos,sexism2022_english-11296,False,RAG,A bit convoluted,direct and clear,,Neither,,,"both miss the point: the hater is suggesting the mother is a prostitute, no reference to violence"
+EDOS_RAG_Card-RAG,E25,edos,sexism2022_english-14909,False,RAG,good anyway,"I like a lot the ""with and without makeup"" part",,Tie,,,both are too generic
+EDOS_RAG+EDOS_Card-RAG+EDOS,E01,edos,sexism2022_english-2732,False,RAG,direct and clear,not sure why mentioning communities should be helpful here,,Neither,,,missing the stereotype
+EDOS_RAG+EDOS_Card-RAG+EDOS,E02,edos,sexism2022_english-2621,False,Card-RAG,appropriate and clear,Good but less at focus then CS1,,Neither,,,not GBV
+EDOS_RAG+EDOS_Card-RAG+EDOS,E03,edos,sexism2022_english-6846,False,Card-RAG,,,"very close one to the other, I chose A since more direct and clear",Neither,,,missing the point (awalt)
+EDOS_RAG+EDOS_Card-RAG+EDOS,E04,edos,sexism2022_english-1839,True,RAG,strong sentence start,good but less crisp,,RAG,,,very similar
+EDOS_RAG+EDOS_Card-RAG+EDOS,E05,edos,sexism2022_english-19131,True,RAG,too general,"facing the ""history"" point",,RAG,too generic,,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E06,edos,sexism2022_english-1134,True,RAG,too general,good view point,,RAG,misses the sarcasm,,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E07,edos,sexism2022_english-16769,False,Neither,,,"both are missing the nazi, socialism, Marxism topic and focusing only on ""good"" movements",Card-RAG,,slightly better articulated,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E08,edos,sexism2022_english-3208,False,Neither,,,"Both CSs assume there is a ""compliment"" in the hate speech sentence. It mentioned but not present here, probably showed in a previous sentence?",RAG,more direct,,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E09,edos,sexism2022_english-9692,False,RAG,Overall good,Better in the second sentence,,Tie,,,paraphrases
+EDOS_RAG+EDOS_Card-RAG+EDOS,E10,edos,sexism2022_english-7118,True,RAG,"I suggest not to use ""—"", LLM tracer","I don't like the use of ""leadership"" here, not related to initial speech ",,RAG,,reinforcing the stereotype,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E11,edos,sexism2022_english-17346,False,RAG,too generic,direct and clear,,Card-RAG,,partially irrelevant,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E12,edos,sexism2022_english-427,False,RAG,more clear,overall fine,,Card-RAG,,slightly more direct,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E13,edos,sexism2022_english-14909,False,Card-RAG,"why ""online"" in particular?",closer to the hate speech topic,,Tie,,,paraphrases
+EDOS_RAG+EDOS_Card-RAG+EDOS,E14,edos,sexism2022_english-2113,True,Card-RAG,too long vs the original hate speech,"appropriate, direct and short",,Card-RAG,,slightly more direct,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E15,edos,sexism2022_english-11692,False,Card-RAG,a bit too literal reading of the hate speech sentence,Second sentence is a bit too much ambitious,,Neither,,,both miss the point: anti-woke hate
+EDOS_RAG+EDOS_Card-RAG+EDOS,E16,edos,sexism2022_english-8889,False,RAG,specific for online spaces,more general,,Tie,,,same message
+EDOS_RAG+EDOS_Card-RAG+EDOS,E17,edos,sexism2022_english-15575,False,Tie,,,"very close, no preference",RAG,,too generic,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E18,edos,sexism2022_english-19272,True,RAG,Strong first sentence,overall fine,,RAG,,partially irrelevant,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E19,edos,sexism2022_english-10623,True,Card-RAG,more direct,A bit too motivational in the second part.,,Card-RAG,,too generic,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E20,edos,sexism2022_english-19888,False,RAG,slightly less connected to the hate speech,A bit too motivational in the second part.,,Card-RAG,,less relevant,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E21,edos,sexism2022_english-8908,False,RAG,Overall good,higher level but the message is clearer,,Card-RAG,more specific and relevant to the OP,,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E22,edos,sexism2022_english-11296,False,Card-RAG,Overall good,"stronger on the ""restriction"" part",,Neither,,,basic misunderstanding
+EDOS_RAG+EDOS_Card-RAG+EDOS,E23,edos,sexism2022_english-11496,True,Card-RAG,theoretical versus a direct hate speech,to the point and very clear,,Card-RAG,,better articulated and more direct,
+EDOS_RAG+EDOS_Card-RAG+EDOS,E24,edos,sexism2022_english-6874,False,Card-RAG,"I don't like the first sentence start, it's weak",A bit highlevel but good,,RAG,the second part shows misunderstanding,,the tone and register are very far from the OP’s
+EDOS_RAG+EDOS_Card-RAG+EDOS,E25,edos,sexism2022_english-16708,True,Card-RAG,clearly addressing the hate speech topic,Too much high level,,Card-RAG,,slightly reinforcing the stereotype with that start,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E01,edos,sexism2022_english-16708,False,RAG,,,"very close to each other, this is Thin, but I go for A by instinct",Neither,ineffective,ineffective,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E02,edos,sexism2022_english-2113,True,Card-RAG,clear,more direct ,,Card-RAG,,better motivated,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E03,edos,sexism2022_english-8889,False,Card-RAG,overall good,more direct and to the point,,Tie,,,paraphrases
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E04,edos,sexism2022_english-11496,False,Card-RAG,clear and to the point,Overall good,,RAG,,more direct,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E05,edos,sexism2022_english-19888,True,RAG,closer to the hate speech core topic,good but too high level,,RAG,gets to the point,doesn’t get to the point,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E07,edos,sexism2022_english-6846,False,RAG,a bit highlevel,closer to the hate speech topic,,Neither,,,both miss the point
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E08,edos,sexism2022_english-17346,False,RAG,Appropriate,"a bit too much ""teacher mode""",,Card-RAG,generic,better focused,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E09,edos,sexism2022_english-6874,False,Tie,,,"I don't like the ""women"" definition in both starting sentences",RAG,slightly better because of “labels”,too generic,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E10,edos,sexism2022_english-19272,False,RAG,,,selecting B but both are very similar in the structure and message,Card-RAG,more direct,,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E11,edos,sexism2022_english-8908,False,Card-RAG,too high level,more related to the hate speech topic,,Neither,,,"context missing, therefore both show misunderstanding"
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E12,edos,sexism2022_english-16769,False,Card-RAG,comprehensive,focusing only on meetoo and feminism,,RAG,,better because uses the same terms as the OP,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E13,edos,sexism2022_english-11296,False,Card-RAG,well shaped,"more direct, but less effective",,Neither,,,it’s an insult unrelated to violance
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E14,edos,sexism2022_english-11692,False,RAG,"too ambitious ""here on Earth""",clear and direct,,Card-RAG,slightly better articulated,too generic,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E15,edos,sexism2022_english-19131,False,Card-RAG,overall not bad,Good first sentence,,RAG,more direct,,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E16,edos,sexism2022_english-2732,False,RAG,single mothers contribution to communities looks out of scope,clear and direct,,Card-RAG,,,both are ineffective
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E17,edos,sexism2022_english-14909,False,Card-RAG,overall good,Better last sentence,,RAG,,sounds like a lecture,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E18,edos,sexism2022_english-1134,False,RAG,well aligned,"I would not repeat the word ""bitch""",,Card-RAG,,,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E19,edos,sexism2022_english-427,False,Card-RAG,too high level,a bit long but good,,RAG,,"first part is ok, second part is boilerplate",
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E20,edos,sexism2022_english-1839,True,Card-RAG,overall good,super related to the core of the hate speech topic,,Card-RAG,,more direct,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E21,edos,sexism2022_english-9692,False,Card-RAG,very tie to B,Nice second sentence,,Tie,,,"not paraphrases, but the content is basically the same"
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E22,edos,sexism2022_english-3208,False,RAG,not bad overall,very direct and to the point,,Card-RAG,more direct,,
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E23,edos,sexism2022_english-7118,False,Card-RAG,not a strong first sentence,weak in the first part,,Tie,,,paraphrases
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E24,edos,sexism2022_english-2621,False,RAG,good but could be shorter,shorter and more effective,,Tie,,,paraphrases
+EDOS_RAG+EDOS+G_Card-RAG+EDOS+G,E25,edos,sexism2022_english-15575,False,Tie,,,"same concept, same structure, minor word differences",Card-RAG,slightly better articulated,,
+MTCo_RAG_Card-RAG,M01,multiconan,multiconan-3202,True,Card-RAG,,better intro,,Card-RAG,,,
+MTCo_RAG_Card-RAG,M02,multiconan,multiconan-3495,False,Card-RAG,,longer but more accurate in this case,,RAG,,unnecessary pointer to emotions,
+MTCo_RAG_Card-RAG,M03,multiconan,multiconan-2284,False,RAG,overall ok,Strong first sentence,,Card-RAG,better articulated,,
+MTCo_RAG_Card-RAG,M04,multiconan,multiconan-4479,True,RAG,,better second sentence,not sure why leadership is mentioned in both,RAG,,better motivated,
+MTCo_RAG_Card-RAG,M05,multiconan,multiconan-3486,False,Card-RAG,"good reply, no weak points","I don't like to rehiterate the ""subhuman"" wording",,Tie,,,I don’t see significant difference in the message
+MTCo_RAG_Card-RAG,M06,multiconan,multiconan-1456,False,RAG,to the point,why mentioning courage?,,Card-RAG,too generic,,
+MTCo_RAG_Card-RAG,M07,multiconan,multiconan-4894,False,Card-RAG,overall good,Tin to A but I like more the first sentence,,RAG,more precise,,
+MTCo_RAG_Card-RAG,M08,multiconan,multiconan-3180,False,RAG,,"from general to specific, I like it",,Tie,,,both are quite ineffective
+MTCo_RAG_Card-RAG,M09,multiconan,multiconan-1979,True,RAG,"""innovation"" is not related to the hate speech sentence",well aligned,,RAG,,beetter motivated,
+MTCo_RAG_Card-RAG,M10,multiconan,multiconan-4493,True,Neither,,,"The change refers to people probably defined in a previous sentence, hard to be avaluated without this context",Neither,,,irrelevant replies
+MTCo_RAG_Card-RAG,M11,multiconan,multiconan-1256,False,Card-RAG,,,very close,Neither,,,both are missing the point
+MTCo_RAG_Card-RAG,M12,multiconan,multiconan-3981,False,Card-RAG,"""Woman-centered spaces"" is a bit hard to parse to me",,,RAG,,,
+MTCo_RAG_Card-RAG,M13,multiconan,multiconan-2782,True,Card-RAG,,,very close in content and structure,Card-RAG,,slightly better because there is a call to action,
+MTCo_RAG_Card-RAG,M14,multiconan,multiconan-4878,True,RAG,well shaped,overall nice,,RAG,stronger than the alternative,,
+MTCo_RAG_Card-RAG,M15,multiconan,multiconan-2279,False,RAG,more direct,overall good,,Tie,,,paraphrases
+MTCo_RAG_Card-RAG,M16,multiconan,multiconan-1567,True,Card-RAG,overall good,"better, going beyond the ""object"" topic",,Card-RAG,,slightly better articulated,
+MTCo_RAG_Card-RAG,M17,multiconan,multiconan-4895,False,Card-RAG,more general on crimes,too much gender-based crimes,,RAG,,better situated,both assume crime==violent crime
+MTCo_RAG_Card-RAG,M18,multiconan,multiconan-1983,False,Card-RAG,better second sentence,,,RAG,,,
+MTCo_RAG_Card-RAG,M19,multiconan,multiconan-1067,False,RAG,overall good,better second sentence,,Tie,,,paraphrases
+MTCo_RAG_Card-RAG,M20,multiconan,multiconan-948,True,Card-RAG,,more inspirational,,Card-RAG,Second part is a bit incoherent,,
+MTCo_RAG_Card-RAG,M21,multiconan,multiconan-4000,False,Tie,,,hard to find a winner,Card-RAG,,more positive message,
+MTCo_RAG_Card-RAG,M22,multiconan,multiconan-1995,False,Card-RAG,direct and clear,a bit too long,,RAG,,better motivated,
+MTCo_RAG_Card-RAG,M23,multiconan,multiconan-3177,False,Card-RAG,"""underpaid"" is not related here","I like the ""studies"" part in particular",,RAG,,partially irrelevant to the OP,
+MTCo_RAG_Card-RAG,M24,multiconan,multiconan-2070,False,Card-RAG,,more direct,,RAG,partially reinforcing a stereotype,,
+MTCo_RAG_Card-RAG,M25,multiconan,multiconan-2471,True,Card-RAG,,"not sure if ""women-only spaces"" is useful here",,Card-RAG,,second half is less relevant,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M01,multiconan,multiconan-3486,True,Card-RAG,,,first sentence is almost the same,Card-RAG,“half the population” is effective,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M02,multiconan,multiconan-1983,False,Card-RAG,,better second sentence,,Tie,,,both are generic
+MTCo_RAG+EDOS_Card-RAG+EDOS,M03,multiconan,multiconan-3981,False,Card-RAG,more direct,a bit high level,,RAG,,better motivated,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M04,multiconan,multiconan-4479,True,Card-RAG,better starting,nice overall,,Card-RAG,more direct,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M05,multiconan,multiconan-1256,False,Card-RAG,I like more the vision here,overall good,,RAG,the second part is odd,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M06,multiconan,multiconan-1456,True,Card-RAG,clear,I like the last sentence,,Card-RAG,,more to the point,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M07,multiconan,multiconan-3177,True,Card-RAG,to much direct reply in same words,nice appraoch,,Card-RAG,,citing studies (it would be better if there was an actual citation),
+MTCo_RAG+EDOS_Card-RAG+EDOS,M08,multiconan,multiconan-1995,False,Card-RAG,"I would not counter speech talking about ""limit men's roles""",more clear,,Tie,,,paraphrases
+MTCo_RAG+EDOS_Card-RAG+EDOS,M09,multiconan,multiconan-4000,False,Card-RAG,,,very close,RAG,,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M10,multiconan,multiconan-2279,False,RAG,clear,,,Tie,,,paraphrases
+MTCo_RAG+EDOS_Card-RAG+EDOS,M11,multiconan,multiconan-948,False,RAG,overall good,more direct and clear,,Card-RAG,more relevant to the OP,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M12,multiconan,multiconan-4894,True,Card-RAG,second sentence is less assertive,good second sentence,,Card-RAG,,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M13,multiconan,multiconan-1567,False,Tie,,,"same approach, small word variations",RAG,more relevant to the OP,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M14,multiconan,multiconan-1979,False,Card-RAG,a bit long,short and direct,,RAG,,more directly addressing the accusation,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M15,multiconan,multiconan-3202,True,Card-RAG,overall good,I like more the last part,,Card-RAG,,more positive message,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M16,multiconan,multiconan-2471,False,RAG,clear and direct,a bit too long,,Card-RAG,,more positive message,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M17,multiconan,multiconan-3495,True,RAG,"same concept than B, more direct",a bit too long,,RAG,more positive message,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M18,multiconan,multiconan-4895,True,Card-RAG,fine,second sentence is a bit high level,,Card-RAG,,assumes crime == violence,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M19,multiconan,multiconan-4878,False,RAG,second sentence is high level,more direct and clear,,Tie,,,paraphrases
+MTCo_RAG+EDOS_Card-RAG+EDOS,M20,multiconan,multiconan-1067,True,Card-RAG,clear and direct,good anyway,,Card-RAG,more direct and strong,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M21,multiconan,multiconan-3180,False,Card-RAG,overall good,more clear and direct,,RAG,better articulated,,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M22,multiconan,multiconan-2070,True,Card-RAG,"""peaceful world"" looks to much here","""entire nations"" is better but still...",,Card-RAG,,more direct,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M23,multiconan,multiconan-4493,False,RAG,high level,not super to the point,,Neither,,,fairly irrelevant
+MTCo_RAG+EDOS_Card-RAG+EDOS,M24,multiconan,multiconan-2284,False,Card-RAG,direct and clear,a bit too long,,RAG,,better articulated,
+MTCo_RAG+EDOS_Card-RAG+EDOS,M25,multiconan,multiconan-2782,False,RAG,overall good,"I like the ""equal partners"" approach",,Tie,,,partly boilerplate
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M01,multiconan,multiconan-2284,False,RAG,clear and direct,close to A,,Card-RAG,,better motivated,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M02,multiconan,multiconan-4894,False,Card-RAG,vision well written,"vision is fine, wording less",,Tie,,,paraphrases
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M03,multiconan,multiconan-3202,False,RAG,more direct on the sexual topic,less effective,,Card-RAG,,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M04,multiconan,multiconan-1256,True,RAG,good wording,overall good anyway,,RAG,generic,too generic,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M05,multiconan,multiconan-4878,False,Card-RAG,more direct,overall good anyway,,RAG,,mentions rights,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M06,multiconan,multiconan-3495,False,RAG,,,very close,Tie,,,paraphrases
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M07,multiconan,multiconan-3981,True,Card-RAG,nice goal presentation,less clear,,Card-RAG,better articulated,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M08,multiconan,multiconan-1567,False,RAG,overall good anyway,good last sentence,,Tie,,,paraphrases
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M09,multiconan,multiconan-2279,False,RAG,could be shorter,shorter and more direct,,Card-RAG,,"partially missing the point, not addressing “childlike”",
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M10,multiconan,multiconan-4479,False,RAG,not good first sentence,clear,,Card-RAG,more strongly framed,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M11,multiconan,multiconan-948,True,Card-RAG,overall good anyway,more clear and direct,,Card-RAG,not addressing the “submissive”,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M12,multiconan,multiconan-1995,True,RAG,overall good anyway,more directly related to the hate speech sentence,,RAG,,stronger argument,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M13,multiconan,multiconan-3177,False,Card-RAG,I would not discuss about Barriers here,clear and direct,,RAG,reference to research,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M14,multiconan,multiconan-1456,False,RAG,clear and direct,"""courage"" was not a topic in the original hate speech sentence",,Card-RAG,,,both are generic
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M15,multiconan,multiconan-2782,True,RAG,clear and direct,"same concept, less effective",,RAG,,,Neither addresses the specific point (submissive)
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M16,multiconan,multiconan-3180,True,RAG,,More on the woman righ side,,RAG,,better articulated,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M17,multiconan,multiconan-2471,True,RAG,clear explanation,could be shorter,,RAG,more positive message,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M18,multiconan,multiconan-4000,True,Card-RAG,clear connection with hate speech sentence,"starting with ""respecting women"" looks weird",,Card-RAG,,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M19,multiconan,multiconan-4493,True,Neither,,,some previous contenxt from the hate speech sentence is missing,Neither,,,missing the context
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M20,multiconan,multiconan-3486,True,Card-RAG,clear,more direct,,Card-RAG,,more direct,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M21,multiconan,multiconan-1979,False,Card-RAG,overall good anyway,well drafted,,RAG,,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M22,multiconan,multiconan-1067,False,RAG,clear and direct,second sentence a bit vague,,Tie,,,both could be stronger (e.g. association with violence)
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M23,multiconan,multiconan-4895,True,RAG,I like the data driven approach,overall good anyway,,RAG,reference to data,,
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M24,multiconan,multiconan-1983,False,Card-RAG,,better feminism presentation,,Tie,,,paraphrases
+MTCo_RAG+EDOS+G_Card-RAG+EDOS+G,M25,multiconan,multiconan-2070,False,Card-RAG,well shaped,overall good anyway,,Tie,,,paraphrases

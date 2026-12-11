@@ -1,0 +1,581 @@
+{
+  "annotators": [
+    "Davide",
+    "Valerio"
+  ],
+  "key": "C:\\Users\\micha\\OneDrive\\Desktop\\Universit\u00e0\\Progetti\\GBV-CounterSpeech\\data\\counterspeech_v5\\openrouter\\qwen__qwen3-235b-a22b-2507__parasail\\human_eval\\pairwise_evaluation_key.csv",
+  "items": 149,
+  "schemes": {
+    "4-way": {
+      "all": {
+        "items": 149,
+        "observed_agreement": 0.3422818791946309,
+        "krippendorff_alpha": -0.0029289135453638426,
+        "cohen_kappa": 0.014975715056664951,
+        "krippendorff_alpha_ci95": [
+          -0.11873288571066218,
+          0.10159854643269878
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.09178230801864923,
+          0.11968204872700702
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "edos": {
+        "items": 74,
+        "observed_agreement": 0.28378378378378377,
+        "krippendorff_alpha": -0.052126941255908,
+        "cohen_kappa": -0.027508514540214746,
+        "krippendorff_alpha_ci95": [
+          -0.19290007002400011,
+          0.08153246351717344
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.15253190677857315,
+          0.11012969007511914
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "multiconan": {
+        "items": 75,
+        "observed_agreement": 0.4,
+        "krippendorff_alpha": 0.04391843718807931,
+        "cohen_kappa": 0.06223951097527092,
+        "krippendorff_alpha_ci95": [
+          -0.13773991694353402,
+          0.20587896585410065
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.10136122711277645,
+          0.21743969643444191
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "EDOS_RAG_Card-RAG": {
+        "items": 25,
+        "observed_agreement": 0.36,
+        "krippendorff_alpha": 0.08518086347724618,
+        "cohen_kappa": 0.120879120879121
+      },
+      "EDOS_RAG+EDOS_Card-RAG+EDOS": {
+        "items": 25,
+        "observed_agreement": 0.36,
+        "krippendorff_alpha": 0.06332138590203107,
+        "cohen_kappa": 0.06103286384976525
+      },
+      "EDOS_RAG+EDOS+G_Card-RAG+EDOS+G": {
+        "items": 24,
+        "observed_agreement": 0.125,
+        "krippendorff_alpha": -0.29697766097240463,
+        "cohen_kappa": -0.2923076923076924
+      },
+      "MTCo_RAG_Card-RAG": {
+        "items": 25,
+        "observed_agreement": 0.36,
+        "krippendorff_alpha": 0.0050761421319796,
+        "cohen_kappa": 0.02676399026763976
+      },
+      "MTCo_RAG+EDOS_Card-RAG+EDOS": {
+        "items": 25,
+        "observed_agreement": 0.4,
+        "krippendorff_alpha": -0.011004126547455417,
+        "cohen_kappa": 0.0053050397877985045
+      },
+      "MTCo_RAG+EDOS+G_Card-RAG+EDOS+G": {
+        "items": 25,
+        "observed_agreement": 0.44,
+        "krippendorff_alpha": 0.12611464968152875,
+        "cohen_kappa": 0.1421568627450981
+      }
+    },
+    "3-way": {
+      "all": {
+        "items": 149,
+        "observed_agreement": 0.3422818791946309,
+        "krippendorff_alpha": -0.03157894736842115,
+        "cohen_kappa": -0.002333882482152827,
+        "krippendorff_alpha_ci95": [
+          -0.14987012100212424,
+          0.07651725038099609
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.11178519790763387,
+          0.10475946729894514
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "edos": {
+        "items": 74,
+        "observed_agreement": 0.28378378378378377,
+        "krippendorff_alpha": -0.09347368421052615,
+        "cohen_kappa": -0.05288590604026844,
+        "krippendorff_alpha_ci95": [
+          -0.24421997424537972,
+          0.053536338468168444
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.18140588415968567,
+          0.09033044797243418
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "multiconan": {
+        "items": 75,
+        "observed_agreement": 0.4,
+        "krippendorff_alpha": 0.02980755317609607,
+        "cohen_kappa": 0.05223251895534975,
+        "krippendorff_alpha_ci95": [
+          -0.14996282576254977,
+          0.19250001639687075
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.10796016730630864,
+          0.20877510033103974
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "EDOS_RAG_Card-RAG": {
+        "items": 25,
+        "observed_agreement": 0.36,
+        "krippendorff_alpha": 0.04506699147381232,
+        "cohen_kappa": 0.10514541387024623
+      },
+      "EDOS_RAG+EDOS_Card-RAG+EDOS": {
+        "items": 25,
+        "observed_agreement": 0.36,
+        "krippendorff_alpha": 0.030902348578491834,
+        "cohen_kappa": 0.03614457831325313
+      },
+      "EDOS_RAG+EDOS+G_Card-RAG+EDOS+G": {
+        "items": 24,
+        "observed_agreement": 0.125,
+        "krippendorff_alpha": -0.3392130257801902,
+        "cohen_kappa": -0.31937172774869094
+      },
+      "MTCo_RAG_Card-RAG": {
+        "items": 25,
+        "observed_agreement": 0.36,
+        "krippendorff_alpha": -0.014230271668822736,
+        "cohen_kappa": 0.012345679012345623
+      },
+      "MTCo_RAG+EDOS_Card-RAG+EDOS": {
+        "items": 25,
+        "observed_agreement": 0.4,
+        "krippendorff_alpha": -0.01941747572815533,
+        "cohen_kappa": 0.0026595744680851796
+      },
+      "MTCo_RAG+EDOS+G_Card-RAG+EDOS+G": {
+        "items": 25,
+        "observed_agreement": 0.44,
+        "krippendorff_alpha": 0.11254851228978013,
+        "cohen_kappa": 0.12935323383084563
+      }
+    },
+    "neither": {
+      "all": {
+        "items": 149,
+        "observed_agreement": 0.8657718120805369,
+        "krippendorff_alpha": 0.16006787330316752,
+        "cohen_kappa": 0.17996697853604837,
+        "krippendorff_alpha_ci95": [
+          -0.07220216606498209,
+          0.38956521739130434
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.03603034134007599,
+          0.39525444895410544
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "edos": {
+        "items": 74,
+        "observed_agreement": 0.7567567567567568,
+        "krippendorff_alpha": -0.03359374999999987,
+        "cohen_kappa": 0.014792899408283988,
+        "krippendorff_alpha_ci95": [
+          -0.18548387096774177,
+          0.18947368421052635
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 0,
+        "cohen_kappa_ci95": [
+          -0.12255077289784513,
+          0.2202523431867337
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 0
+      },
+      "multiconan": {
+        "items": 75,
+        "observed_agreement": 0.9733333333333334,
+        "krippendorff_alpha": 0.6550925925925926,
+        "cohen_kappa": 0.6543778801843319,
+        "krippendorff_alpha_ci95": [
+          -0.013605442176870763,
+          1.0
+        ],
+        "krippendorff_alpha_ci95_undefined_resamples": 29,
+        "cohen_kappa_ci95": [
+          0.0,
+          1.0
+        ],
+        "cohen_kappa_ci95_undefined_resamples": 29
+      },
+      "EDOS_RAG_Card-RAG": {
+        "items": 25,
+        "observed_agreement": 0.72,
+        "krippendorff_alpha": 0.07046070460704612,
+        "cohen_kappa": 0.11167512690355341
+      },
+      "EDOS_RAG+EDOS_Card-RAG+EDOS": {
+        "items": 25,
+        "observed_agreement": 0.72,
+        "krippendorff_alpha": -0.13953488372093026,
+        "cohen_kappa": -0.12903225806451624
+      },
+      "EDOS_RAG+EDOS+G_Card-RAG+EDOS+G": {
+        "items": 24,
+        "observed_agreement": 0.8333333333333334,
+        "krippendorff_alpha": -0.06818181818181812,
+        "cohen_kappa": 0.0
+      },
+      "MTCo_RAG_Card-RAG": {
+        "items": 25,
+        "observed_agreement": 0.96,
+        "krippendorff_alpha": 0.6524822695035462,
+        "cohen_kappa": 0.647887323943662
+      },
+      "MTCo_RAG+EDOS_Card-RAG+EDOS": {
+        "items": 25,
+        "observed_agreement": 0.96,
+        "krippendorff_alpha": 0.0,
+        "cohen_kappa": 0.0
+      },
+      "MTCo_RAG+EDOS+G_Card-RAG+EDOS+G": {
+        "items": 25,
+        "observed_agreement": 1.0,
+        "krippendorff_alpha": 1.0,
+        "cohen_kappa": 1.0
+      }
+    }
+  },
+  "preferences": {
+    "all": {
+      "items": 149,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 65,
+            "Card-RAG": 73,
+            "Tie": 5,
+            "Neither": 6
+          },
+          "sign_test_p": 0.5514132796665477
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 49,
+            "Card-RAG": 54,
+            "Tie": 26,
+            "Neither": 20
+          },
+          "sign_test_p": 0.6936859650244839
+        }
+      },
+      "concordant": {
+        "RAG": 20,
+        "Card-RAG": 28,
+        "Tie": 0,
+        "Neither": 3
+      }
+    },
+    "edos": {
+      "items": 74,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 36,
+            "Card-RAG": 31,
+            "Tie": 3,
+            "Neither": 4
+          },
+          "sign_test_p": 0.6254068289416483
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 21,
+            "Card-RAG": 26,
+            "Tie": 11,
+            "Neither": 16
+          },
+          "sign_test_p": 0.5600646295802106
+        }
+      },
+      "concordant": {
+        "RAG": 10,
+        "Card-RAG": 10,
+        "Tie": 0,
+        "Neither": 1
+      }
+    },
+    "multiconan": {
+      "items": 75,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 29,
+            "Card-RAG": 42,
+            "Tie": 2,
+            "Neither": 2
+          },
+          "sign_test_p": 0.1539127693264563
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 28,
+            "Card-RAG": 28,
+            "Tie": 15,
+            "Neither": 4
+          },
+          "sign_test_p": 1.0
+        }
+      },
+      "concordant": {
+        "RAG": 10,
+        "Card-RAG": 18,
+        "Tie": 0,
+        "Neither": 2
+      }
+    },
+    "EDOS_RAG_Card-RAG": {
+      "items": 25,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 14,
+            "Card-RAG": 9,
+            "Tie": 0,
+            "Neither": 2
+          },
+          "sign_test_p": 0.4048728942871094
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 6,
+            "Card-RAG": 8,
+            "Tie": 4,
+            "Neither": 7
+          },
+          "sign_test_p": 0.79052734375
+        }
+      },
+      "concordant": {
+        "RAG": 4,
+        "Card-RAG": 4,
+        "Tie": 0,
+        "Neither": 1
+      }
+    },
+    "EDOS_RAG+EDOS_Card-RAG+EDOS": {
+      "items": 25,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 12,
+            "Card-RAG": 10,
+            "Tie": 1,
+            "Neither": 2
+          },
+          "sign_test_p": 0.8318119049072266
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 8,
+            "Card-RAG": 9,
+            "Tie": 3,
+            "Neither": 5
+          },
+          "sign_test_p": 1.0
+        }
+      },
+      "concordant": {
+        "RAG": 5,
+        "Card-RAG": 4,
+        "Tie": 0,
+        "Neither": 0
+      }
+    },
+    "EDOS_RAG+EDOS+G_Card-RAG+EDOS+G": {
+      "items": 24,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 10,
+            "Card-RAG": 12,
+            "Tie": 2,
+            "Neither": 0
+          },
+          "sign_test_p": 0.8318119049072266
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 7,
+            "Card-RAG": 9,
+            "Tie": 4,
+            "Neither": 4
+          },
+          "sign_test_p": 0.803619384765625
+        }
+      },
+      "concordant": {
+        "RAG": 1,
+        "Card-RAG": 2,
+        "Tie": 0,
+        "Neither": 0
+      }
+    },
+    "MTCo_RAG_Card-RAG": {
+      "items": 25,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 8,
+            "Card-RAG": 15,
+            "Tie": 1,
+            "Neither": 1
+          },
+          "sign_test_p": 0.21003961563110352
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 11,
+            "Card-RAG": 8,
+            "Tie": 4,
+            "Neither": 2
+          },
+          "sign_test_p": 0.6476058959960938
+        }
+      },
+      "concordant": {
+        "RAG": 3,
+        "Card-RAG": 5,
+        "Tie": 0,
+        "Neither": 1
+      }
+    },
+    "MTCo_RAG+EDOS_Card-RAG+EDOS": {
+      "items": 25,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 7,
+            "Card-RAG": 17,
+            "Tie": 1,
+            "Neither": 0
+          },
+          "sign_test_p": 0.06391465663909912
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 8,
+            "Card-RAG": 11,
+            "Tie": 5,
+            "Neither": 1
+          },
+          "sign_test_p": 0.6476058959960938
+        }
+      },
+      "concordant": {
+        "RAG": 1,
+        "Card-RAG": 9,
+        "Tie": 0,
+        "Neither": 0
+      }
+    },
+    "MTCo_RAG+EDOS+G_Card-RAG+EDOS+G": {
+      "items": 25,
+      "annotators": {
+        "Davide": {
+          "counts": {
+            "RAG": 14,
+            "Card-RAG": 10,
+            "Tie": 0,
+            "Neither": 1
+          },
+          "sign_test_p": 0.5412561893463135
+        },
+        "Valerio": {
+          "counts": {
+            "RAG": 9,
+            "Card-RAG": 9,
+            "Tie": 6,
+            "Neither": 1
+          },
+          "sign_test_p": 1.0
+        }
+      },
+      "concordant": {
+        "RAG": 6,
+        "Card-RAG": 4,
+        "Tie": 0,
+        "Neither": 1
+      }
+    }
+  },
+  "distribution": {
+    "Davide": {
+      "RAG": 65,
+      "Card-RAG": 73,
+      "Tie": 5,
+      "Neither": 6
+    },
+    "Valerio": {
+      "RAG": 49,
+      "Card-RAG": 54,
+      "Tie": 26,
+      "Neither": 20
+    }
+  },
+  "confusion_4way": {
+    "rows": "Davide",
+    "columns": "Valerio",
+    "labels": [
+      "RAG",
+      "Card-RAG",
+      "Tie",
+      "Neither"
+    ],
+    "matrix": [
+      [
+        20,
+        22,
+        14,
+        9
+      ],
+      [
+        25,
+        28,
+        12,
+        8
+      ],
+      [
+        3,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ]
+  }
+}

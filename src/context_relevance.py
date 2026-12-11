@@ -22,6 +22,8 @@ Run from src:
   python context_relevance.py judge [--limit 20]         # custom prompt, one judge (resumes)
   python context_relevance.py metrics                    # CR@k, P@k, nDCG@k, table, plots
   python context_relevance.py annotate [--per-setting 20]                       # human-validation workbook
+  python context_relevance.py annotate-batches [--per-dataset 25 --batches 4]   # knowledge-base comparison:
+                                   # chunks vs cards at the same rank, qwen3, 4 workbooks for 2+ annotators each
   python context_relevance.py judge --versions ragas --only-annotated           # original ragas prompt,
                                                                                 # annotated pairs only
   python context_relevance.py judge --judge-model deepseek/deepseek-v4.1-flash-1017 --judge-provider deepinfra/fp8       --reasoning-effort low --only-judged-by anthropic/claude-haiku-5.5   # second judge, same pairs
@@ -42,7 +44,7 @@ from unito_amazon.context_relevance.config import (DEFAULT_VERSIONS, JUDGE_VERSI
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("stage", choices=["retrieve", "judge", "metrics", "annotate", "agreement"])
+    parser.add_argument("stage", choices=["retrieve", "judge", "metrics", "annotate", "annotate-batches", "agreement"])
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--device")
     parser.add_argument("--datasets", nargs="+", choices=["edos", "multiconan"])
@@ -76,6 +78,9 @@ def main() -> None:
     parser.add_argument("--limit", type=int, help="judge: only N pending pairs drawn at random, seed 42 (a quick test)")
     parser.add_argument("--dry-run", action="store_true", help="judge: count pairs and show a prompt, no API calls")
     parser.add_argument("--per-setting", type=int, default=20, help="annotate: pairs per dataset and setting")
+    parser.add_argument("--per-dataset", type=int, default=25,
+                        help="annotate-batches: messages per dataset (each with a paragraph and a card)")
+    parser.add_argument("--batches", type=int, default=4, help="annotate-batches: workbooks")
     parser.add_argument("--workbooks", nargs="+", type=Path, help="agreement: annotated workbooks")
     args = parser.parse_args()
 
@@ -103,6 +108,8 @@ def main() -> None:
         overrides["settings"] = tuple(args.settings)
     if args.retrievers:
         overrides["retrievers"] = tuple(args.retrievers)
+    elif args.stage == "annotate-batches":
+        overrides["retrievers"] = ("qwen3",)  # the retriever of the counter-speech ablation
     if args.judge_model:
         overrides["judge_model"] = args.judge_model
     if args.judge_provider:
@@ -142,6 +149,10 @@ def main() -> None:
         from unito_amazon.context_relevance.annotation import write_annotation_workbook
 
         write_annotation_workbook(config, args.per_setting)
+    elif args.stage == "annotate-batches":
+        from unito_amazon.context_relevance.annotation import write_annotation_batches
+
+        write_annotation_batches(config, args.per_dataset, args.batches)
     else:
         from unito_amazon.context_relevance.annotation import run_agreement
 
