@@ -46,6 +46,9 @@ GENERATORS = {
     # 235B parameters (22B active): several GPUs (device_map="auto"); in bfloat16 about 470 GB of weights.
     "qwen3-235b-a22b-2507": {"model": "Qwen/Qwen3-235B-A22B-Instruct-2507", "dtype": "bfloat16", "batch_size": 8,
                              "enabled": True},
+    # 26B parameters (4B active), about 52 GB in bfloat16: fits one 80 GB GPU (Gemma 4 path of HuggingFaceLLM).
+    "gemma-4-26b-a4b": {"model": "google/gemma-4-26B-A4B-it", "dtype": "bfloat16", "batch_size": 16,
+                        "enabled": True},
 }
 
 # evidence -> (setting without EDOS, setting with EDOS in retrieval, evidence kind of the prompt)
