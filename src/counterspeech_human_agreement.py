@@ -74,9 +74,12 @@ def load(paths: list[Path], key: Path) -> tuple[list[str], dict]:
 
 
 def kappa(columns: list[np.ndarray], labels: list[str]) -> float:
-    """Cohen's kappa, mean over the annotator pairs."""
-    values = [cohen_kappa_score(a, b, labels=labels) for a, b in combinations(columns, 2)]
-    return float(np.mean(values))
+    """Cohen's kappa, mean over the annotator pairs where it is defined (not when both annotators gave
+    one and the same label to every item)."""
+    with np.errstate(all="ignore"):
+        values = [cohen_kappa_score(a, b, labels=labels) for a, b in combinations(columns, 2)
+                  if len(set(a) | set(b)) > 1]
+    return float(np.mean(values)) if values else float("nan")
 
 
 def alpha(columns: list[np.ndarray], labels: list[str]) -> float:
@@ -120,6 +123,29 @@ def preferences(entries: list[dict], names: list[str]) -> dict:
     return result
 
 
+def aggregate(entries: list[dict], names: list[str]) -> dict:
+    """Per item, the answer of the annotators by majority (more than half of them, e.g. 3 of 4) and
+    by plurality (the most frequent answer, if no other answer is as frequent); per rule the counts
+    of RAG / Card-RAG / Tie / Neither / none (no majority) and the sign test on RAG vs Card-RAG."""
+    from collections import Counter
+
+    result = {}
+    for rule in ("majority", "plurality"):
+        labels = []
+        for entry in entries:
+            ranked = Counter(entry[name][0] for name in names).most_common()
+            top, votes = ranked[0]
+            if rule == "majority":
+                labels.append(top if votes > len(names) / 2 else "none")
+            else:
+                labels.append(top if len(ranked) == 1 or ranked[1][1] < votes else "none")
+        counts = {label: labels.count(label) for label in (*SIDES, "none")}
+        decided = counts["RAG"] + counts["Card-RAG"]
+        result[rule] = {"counts": counts,
+                        "sign_test_p": binomtest(counts["Card-RAG"], decided, 0.5).pvalue if decided else None}
+    return result
+
+
 GROUP_ROWS = {"edos": ("**EDOS**", "tutti e tre i confronti"), "multiconan": ("**MTCo**", "tutti e tre i confronti"),
               "all": ("**Totale**", "tutti i confronti")}
 GENERATOR_NAMES = {"qwen/qwen3-235b-a22b-2507": "Qwen3-235B-A22B-2507"}
@@ -151,7 +177,26 @@ def write_markdown(path: Path, summary: dict, names: list[str], generator: str) 
         lines.append(f"| {dataset} | {comparison} | {p['items']} | " + " | ".join(cells)
                      + " | " + " / ".join(str(p["concordant"][label]) for label in SIDES)
                      + f" | {s['observed_agreement']:.2f} | {signed(s['krippendorff_alpha'])} | {signed(s['cohen_kappa'])} |")
-    lines += ["", "Note:", "- alpha nominale", "- sign test", ""]
+    lines += ["", "## Aggregazione per maggioranza", "",
+              f"| Dataset | Confronto | n | Maggioranza (> {len(names) // 2} su {len(names)}): "
+              "RAG / Card-RAG / Tie / Neither / nessuna | Pluralità: RAG / Card-RAG / Tie / Neither / nessuna |",
+              "|---|---|---|---|---|"]
+    for group in [*sheets, *groups]:
+        if group in SHEET_COMPARISON:
+            first, second = SHEET_COMPARISON[group]
+            dataset, comparison = group.split("_")[0], f"`{first}` vs `{second}`"
+        else:
+            dataset, comparison = GROUP_ROWS[group]
+        cells = []
+        for rule in ("majority", "plurality"):
+            a = summary["aggregated"][group][rule]
+            pvalue = "–" if a["sign_test_p"] is None else f"{a['sign_test_p']:.2f}"
+            cells.append(" / ".join(str(a["counts"][label]) for label in (*SIDES, "none")) + f" (p = {pvalue})")
+        lines.append(f"| {dataset} | {comparison} | {summary['preferences'][group]['items']} | " + " | ".join(cells) + " |")
+    lines += ["", "Note:", "- alpha nominale", "- sign test",
+              "- maggioranza: risposta data da più della metà degli annotatori; pluralità: risposta più frequente "
+              "senza pareggi al primo posto; nessuna = item senza maggioranza (escluso dal sign test, come Tie e Neither)",
+              ""]
     path.write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -197,6 +242,7 @@ def main() -> None:
             summary["schemes"][scheme][group] = scores(columns, labels, with_ci=group in ("all", "edos", "multiconan"))
 
     summary["preferences"] = {group: preferences([complete[k] for k in keys], names) for group, keys in groups.items()}
+    summary["aggregated"] = {group: aggregate([complete[k] for k in keys], names) for group, keys in groups.items()}
     summary["distribution"] = {name: {label: sum(v[name][0] == label for v in complete.values()) for label in SIDES}
                                for name in names}
     first, second = names[:2]
