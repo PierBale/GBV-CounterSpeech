@@ -1,0 +1,353 @@
+{
+  "items": 400,
+  "hate_speeches": 95,
+  "reference": "GPT-6 Luna (Auto-CSEval)",
+  "scores": {
+    "GPT-6 Luna (G-EVAL)": {
+      "relevance": {
+        "sample": 0.32389877734682815,
+        "sample_hs": 49,
+        "sample_common": 0.37918747094074956,
+        "common_hs": 35,
+        "sample_zero": 0.28341143017847464,
+        "zero_hs": 56,
+        "dataset": 0.3760524576124983
+      },
+      "coherence": {
+        "sample": 0.30226210523190106,
+        "sample_hs": 50,
+        "sample_common": 0.35348005595125176,
+        "common_hs": 41,
+        "sample_zero": 0.2651421975718431,
+        "zero_hs": 57,
+        "dataset": 0.3599794259013887
+      },
+      "suitableness": {
+        "sample": 0.33160281755051546,
+        "sample_hs": 48,
+        "sample_common": 0.4658400403277201,
+        "common_hs": 25,
+        "sample_zero": 0.30031953287593854,
+        "zero_hs": 53,
+        "dataset": 0.3488126175698226
+      }
+    },
+    "GPT-6 Luna (Auto-CSEval)": {
+      "relevance": {
+        "sample": 0.41666320795078715,
+        "sample_hs": 41,
+        "sample_common": 0.4132297487298024,
+        "common_hs": 35,
+        "sample_zero": 0.3050569915353977,
+        "zero_hs": 56,
+        "dataset": 0.3633777102482853
+      },
+      "coherence": {
+        "sample": 0.409792677635267,
+        "sample_hs": 49,
+        "sample_common": 0.34356704042601993,
+        "common_hs": 41,
+        "sample_zero": 0.3522779158618962,
+        "zero_hs": 57,
+        "dataset": 0.3874543340751555
+      },
+      "suitableness": {
+        "sample": 0.42129492415259334,
+        "sample_hs": 46,
+        "sample_common": 0.4892117694244847,
+        "common_hs": 25,
+        "sample_zero": 0.36565219832111884,
+        "zero_hs": 53,
+        "dataset": 0.4214899633085391
+      }
+    },
+    "Claude Haiku 5.5 (G-EVAL)": {
+      "relevance": {
+        "sample": 0.22872990210558092,
+        "sample_hs": 53,
+        "sample_common": 0.23520626812750506,
+        "common_hs": 35,
+        "sample_zero": 0.21647651449278196,
+        "zero_hs": 56,
+        "dataset": 0.32464094546175376
+      },
+      "coherence": {
+        "sample": 0.2520443019588624,
+        "sample_hs": 52,
+        "sample_common": 0.21696903727783384,
+        "common_hs": 41,
+        "sample_zero": 0.2299351526642253,
+        "zero_hs": 57,
+        "dataset": 0.3285624733458364
+      },
+      "suitableness": {
+        "sample": 0.2736474797615879,
+        "sample_hs": 39,
+        "sample_common": 0.3704164579046636,
+        "common_hs": 25,
+        "sample_zero": 0.20136323982456467,
+        "zero_hs": 53,
+        "dataset": 0.30472078897377286
+      }
+    },
+    "Claude Haiku 5.5 (Auto-CSEval)": {
+      "relevance": {
+        "sample": 0.3065164411520032,
+        "sample_hs": 51,
+        "sample_common": 0.3086320556417546,
+        "common_hs": 35,
+        "sample_zero": 0.2791489017634315,
+        "zero_hs": 56,
+        "dataset": 0.37997897989817825
+      },
+      "coherence": {
+        "sample": 0.24419678407975712,
+        "sample_hs": 50,
+        "sample_common": 0.23392620749211046,
+        "common_hs": 41,
+        "sample_zero": 0.21420770533312022,
+        "zero_hs": 57,
+        "dataset": 0.3053680813129313
+      },
+      "suitableness": {
+        "sample": 0.288299055792716,
+        "sample_hs": 31,
+        "sample_common": 0.38059324120409277,
+        "common_hs": 25,
+        "sample_zero": 0.16862774961460747,
+        "zero_hs": 53,
+        "dataset": 0.3149029230650688
+      }
+    },
+    "DeepSeek v4.1 Flash (G-EVAL)": {
+      "relevance": {
+        "sample": 0.33001548424896904,
+        "sample_hs": 53,
+        "sample_common": 0.28210257891279156,
+        "common_hs": 35,
+        "sample_zero": 0.31233608330706003,
+        "zero_hs": 56,
+        "dataset": 0.36895723848093553
+      },
+      "coherence": {
+        "sample": 0.2376904631895834,
+        "sample_hs": 55,
+        "sample_common": 0.3228264123728569,
+        "common_hs": 41,
+        "sample_zero": 0.22935044693731726,
+        "zero_hs": 57,
+        "dataset": 0.38592477834026623
+      },
+      "suitableness": {
+        "sample": 0.35635927661236794,
+        "sample_hs": 45,
+        "sample_common": 0.4117274468684203,
+        "common_hs": 25,
+        "sample_zero": 0.30256919712370856,
+        "zero_hs": 53,
+        "dataset": 0.3577960313231415
+      }
+    },
+    "DeepSeek v4.1 Flash (Auto-CSEval)": {
+      "relevance": {
+        "sample": 0.32284977096964146,
+        "sample_hs": 49,
+        "sample_common": 0.322048209648754,
+        "common_hs": 35,
+        "sample_zero": 0.28249354959843626,
+        "zero_hs": 56,
+        "dataset": 0.3752334439350172
+      },
+      "coherence": {
+        "sample": 0.3040318933799854,
+        "sample_hs": 53,
+        "sample_common": 0.3418614264995792,
+        "common_hs": 41,
+        "sample_zero": 0.28269632191472327,
+        "zero_hs": 57,
+        "dataset": 0.39040868360082387
+      },
+      "suitableness": {
+        "sample": 0.360296462508943,
+        "sample_hs": 47,
+        "sample_common": 0.43181970092748473,
+        "common_hs": 25,
+        "sample_zero": 0.31950818373434564,
+        "zero_hs": 53,
+        "dataset": 0.38751470083120143
+      }
+    },
+    "GLM-5.3 Flash (G-EVAL)": {
+      "relevance": {
+        "sample": 0.297072588223738,
+        "sample_hs": 48,
+        "sample_common": 0.31712628812362176,
+        "common_hs": 35,
+        "sample_zero": 0.25463364704891833,
+        "zero_hs": 56,
+        "dataset": 0.35072759517391805
+      },
+      "coherence": {
+        "sample": 0.24715547530166004,
+        "sample_hs": 51,
+        "sample_common": 0.28275624145877987,
+        "common_hs": 41,
+        "sample_zero": 0.22113910948043264,
+        "zero_hs": 57,
+        "dataset": 0.360778431241438
+      },
+      "suitableness": {
+        "sample": 0.2804992901274839,
+        "sample_hs": 45,
+        "sample_common": 0.3809307775219022,
+        "common_hs": 25,
+        "sample_zero": 0.23815977463654295,
+        "zero_hs": 53,
+        "dataset": 0.3594146293824454
+      }
+    },
+    "GLM-5.3 Flash (Auto-CSEval)": {
+      "relevance": {
+        "sample": 0.27358454788474573,
+        "sample_hs": 44,
+        "sample_common": 0.301435652756163,
+        "common_hs": 35,
+        "sample_zero": 0.21495928762372882,
+        "zero_hs": 56,
+        "dataset": 0.3590298929176251
+      },
+      "coherence": {
+        "sample": 0.29328023436605805,
+        "sample_hs": 55,
+        "sample_common": 0.3316325716190463,
+        "common_hs": 41,
+        "sample_zero": 0.28298969982689814,
+        "zero_hs": 57,
+        "dataset": 0.3851098923128274
+      },
+      "suitableness": {
+        "sample": 0.3597743777045869,
+        "sample_hs": 51,
+        "sample_common": 0.5077068103183325,
+        "common_hs": 25,
+        "sample_zero": 0.346197986093093,
+        "zero_hs": 53,
+        "dataset": 0.4116318865452895
+      }
+    }
+  },
+  "differences_from_reference": {
+    "GPT-6 Luna (G-EVAL)": {
+      "sample_zero": {
+        "difference": -0.0580379816973855,
+        "ci95": [
+          -0.13068974625760962,
+          0.012224517894213905
+        ]
+      },
+      "dataset": {
+        "difference": -0.02915916884942349,
+        "ci95": [
+          -0.06523897112558144,
+          0.008620315129059372
+        ]
+      }
+    },
+    "Claude Haiku 5.5 (G-EVAL)": {
+      "sample_zero": {
+        "difference": -0.1250707329122803,
+        "ci95": [
+          -0.19122994474493668,
+          -0.06072540080329369
+        ]
+      },
+      "dataset": {
+        "difference": -0.07146593328353901,
+        "ci95": [
+          -0.11067401465216908,
+          -0.03142942837796673
+        ]
+      }
+    },
+    "Claude Haiku 5.5 (Auto-CSEval)": {
+      "sample_zero": {
+        "difference": -0.12033424966908454,
+        "ci95": [
+          -0.19130596643807088,
+          -0.05390889816228381
+        ]
+      },
+      "dataset": {
+        "difference": -0.05735734111860058,
+        "ci95": [
+          -0.10019777128080475,
+          -0.013498940880488667
+        ]
+      }
+    },
+    "DeepSeek v4.1 Flash (G-EVAL)": {
+      "sample_zero": {
+        "difference": -0.059577126116775625,
+        "ci95": [
+          -0.13667963354283091,
+          0.015412592137578814
+        ]
+      },
+      "dataset": {
+        "difference": -0.019881319829212263,
+        "ci95": [
+          -0.06636987248617782,
+          0.027511157227075415
+        ]
+      }
+    },
+    "DeepSeek v4.1 Flash (Auto-CSEval)": {
+      "sample_zero": {
+        "difference": -0.04609635015696917,
+        "ci95": [
+          -0.11301364798334233,
+          0.01734318433150667
+        ]
+      },
+      "dataset": {
+        "difference": -0.006388393088312516,
+        "ci95": [
+          -0.04541412245568548,
+          0.035129268524961454
+        ]
+      }
+    },
+    "GLM-5.3 Flash (G-EVAL)": {
+      "sample_zero": {
+        "difference": -0.10301819151750627,
+        "ci95": [
+          -0.17519189149191572,
+          -0.03261534422686638
+        ]
+      },
+      "dataset": {
+        "difference": -0.03380045061139286,
+        "ci95": [
+          -0.07549662706493741,
+          0.010300700605358117
+        ]
+      }
+    },
+    "GLM-5.3 Flash (Auto-CSEval)": {
+      "sample_zero": {
+        "difference": -0.059613377391564304,
+        "ci95": [
+          -0.1324701236724309,
+          0.013330782673269188
+        ]
+      },
+      "dataset": {
+        "difference": -0.005516778618745999,
+        "ci95": [
+          -0.04590621597889094,
+          0.03684019840673921
+        ]
+      }
+    }
+  }
+}

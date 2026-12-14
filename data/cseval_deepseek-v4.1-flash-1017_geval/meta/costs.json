@@ -1,53 +1,53 @@
 {
   "stage": "meta",
-  "started": "2026-12-04T15:05:08.755724+00:00",
-  "finished": "2026-12-04T15:07:58.113981+00:00",
+  "started": "2026-12-14T15:21:24.708843+00:00",
+  "finished": "2026-12-14T15:23:46.055756+00:00",
   "model": "deepseek/deepseek-v4.1-flash-1017",
   "reasoning_effort": "low",
   "source": "usage.cost of each OpenRouter response",
   "new_calls": {
-    "calls": 809,
-    "cost_usd": 0.0521,
-    "cost_per_call_usd": 6.44e-05,
-    "prompt_tokens": 400214,
-    "completion_tokens": 133885,
-    "reasoning_tokens": 126445
+    "calls": 792,
+    "cost_usd": 0.050373,
+    "cost_per_call_usd": 6.36e-05,
+    "prompt_tokens": 391318,
+    "completion_tokens": 130158,
+    "reasoning_tokens": 123823
   },
   "cached_calls": {
-    "calls": 3,
-    "cost_usd": 0.000137,
-    "cost_per_call_usd": 4.567e-05,
-    "prompt_tokens": 1465,
-    "completion_tokens": 352,
-    "reasoning_tokens": 328
+    "calls": 808,
+    "cost_usd": 0.051568,
+    "cost_per_call_usd": 6.382e-05,
+    "prompt_tokens": 401026,
+    "completion_tokens": 132224,
+    "reasoning_tokens": 125760
   },
   "all_calls": {
-    "calls": 812,
-    "cost_usd": 0.052237,
-    "cost_per_call_usd": 6.433e-05
+    "calls": 1600,
+    "cost_usd": 0.101941,
+    "cost_per_call_usd": 6.371e-05
   },
   "moderated_calls": 0,
   "finish_reasons": {
-    "stop": 809
+    "stop": 792
   },
   "openrouter_key_usage_before": {
-    "checked_at": "2026-12-04T15:05:08.738330+00:00",
-    "usage": 2.64919426,
-    "usage_daily": 0.052395693,
-    "usage_weekly": 1.308073128,
-    "usage_monthly": 1.201791473,
+    "checked_at": "2026-12-14T15:21:24.703842+00:00",
+    "usage": 3.010044973,
+    "usage_daily": 0.308757287,
+    "usage_weekly": 0.308757287,
+    "usage_monthly": 1.562642186,
     "limit": 50,
-    "limit_remaining": 47.35080574,
+    "limit_remaining": 46.989955027,
     "limit_reset": null
   },
   "openrouter_key_usage_after": {
-    "checked_at": "2026-12-04T15:07:58.113981+00:00",
-    "usage": 2.697732528,
-    "usage_daily": 0.100933961,
-    "usage_weekly": 1.356611396,
-    "usage_monthly": 1.250329741,
+    "checked_at": "2026-12-14T15:23:46.053870+00:00",
+    "usage": 3.056089161,
+    "usage_daily": 0.354801475,
+    "usage_weekly": 0.354801475,
+    "usage_monthly": 1.608686374,
     "limit": 50,
-    "limit_remaining": 47.302267472,
+    "limit_remaining": 46.943910839,
     "limit_reset": null
   }
 }
