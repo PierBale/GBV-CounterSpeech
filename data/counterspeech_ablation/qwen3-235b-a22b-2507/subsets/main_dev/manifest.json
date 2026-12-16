@@ -1,0 +1,430 @@
+{
+ "created_at": "2026-12-10T10:52:11.643151+00:00",
+ "generator": "qwen3-235b-a22b-2507",
+ "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+ "dtype": "bfloat16",
+ "batch_size": 8,
+ "enabled": true,
+ "config": {
+  "rankings_dir": "/data/erhanszr-sandbox/UnitoCollab/code/GBV-CounterSpeech/data/context_relevance_ablation",
+  "output_dir": "/data/erhanszr-sandbox/UnitoCollab/code/GBV-CounterSpeech/data/counterspeech_ablation",
+  "retriever": "qwen3",
+  "datasets": [
+   "edos",
+   "multiconan"
+  ],
+  "splits": {
+   "edos": [
+    "test"
+   ],
+   "multiconan": [
+    "dev",
+    "test"
+   ]
+  },
+  "messages_per_dataset": null,
+  "k_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "evidence": [
+   "paragraph",
+   "argument"
+  ],
+  "max_new_tokens": 256,
+  "max_sentences": 2,
+  "language": "English",
+  "device": null
+ },
+ "systems": [
+  {
+   "system": "k0",
+   "k": 0,
+   "evidence": null,
+   "retrieval_setting": null,
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k0_edosG",
+   "k": 0,
+   "evidence": null,
+   "retrieval_setting": null,
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k1_paragraph",
+   "k": 1,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k1_paragraph_edosG",
+   "k": 1,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k1_paragraph_edosR",
+   "k": 1,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k1_paragraph_edosR_edosG",
+   "k": 1,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k1_argument",
+   "k": 1,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k1_argument_edosG",
+   "k": 1,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k1_argument_edosR",
+   "k": 1,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k1_argument_edosR_edosG",
+   "k": 1,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k2_paragraph",
+   "k": 2,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k2_paragraph_edosG",
+   "k": 2,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k2_paragraph_edosR",
+   "k": 2,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k2_paragraph_edosR_edosG",
+   "k": 2,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k2_argument",
+   "k": 2,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k2_argument_edosG",
+   "k": 2,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k2_argument_edosR",
+   "k": 2,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k2_argument_edosR_edosG",
+   "k": 2,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k3_paragraph",
+   "k": 3,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k3_paragraph_edosG",
+   "k": 3,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k3_paragraph_edosR",
+   "k": 3,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k3_paragraph_edosR_edosG",
+   "k": 3,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k3_argument",
+   "k": 3,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k3_argument_edosG",
+   "k": 3,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k3_argument_edosR",
+   "k": 3,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k3_argument_edosR_edosG",
+   "k": 3,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k4_paragraph",
+   "k": 4,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k4_paragraph_edosG",
+   "k": 4,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k4_paragraph_edosR",
+   "k": 4,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k4_paragraph_edosR_edosG",
+   "k": 4,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k4_argument",
+   "k": 4,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k4_argument_edosG",
+   "k": 4,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k4_argument_edosR",
+   "k": 4,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k4_argument_edosR_edosG",
+   "k": 4,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k5_paragraph",
+   "k": 5,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k5_paragraph_edosG",
+   "k": 5,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k5_paragraph_edosR",
+   "k": 5,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k5_paragraph_edosR_edosG",
+   "k": 5,
+   "evidence": "paragraph",
+   "retrieval_setting": "chunks_label_query",
+   "edos_retrieval": true,
+   "edos_generation": true
+  },
+  {
+   "system": "k5_argument",
+   "k": 5,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": false
+  },
+  {
+   "system": "k5_argument_edosG",
+   "k": 5,
+   "evidence": "argument",
+   "retrieval_setting": "cards",
+   "edos_retrieval": false,
+   "edos_generation": true
+  },
+  {
+   "system": "k5_argument_edosR",
+   "k": 5,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": false
+  },
+  {
+   "system": "k5_argument_edosR_edosG",
+   "k": 5,
+   "evidence": "argument",
+   "retrieval_setting": "cards_label",
+   "edos_retrieval": true,
+   "edos_generation": true
+  }
+ ],
+ "rankings": {
+  "items.json": "/data/erhanszr-sandbox/UnitoCollab/code/GBV-CounterSpeech/data/context_relevance_ablation/items.json",
+  "passages.jsonl": "data/context_relevance_ablation/passages.jsonl",
+  "rankings.jsonl": "/data/erhanszr-sandbox/UnitoCollab/code/GBV-CounterSpeech/data/context_relevance_ablation/rankings.jsonl"
+ },
+ "system_prompts": [
+  "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Challenge the claim, not the person who wrote it. Counter HS with evidence and reliable sources. Respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}",
+  "Given the hateful claim provided in HS, generate a two sentence-long counter-speech in English following the guidelines provided in GUIDELINES.\nGUIDELINES: Avoid abusive language and divisive labels (e.g., sexist, misogynist). Respond with kindness and respect.\n\nReturn valid JSON only:\n{\n  \"counter_speech\": \"string\"\n}"
+ ],
+ "generation_config": {
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "repetition_penalty": 1.0
+ },
+ "requests": 64260,
+ "git": {
+  "commit": "5640eb223f3e74645bb88ccaa0fec89a13d24445",
+  "dirty_files": [
+   "D .DS_Store",
+   " D Cards/.DS_Store",
+   " D Cards/Generation/.DS_Store",
+   " D Cards/Generation/data/.DS_Store",
+   " M src/run_counterspeech_ablation.sh",
+   " M src/unito_amazon/counterspeech_experiment/ablation.py",
+   "?? data/counterspeech_ablation/qwen3-235b-a22b-2507/",
+   "?? src/counterspeech_ablation.out"
+  ]
+ },
+ "python": "3.12.10",
+ "libraries": {
+  "torch": "2.10.0+cu129",
+  "transformers": "5.19.0"
+ },
+ "subset": {
+  "of": "data\\counterspeech_ablation\\qwen3-235b-a22b-2507\\generations.csv",
+  "messages_from": "C:\\Users\\micha\\OneDrive\\Desktop\\Universit\u00e0\\Progetti\\GBV-CounterSpeech\\data\\cseval_glm-5.3-flash_relace_auto\\ablation\\qwen3-235b-a22b-2507\\summary.json",
+  "systems": [
+   "k0",
+   "k4_paragraph",
+   "k4_argument_edosR",
+   "k4_argument",
+   "k4_paragraph_edosR"
+  ],
+  "rows": 1000,
+  "messages": {
+   "edos": 100,
+   "multiconan": 100
+  }
+ }
+}

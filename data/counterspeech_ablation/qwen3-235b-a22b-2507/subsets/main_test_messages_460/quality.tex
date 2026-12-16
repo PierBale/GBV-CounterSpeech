@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Reference-free quality metrics of the Qwen/Qwen3-235B-A22B-Instruct-2507 counter-speech (EDOS: 460, Multi-Target CONAN: 460 messages). R-1/R-2/R-L: ROUGE F1 (with stemming), BS: BERTScore F1 (bert-base-multilingual-cased), M: METEOR, against one reference counter-narrative per message (Multi-Target CONAN only; --: EDOS has no references); RR: Repetition Rate over the responses of a system (1--4-grams, windows of 1000 tokens, mean of 5 random orders); Div-1/Div-2: distinct uni-/bigrams over the responses; Nov: 1 $-$ highest word-level Jaccard similarity with the Multi-Target CONAN counter-narratives for target WOMEN; T: Detoxify (unbiased). Best value per dataset in bold. + EDOS: the EDOS label predicted by the EDOS classifier steers retrieval (RAG: the category and its definition are added to the query; Card-RAG: retrieval is restricted to the 15 cards of the label); + G: the category and its definition are also stated in the generation prompt.}
+\label{tab:quality-metrics}
+\begin{tabular}{lcccccccccc}
+\toprule
+\textbf{System} & R-1$\uparrow$ & R-2$\uparrow$ & R-L$\uparrow$ & BS$\uparrow$ & M$\uparrow$ & RR$\downarrow$ & Div-1$\uparrow$ & Div-2$\uparrow$ & Nov$\uparrow$ & T$\downarrow$ \\
+\midrule
+\multicolumn{11}{l}{\textit{EDOS}} \\
+k0 & -- & -- & -- & -- & -- & 0.106 & 0.117 & 0.464 & 0.826 & \textbf{0.004} \\
+k4\_argument & -- & -- & -- & -- & -- & 0.077 & 0.108 & 0.474 & 0.825 & 0.021 \\
+k4\_argument\_edosR & -- & -- & -- & -- & -- & 0.082 & 0.106 & 0.465 & \textbf{0.829} & 0.029 \\
+k4\_paragraph & -- & -- & -- & -- & -- & \textbf{0.068} & \textbf{0.118} & \textbf{0.516} & 0.826 & 0.024 \\
+k4\_paragraph\_edosR & -- & -- & -- & -- & -- & 0.088 & 0.106 & 0.457 & 0.817 & 0.022 \\
+\midrule
+\multicolumn{11}{l}{\textit{Multi-Target CONAN}} \\
+k0 & 0.176 & 0.018 & 0.124 & \textbf{0.682} & 0.160 & 0.129 & 0.084 & 0.368 & 0.784 & \textbf{0.003} \\
+k4\_argument & 0.184 & 0.018 & 0.125 & 0.680 & 0.175 & 0.097 & 0.087 & 0.395 & 0.793 & 0.008 \\
+k4\_argument\_edosR & 0.181 & 0.017 & 0.124 & 0.677 & 0.170 & 0.102 & 0.085 & 0.380 & 0.797 & 0.005 \\
+k4\_paragraph & 0.185 & \textbf{0.020} & \textbf{0.129} & 0.680 & \textbf{0.178} & \textbf{0.083} & \textbf{0.091} & \textbf{0.419} & \textbf{0.800} & 0.007 \\
+k4\_paragraph\_edosR & \textbf{0.186} & 0.018 & 0.128 & 0.680 & 0.172 & 0.102 & 0.084 & 0.380 & 0.791 & 0.007 \\
+\bottomrule
+\end{tabular}
+\end{table*}
