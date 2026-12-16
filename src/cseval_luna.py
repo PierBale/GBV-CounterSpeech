@@ -468,14 +468,20 @@ def run_ablation(args, llm):
     aspects = [Aspect(a) for a in args.aspects]
     path = args.ablation_csv or PROJECT_ROOT / "data" / "counterspeech_ablation" / args.generator / "generations.csv"
     frame = pd.read_csv(path, keep_default_na=False)
-    frame = frame[frame.split.isin(args.splits)]
+    if args.message_ids:  # an explicit message set ({source: [ids]}), whatever their split in the generations
+        wanted = json.loads(args.message_ids.read_text(encoding="utf-8"))["message_ids"]
+        frame = frame[[str(i) in set(map(str, wanted.get(s, []))) for s, i in zip(frame.source, frame.id)]]
+    else:
+        frame = frame[frame.split.isin(args.splits)]
     if args.systems:
         unknown = set(args.systems) - set(frame.system)
         if unknown:
             raise SystemExit(f"Unknown systems: {sorted(unknown)}")
         frame = frame[frame.system.isin(args.systems)]
-    chosen = {source: ablation_messages(frame, source, args.messages, args.seed)
+    chosen = {source: ablation_messages(frame, source, 0 if args.message_ids else args.messages, args.seed)
               for source in sorted(frame.source.unique())}
+    if args.message_ids:
+        assert {s: len(i) for s, i in chosen.items()} == {s: len(i) for s, i in wanted.items()}, "messages not found"
     rows = pd.concat([frame[(frame.source == s) & frame.id.isin(ids)] for s, ids in chosen.items()])
     rows = rows.sort_values(["source", "id", "system"]).reset_index(drop=True)
     items = [Item(uuid=f"{r.source}|{r.id}|{r.system}", hs_id=r.id, hatespeech=r.hateful_message.strip(),
@@ -503,7 +509,8 @@ def run_ablation(args, llm):
 
     summary = {"generator": args.generator, "generations": str(path), "splits": args.splits,
                "aspects": args.aspects, "systems": args.systems or "all",
-               "messages_per_dataset": args.messages or "all", "message_ids": chosen,
+               "messages_per_dataset": "from " + str(args.message_ids) if args.message_ids else args.messages or "all",
+               "message_ids": chosen,
                "unparsed": {a: int(wide[a].isna().sum()) for a in args.aspects}, "datasets": {}}
     for source, part in wide.groupby("source"):
         summary["datasets"][source] = {
@@ -542,6 +549,9 @@ def main() -> None:
                         help="ablation: folder of data/counterspeech_ablation")
     parser.add_argument("--ablation-csv", type=Path, help="ablation: default data/counterspeech_ablation/<generator>/generations.csv")
     parser.add_argument("--splits", nargs="+", default=["test"], help="ablation: splits of the messages")
+    parser.add_argument("--message-ids", type=Path, help="ablation: score exactly these messages (JSON with "
+                        "'message_ids': {source: [ids]}, e.g. from cseval_test_messages.py), instead of --splits and "
+                        "--messages; outputs in a subfolder named after the file")
     parser.add_argument("--systems", nargs="+", help="ablation: only these systems (default all 42); outputs in "
                         "<output dir>/ablation/<generator>/<systems joined by __>__<messages or all>")
     parser.add_argument("--aspects", nargs="+", default=["relevance", "coherence", "suitableness"],
@@ -558,8 +568,14 @@ def main() -> None:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     # Outputs of the stage; the ablation has one folder per generator.
     args.stage_dir = args.output_dir / args.stage / (args.generator if args.stage == "ablation" else "")
-    if args.stage == "ablation" and args.systems:  # a subset of systems: its own folder, the full run stays
-        args.stage_dir /= "__".join(sorted(args.systems)) + f"__{args.messages or 'all'}"
+    # A subset of systems or splits other than test: its own folder, so the main run (all systems, test) stays
+    if args.stage == "ablation" and (args.systems or args.splits != ["test"] or args.message_ids):
+        parts = ["__".join(sorted(args.systems))] if args.systems else []
+        if args.message_ids:
+            args.stage_dir /= "__".join(parts + [args.message_ids.stem])
+        else:
+            parts += ["_".join(args.splits)] if args.splits != ["test"] else []
+            args.stage_dir /= "__".join(parts) + f"__{args.messages or 'all'}"
 
     api_key = load_api_key()
     before = key_usage(api_key)

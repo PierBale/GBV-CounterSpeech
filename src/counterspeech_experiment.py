@@ -34,8 +34,9 @@ def main() -> None:
                         help="messages per dataset, or 'all' (default: 300); a larger sample extends the saved one")
     parser.add_argument("--generations", type=Path,
                         help="quality: generations.jsonl to score (default: <output dir>/generations.jsonl)")
-    parser.add_argument("--fsc", choices=["own", "shared", "both"], default="both",
-                        help="quality: Factuality Score premises (own evidence, shared source paragraphs, or both)")
+    parser.add_argument("--fsc", choices=["own", "shared", "both", "none"], default="both",
+                        help="quality: Factuality Score premises (own evidence, shared source paragraphs, both, "
+                             "or none: no NLI, the other metrics only)")
     parser.add_argument("--efficiency-per-dataset", type=int, default=25,
                         help="efficiency: messages per dataset (the first of the sample)")
     args = parser.parse_args()
@@ -69,7 +70,8 @@ def main() -> None:
         from counterspeech_experiment_tables import write_quality_table
 
         path = args.generations.resolve() if args.generations else config.generations_path
-        run_quality(config, path, ("own", "shared") if args.fsc == "both" else (args.fsc,))
+        fsc = {"both": ("own", "shared"), "none": ()}.get(args.fsc, (args.fsc,))
+        run_quality(config, path, fsc)
         write_quality_table(path.parent / "quality_summary.json")  # quality.tex next to it
     elif args.stage == "efficiency":
         from unito_amazon.counterspeech_experiment.efficiency import run_efficiency

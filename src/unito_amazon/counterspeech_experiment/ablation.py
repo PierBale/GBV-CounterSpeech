@@ -218,6 +218,8 @@ def read_generations(path: Path, passages_path: Path | None = None) -> list[dict
     if passages_path is None:
         manifest = json.loads((path.parent / "manifest.json").read_text(encoding="utf-8"))
         passages_path = Path(manifest["rankings"]["passages.jsonl"])
+        if not passages_path.is_absolute():  # a subset's manifest (ablation_subset.py): relative to the project
+            passages_path = PROJECT_ROOT / passages_path
     passages = {passage["id"]: passage for passage in read_jsonl(passages_path)}
     records = []
     for row in read_rows(path):

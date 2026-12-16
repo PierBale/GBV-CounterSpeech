@@ -229,11 +229,13 @@ def run_quality(config: ExperimentConfig, generations_path: Path | None = None,
     pairs = [(premise, hypothesis) for record, text in zip(records, texts) for hypothesis in sentences(text)
              for premise in {p for version in fsc for p in premises(record, version)}]
     print(f"NLI pairs: {len(set(pairs))}")
-    scorer = EntailmentScorer(device=device)
-    scores = scorer.score(pairs)
-    del scorer  # free the GPU for BERTScore
-    if torch.cuda.is_available():
-        torch.cuda.empty_cache()
+    scores = {}
+    if pairs:  # fsc=(): no Factuality Score, the NLI model is not even loaded
+        scorer = EntailmentScorer(device=device)
+        scores = scorer.score(pairs)
+        del scorer  # free the GPU for BERTScore
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
 
     rows = []
     for record, text, nov, tox in zip(records, texts, novelty, toxicity):

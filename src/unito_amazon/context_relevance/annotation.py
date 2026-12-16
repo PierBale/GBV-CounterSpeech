@@ -514,8 +514,84 @@ def run_batch_agreement(config: RelevanceConfig, folder=None, versions=DEFAULT_V
     name = f"agreement_batches_top{top_per_batch}" if top_per_batch else "agreement_batches"
     write_json(out / f"{name}.json", {"judge_model": config.judge_model, **result})
     (out / f"{name}.md").write_text(batch_markdown(result, config), encoding="utf-8")
-    print(f"Written {out / name}.md and .json")  # .md not printed: Windows consoles
+    (out / f"{name}.tex").write_text(batch_latex(result, config), encoding="utf-8")
+    print(f"Written {out / name}.md, .tex and .json")  # .md not printed: Windows consoles
     return result
+
+
+def batch_latex(result: dict, config: RelevanceConfig) -> str:
+    """The paper tables of agreement-batches: human context relevance of paragraphs vs argument cards
+    (mean of the annotators per pair, card - paragraph on the same unit) and the inter-annotator agreement."""
+    columns = [d for d in (*config.datasets, "all") if d in result["scores"]]
+    heads = {"edos": "EDOS", "multiconan": "MTCo", "all": "All"}
+    kb = {"chunks": "Paragraph", "cards": "Argument card"}
+    top = result.get("top_per_batch")
+
+    def p_text(p):
+        return "--" if p is None else ("$p < 0.001$" if p < 0.001 else f"$p = {p:.3f}$")
+
+    lines = [r"\begin{table}[t]", r"\centering", r"\small", r"\begin{tabular}{l" + "c" * len(columns) + "}",
+             r"\toprule", r"\textbf{Knowledge base} & " + " & ".join(rf"\textbf{{{heads[d]}}}" for d in columns) + r" \\",
+             r"\midrule"]
+    for setting in KB_SETTINGS:
+        cells = []
+        for d in columns:
+            s, other = result["scores"][d][setting], result["scores"][d][KB_SETTINGS[1 - KB_SETTINGS.index(setting)]]
+            text = "--" if s["mean"] is None else f"{s['mean']:.2f} $\\pm$ {s['sd']:.2f}"
+            if s["mean"] is not None and other["mean"] is not None and round(s["mean"], 2) > round(other["mean"], 2):
+                text = rf"\textbf{{{text}}}"
+            cells.append(text)
+        lines.append(f"{kb[setting]} & " + " & ".join(cells) + r" \\")
+    lines.append(r"\midrule")
+    diffs = [result["scores"][d]["cards_minus_chunks"] for d in columns]
+    lines.append(r"$\Delta$ card $-$ paragraph & " + " & ".join(
+        "--" if x["mean"] is None else f"{x['mean']:+.2f}" for x in diffs) + r" \\")
+    lines.append(r"Wilcoxon & " + " & ".join(p_text(x["wilcoxon_p"]) for x in diffs) + r" \\")
+    lines.append(r"Card / paragraph better & " + " & ".join(
+        f"{x['cards_better']} / {x['chunks_better']}" for x in diffs) + r" \\")
+    lines += [r"\midrule", r"\multicolumn{" + str(len(columns) + 1) + r"}{l}{\textit{Ratings 0 / 1 / 2 (\%)}} \\"]
+    for setting in KB_SETTINGS:
+        cells = []
+        for d in columns:
+            counts = result["scores"][d][setting]["ratings"]
+            total = sum(counts.values())
+            cells.append(" / ".join(f"{100 * counts[v] / total:.0f}" for v in ("0", "1", "2")) if total else "--")
+        lines.append(f"{kb[setting]} & " + " & ".join(cells) + r" \\")
+    units = {d: result["scores"][d]["cards_minus_chunks"]["units"] for d in columns}
+    ratings = sum(sum(result["scores"]["all"][s]["ratings"].values()) for s in KB_SETTINGS) if "all" in columns else None
+    lines += [r"\bottomrule", r"\end{tabular}",
+              (r"\caption{Human context relevance of the retrieved evidence for the hateful message "
+               r"(0 = not relevant, 1 = partially relevant, 2 = relevant): mean $\pm$ SD over the "
+               r"passage--message pairs of the mean rating of the annotators. Paragraph and argument card are "
+               r"compared on the same units (same message, same rank, Qwen3-Embedding-8B retriever): "
+               + ", ".join(f"{units[d]} {heads[d]}" for d in columns if d != "all") + r" units"
+               + (rf", {result['pairs_rated']} pairs, {ratings} ratings by {len(result['annotators'])} annotators"
+                  if ratings else "")
+               + (rf" (only the {top} annotators per batch most in agreement with the others)" if top else "")
+               + r". $\Delta$: mean per-unit difference, Wilcoxon signed-rank test on the paired units. "
+               r"Higher mean of each dataset in bold.}"),
+              r"\label{tab:human-context-relevance" + (f"-top{top}" if top else "") + "}", r"\end{table}", ""]
+
+    names = {"all": "All", "edos": "EDOS", "multiconan": "MTCo", "chunks": "Paragraph", "cards": "Argument card"}
+    rows = [g for g in ("all", *config.datasets, *KB_SETTINGS) if g in result["agreement"]]
+    lines += [r"\begin{table}[t]", r"\centering", r"\small", r"\begin{tabular}{lccccc}", r"\toprule",
+              r"\textbf{Subset} & \textbf{Pairs} & \textbf{Annot.} & \textbf{$\alpha$} & \textbf{Exact} & "
+              r"\textbf{$\rho$} \\", r"\midrule"]
+    for g in rows:
+        a = result["agreement"][g]
+        cells = ["--" if a[k] is None else f"{a[k]:.3f}" for k in ("alpha_ordinal", "exact_agreement", "mean_pairwise_spearman")]
+        lines.append(f"{names[g]} & {a['pairs_rated_twice']} & {a['annotators']} & " + " & ".join(cells) + r" \\")
+        if g == "all":
+            lines.append(r"\midrule")
+    lines += [r"\bottomrule", r"\end{tabular}",
+              (r"\caption{Inter-annotator agreement on the human context relevance"
+               + (rf" (only the {top} annotators per batch most in agreement with the others: optimistic by construction)"
+                  if top else "")
+               + r". Pairs: pairs rated by at least two annotators. $\alpha$: Krippendorff's alpha (ordinal, "
+               r"missing ratings allowed); Exact: exact agreement, mean over the annotator pairs that rated the same "
+               r"passage; $\rho$: Spearman correlation, mean over the annotator pairs.}"),
+              r"\label{tab:human-context-relevance-agreement" + (f"-top{top}" if top else "") + "}", r"\end{table}", ""]
+    return "\n".join(lines)
 
 
 def batch_markdown(result: dict, config: RelevanceConfig) -> str:
