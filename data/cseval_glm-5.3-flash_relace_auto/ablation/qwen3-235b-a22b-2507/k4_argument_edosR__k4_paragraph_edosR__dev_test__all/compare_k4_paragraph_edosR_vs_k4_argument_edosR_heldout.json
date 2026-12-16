@@ -1,0 +1,134 @@
+{
+ "edos": {
+  "messages": 870,
+  "aspects": {
+   "relevance": {
+    "k4_paragraph_edosR": {
+     "mean": 4.514942528735633,
+     "sd": 0.6501356387878892
+    },
+    "k4_argument_edosR": {
+     "mean": 4.496551724137931,
+     "sd": 0.6213405226424367
+    },
+    "difference": -0.01839080459770115,
+    "n": 870,
+    "wins": 117,
+    "ties": 615,
+    "losses": 138,
+    "p": 0.40100183239375986,
+    "p_holm": 0.8020036647875197
+   },
+   "coherence": {
+    "k4_paragraph_edosR": {
+     "mean": 3.9229885057471265,
+     "sd": 0.29542002608573137
+    },
+    "k4_argument_edosR": {
+     "mean": 3.932183908045977,
+     "sd": 0.2817805677266372
+    },
+    "difference": 0.009195402298850575,
+    "n": 870,
+    "wins": 53,
+    "ties": 772,
+    "losses": 45,
+    "p": 0.4190203335343158,
+    "p_holm": 0.8020036647875197
+   },
+   "suitableness": {
+    "k4_paragraph_edosR": {
+     "mean": 2.9091954022988507,
+     "sd": 0.2914714796581232
+    },
+    "k4_argument_edosR": {
+     "mean": 2.9229885057471265,
+     "sd": 0.2667630409292484
+    },
+    "difference": 0.013793103448275862,
+    "n": 870,
+    "wins": 46,
+    "ties": 789,
+    "losses": 35,
+    "p": 0.1904302638255243,
+    "p_holm": 0.5712907914765729
+   }
+  },
+  "split": "test",
+  "cs_tokens": {
+   "k4_paragraph_edosR": 43.632183908045974,
+   "k4_argument_edosR": 44.13448275862069
+  },
+  "evidence_tokens": {
+   "k4_paragraph_edosR": 835.3919540229886,
+   "k4_argument_edosR": 319.9218390804598
+  },
+  "excluded_ablation_messages": 100
+ },
+ "multiconan": {
+  "messages": 460,
+  "aspects": {
+   "relevance": {
+    "k4_paragraph_edosR": {
+     "mean": 4.967391304347826,
+     "sd": 0.2214571940875026
+    },
+    "k4_argument_edosR": {
+     "mean": 4.960869565217391,
+     "sd": 0.2153967417817199
+    },
+    "difference": -0.006521739130434782,
+    "n": 460,
+    "wins": 8,
+    "ties": 440,
+    "losses": 12,
+    "p": 0.5316145768816123,
+    "p_holm": 1.0
+   },
+   "coherence": {
+    "k4_paragraph_edosR": {
+     "mean": 4.069565217391304,
+     "sd": 0.27125911947554027
+    },
+    "k4_argument_edosR": {
+     "mean": 4.086956521739131,
+     "sd": 0.30436812338439395
+    },
+    "difference": 0.017391304347826087,
+    "n": 460,
+    "wins": 32,
+    "ties": 404,
+    "losses": 24,
+    "p": 0.28504940740261275,
+    "p_holm": 0.8551482222078383
+   },
+   "suitableness": {
+    "k4_paragraph_edosR": {
+     "mean": 2.9956521739130433,
+     "sd": 0.06586618023665491
+    },
+    "k4_argument_edosR": {
+     "mean": 2.9956521739130433,
+     "sd": 0.06586618023665491
+    },
+    "difference": 0.0,
+    "n": 460,
+    "wins": 2,
+    "ties": 456,
+    "losses": 2,
+    "p": 1.0,
+    "p_holm": 1.0
+   }
+  },
+  "split": "dev+test",
+  "cs_tokens": {
+   "k4_paragraph_edosR": 46.506521739130434,
+   "k4_argument_edosR": 47.254347826086956
+  },
+  "evidence_tokens": {
+   "k4_paragraph_edosR": 831.4130434782609,
+   "k4_argument_edosR": 344.63695652173914
+  },
+  "excluded_ablation_messages": 100
+ }
+}

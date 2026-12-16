@@ -2,6 +2,7 @@
  "edos": {
   "messages": 100,
   "systems": 42,
+  "split": "test",
   "unparsed": {
    "relevance": 0,
    "coherence": 0,
@@ -289,6 +290,7 @@
  "multiconan": {
   "messages": 100,
   "systems": 42,
+  "split": "test",
   "unparsed": {
    "relevance": 0,
    "coherence": 0,

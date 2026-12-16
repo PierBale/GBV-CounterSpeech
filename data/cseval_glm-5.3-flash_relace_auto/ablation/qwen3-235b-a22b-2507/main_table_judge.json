@@ -1,0 +1,364 @@
+{
+ "edos": {
+  "messages": 100,
+  "split": "dev",
+  "reference": "k4_argument_edosR",
+  "quality_metrics": [],
+  "corpus_metrics": [],
+  "rows": [
+   {
+    "section": "Baselines",
+    "label": "Zero-shot",
+    "system": "k0",
+    "n": 100,
+    "relevance": {
+     "mean": 4.19,
+     "sd": 0.6307763374436203
+    },
+    "coherence": {
+     "mean": 3.79,
+     "sd": 0.40936018074033237
+    },
+    "suitableness": {
+     "mean": 2.85,
+     "sd": 0.35887028128263676
+    },
+    "cs_tokens": 34.49,
+    "evidence_tokens": null,
+    "p": {
+     "relevance": 1.4890323214506915e-06,
+     "coherence": 0.0002075015940618338,
+     "suitableness": 0.007526315166457887
+    },
+    "repetition_rate": 0.11742192001477489,
+    "distinct_1": 0.21871786081590674,
+    "distinct_2": 0.6073837415690451,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 1.78683878574083e-05,
+     "coherence": 0.0022825175346801716,
+     "suitableness": 0.07526315166457886
+    },
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Baselines",
+    "label": "RAG",
+    "system": "k4_paragraph",
+    "n": 100,
+    "relevance": {
+     "mean": 4.42,
+     "sd": 0.713222874483754
+    },
+    "coherence": {
+     "mean": 3.88,
+     "sd": 0.35618630921006345
+    },
+    "suitableness": {
+     "mean": 2.86,
+     "sd": 0.37658754867650873
+    },
+    "cs_tokens": 44.74,
+    "evidence_tokens": 891.58,
+    "p": {
+     "relevance": 0.02621337492484272,
+     "coherence": 0.0455002638963584,
+     "suitableness": 0.02013675155034634
+    },
+    "repetition_rate": 0.06457068473429754,
+    "distinct_1": 0.24515608180839613,
+    "distinct_2": 0.7179203539823009,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 0.20970699939874177,
+     "coherence": 0.2730015833781504,
+     "suitableness": 0.18123076395311705
+    },
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Ours",
+    "label": "Ours (card + EDOS)",
+    "system": "k4_argument_edosR",
+    "n": 100,
+    "relevance": {
+     "mean": 4.56,
+     "sd": 0.6247423711443225
+    },
+    "coherence": {
+     "mean": 3.96,
+     "sd": 0.24287836253956216
+    },
+    "suitableness": {
+     "mean": 2.95,
+     "sd": 0.21904291355759034
+    },
+    "cs_tokens": 44.9,
+    "evidence_tokens": 319.51,
+    "p": {},
+    "repetition_rate": 0.08833213882371345,
+    "distinct_1": 0.2159956474428727,
+    "distinct_2": 0.654082774049217,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {},
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Ablations",
+    "label": "Ours $-$ EDOS",
+    "system": "k4_argument",
+    "n": 100,
+    "relevance": {
+     "mean": 4.54,
+     "sd": 0.6878454136877798
+    },
+    "coherence": {
+     "mean": 3.88,
+     "sd": 0.4329835418058607
+    },
+    "suitableness": {
+     "mean": 2.91,
+     "sd": 0.32082595426382343
+    },
+    "cs_tokens": 45.98,
+    "evidence_tokens": 356.83,
+    "p": {
+     "relevance": 0.739495583080142,
+     "coherence": 0.04557915478792565,
+     "suitableness": 0.2059032107320684
+    },
+    "repetition_rate": 0.07132518222070333,
+    "distinct_1": 0.22496025437201908,
+    "distinct_2": 0.6766467065868264,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 0.739495583080142,
+     "coherence": 0.2730015833781504,
+     "suitableness": 0.4118064214641368
+    },
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Ablations",
+    "label": "Ours $-$ card",
+    "system": "k4_paragraph_edosR",
+    "n": 100,
+    "relevance": {
+     "mean": 4.46,
+     "sd": 0.7709367252527501
+    },
+    "coherence": {
+     "mean": 3.88,
+     "sd": 0.35618630921006345
+    },
+    "suitableness": {
+     "mean": 2.9,
+     "sd": 0.30151134457776363
+    },
+    "cs_tokens": 44.15,
+    "evidence_tokens": 852.67,
+    "p": {
+     "relevance": 0.11464352111344679,
+     "coherence": 0.03250944464571951,
+     "suitableness": 0.05878172135535886
+    },
+    "repetition_rate": 0.0946253011828784,
+    "distinct_1": 0.21550772626931566,
+    "distinct_2": 0.6430192962542566,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 0.3439305633403404,
+     "coherence": 0.22756611252003658,
+     "suitableness": 0.2730015833781504
+    },
+    "p_holm_quality": {}
+   }
+  ]
+ },
+ "multiconan": {
+  "messages": 100,
+  "split": "dev",
+  "reference": "k4_argument_edosR",
+  "quality_metrics": [],
+  "corpus_metrics": [],
+  "rows": [
+   {
+    "section": "Baselines",
+    "label": "Zero-shot",
+    "system": "k0",
+    "n": 100,
+    "relevance": {
+     "mean": 4.92,
+     "sd": 0.27265992434429076
+    },
+    "coherence": {
+     "mean": 3.93,
+     "sd": 0.2931886695621029
+    },
+    "suitableness": {
+     "mean": 3.0,
+     "sd": 0.0
+    },
+    "cs_tokens": 38.45,
+    "evidence_tokens": null,
+    "p": {
+     "relevance": 0.033894853524689246,
+     "coherence": 0.004508698364904227,
+     "suitableness": 0.31731050786291415
+    },
+    "repetition_rate": 0.131775717670245,
+    "distinct_1": 0.1977987421383648,
+    "distinct_2": 0.5824675324675325,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 0.3050536817222032,
+     "coherence": 0.05410438037885072,
+     "suitableness": 1.0
+    },
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Baselines",
+    "label": "RAG",
+    "system": "k4_paragraph",
+    "n": 100,
+    "relevance": {
+     "mean": 4.91,
+     "sd": 0.32082595426382343
+    },
+    "coherence": {
+     "mean": 4.03,
+     "sd": 0.264193072956086
+    },
+    "suitableness": {
+     "mean": 2.99,
+     "sd": 0.1
+    },
+    "cs_tokens": 47.76,
+    "evidence_tokens": 790.06,
+    "p": {
+     "relevance": 0.019630657257290667,
+     "coherence": 0.7054569861112734,
+     "suitableness": 1.0
+    },
+    "repetition_rate": 0.09326233717272811,
+    "distinct_1": 0.20197668525088697,
+    "distinct_2": 0.6289651586063443,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 0.21593722983019734,
+     "coherence": 1.0,
+     "suitableness": 1.0
+    },
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Ours",
+    "label": "Ours (card + EDOS)",
+    "system": "k4_argument_edosR",
+    "n": 100,
+    "relevance": {
+     "mean": 4.98,
+     "sd": 0.14070529413628968
+    },
+    "coherence": {
+     "mean": 4.04,
+     "sd": 0.24287836253956216
+    },
+    "suitableness": {
+     "mean": 2.99,
+     "sd": 0.1
+    },
+    "cs_tokens": 46.69,
+    "evidence_tokens": 336.1,
+    "p": {},
+    "repetition_rate": 0.10716662504238557,
+    "distinct_1": 0.19596541786743515,
+    "distinct_2": 0.6031746031746031,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {},
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Ablations",
+    "label": "Ours $-$ EDOS",
+    "system": "k4_argument",
+    "n": 100,
+    "relevance": {
+     "mean": 4.96,
+     "sd": 0.1969463855669324
+    },
+    "coherence": {
+     "mean": 4.07,
+     "sd": 0.25643239997624284
+    },
+    "suitableness": {
+     "mean": 3.0,
+     "sd": 0.0
+    },
+    "cs_tokens": 46.59,
+    "evidence_tokens": 355.23,
+    "p": {
+     "relevance": 0.15729920705028502,
+     "coherence": 0.25683925795785656,
+     "suitableness": 0.31731050786291415
+    },
+    "repetition_rate": 0.09803402317416687,
+    "distinct_1": 0.19047619047619047,
+    "distinct_2": 0.6104245029554003,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 1.0,
+     "coherence": 1.0,
+     "suitableness": 1.0
+    },
+    "p_holm_quality": {}
+   },
+   {
+    "section": "Ablations",
+    "label": "Ours $-$ card",
+    "system": "k4_paragraph_edosR",
+    "n": 100,
+    "relevance": {
+     "mean": 4.93,
+     "sd": 0.2564323999762428
+    },
+    "coherence": {
+     "mean": 4.02,
+     "sd": 0.24536099975754133
+    },
+    "suitableness": {
+     "mean": 2.99,
+     "sd": 0.1
+    },
+    "cs_tokens": 46.48,
+    "evidence_tokens": 837.08,
+    "p": {
+     "relevance": 0.025347318677468252,
+     "coherence": 0.5270892568655381,
+     "suitableness": 1.0
+    },
+    "repetition_rate": 0.09683268284570323,
+    "distinct_1": 0.18402320063274452,
+    "distinct_2": 0.603303547251557,
+    "quality": {},
+    "p_quality": {},
+    "p_holm": {
+     "relevance": 0.2534731867746825,
+     "coherence": 1.0,
+     "suitableness": 1.0
+    },
+    "p_holm_quality": {}
+   }
+  ]
+ }
+}

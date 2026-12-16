@@ -54,6 +54,7 @@
     "p_holm": 0.11756344271071772
    }
   },
+  "split": "test",
   "cs_tokens": {
    "k4_paragraph_edosR": 44.15,
    "k4_argument_edosR": 44.9
@@ -118,6 +119,7 @@
     "p_holm": 1.0
    }
   },
+  "split": "test",
   "cs_tokens": {
    "k4_paragraph_edosR": 46.48,
    "k4_argument_edosR": 46.69

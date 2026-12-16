@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Dataset} & \textbf{Aspect} & \texttt{k4\_paragraph\_edosR} & \texttt{k4\_argument\_edosR} & $\Delta$ & $p$ \\
+\midrule
+EDOS ($n$=870) & Relevance & \textbf{4.51 $\pm$ 0.65} & 4.50 $\pm$ 0.62 & -0.02 & 0.802 \\
+ & Coherence & 3.92 $\pm$ 0.30 & \textbf{3.93 $\pm$ 0.28} & +0.01 & 0.802 \\
+ & Suitableness & 2.91 $\pm$ 0.29 & \textbf{2.92 $\pm$ 0.27} & +0.01 & 0.571 \\
+\midrule
+MTCo ($n$=460) & Relevance & \textbf{4.97 $\pm$ 0.22} & 4.96 $\pm$ 0.22 & -0.01 & 1.000 \\
+ & Coherence & 4.07 $\pm$ 0.27 & \textbf{4.09 $\pm$ 0.30} & +0.02 & 0.855 \\
+ & Suitableness & \textbf{3.00 $\pm$ 0.07} & \textbf{3.00 $\pm$ 0.07} & +0.00 & 1.000 \\
+\bottomrule
+\end{tabular}
+\caption{Qwen3-235B-A22B-2507: \texttt{k4\_paragraph\_edosR} vs \texttt{k4\_argument\_edosR}, scored by GLM-5.3 Flash (Auto-CSEval) on the same dev+test/test messages not used in the ablation, i.e. held-out messages: mean $\pm$ SD, $\Delta$ = second $-$ first, $p$ = Wilcoxon signed-rank on the paired scores, Holm-adjusted over the aspects of each dataset. Best per row in bold.}
+\label{tab:compare-qwen3-235b-a22b-2507-k4_paragraph_edosR-k4_argument_edosR}
+\end{table}

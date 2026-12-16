@@ -1,0 +1,53 @@
+{
+  "stage": "ablation",
+  "started": "2026-12-15T16:07:31.781562+00:00",
+  "finished": "2026-12-15T16:09:56.861573+00:00",
+  "model": "z-ai/glm-5.3-flash",
+  "reasoning_effort": "low",
+  "source": "usage.cost of each OpenRouter response",
+  "new_calls": {
+    "calls": 672,
+    "cost_usd": 0.018828,
+    "cost_per_call_usd": 2.802e-05,
+    "prompt_tokens": 404376,
+    "completion_tokens": 5412,
+    "reasoning_tokens": 37
+  },
+  "cached_calls": {
+    "calls": 8508,
+    "cost_usd": 0.234645,
+    "cost_per_call_usd": 2.758e-05,
+    "prompt_tokens": 5188389,
+    "completion_tokens": 73995,
+    "reasoning_tokens": 6356
+  },
+  "all_calls": {
+    "calls": 9180,
+    "cost_usd": 0.253473,
+    "cost_per_call_usd": 2.761e-05
+  },
+  "moderated_calls": 0,
+  "finish_reasons": {
+    "stop": 672
+  },
+  "openrouter_key_usage_before": {
+    "checked_at": "2026-12-15T16:07:31.775685+00:00",
+    "usage": 5.231751175,
+    "usage_daily": 1.59898938,
+    "usage_weekly": 2.530463489,
+    "usage_monthly": 3.784348388,
+    "limit": 50,
+    "limit_remaining": 44.768248825,
+    "limit_reset": null
+  },
+  "openrouter_key_usage_after": {
+    "checked_at": "2026-12-15T16:09:56.859787+00:00",
+    "usage": 5.249133715,
+    "usage_daily": 1.61637192,
+    "usage_weekly": 2.547846029,
+    "usage_monthly": 3.801730928,
+    "limit": 50,
+    "limit_remaining": 44.750866285,
+    "limit_reset": null
+  }
+}
