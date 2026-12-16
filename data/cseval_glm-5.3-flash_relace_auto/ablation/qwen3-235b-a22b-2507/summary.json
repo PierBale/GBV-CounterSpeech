@@ -1,0 +1,1725 @@
+{
+  "generator": "qwen3-235b-a22b-2507",
+  "generations": "C:\\Users\\micha\\OneDrive\\Desktop\\Università\\Progetti\\GBV-CounterSpeech\\data\\counterspeech_ablation\\qwen3-235b-a22b-2507\\generations.csv",
+  "splits": [
+    "test"
+  ],
+  "aspects": [
+    "relevance",
+    "coherence",
+    "suitableness"
+  ],
+  "messages_per_dataset": 100,
+  "message_ids": {
+    "edos": [
+      "sexism2022_english-10229",
+      "sexism2022_english-10894",
+      "sexism2022_english-11136",
+      "sexism2022_english-11165",
+      "sexism2022_english-11340",
+      "sexism2022_english-11692",
+      "sexism2022_english-11763",
+      "sexism2022_english-11821",
+      "sexism2022_english-11843",
+      "sexism2022_english-11886",
+      "sexism2022_english-1205",
+      "sexism2022_english-12170",
+      "sexism2022_english-12576",
+      "sexism2022_english-13015",
+      "sexism2022_english-13064",
+      "sexism2022_english-13452",
+      "sexism2022_english-1351",
+      "sexism2022_english-14051",
+      "sexism2022_english-14057",
+      "sexism2022_english-14143",
+      "sexism2022_english-14147",
+      "sexism2022_english-14217",
+      "sexism2022_english-14269",
+      "sexism2022_english-14485",
+      "sexism2022_english-1455",
+      "sexism2022_english-15156",
+      "sexism2022_english-15178",
+      "sexism2022_english-15575",
+      "sexism2022_english-16183",
+      "sexism2022_english-16217",
+      "sexism2022_english-16545",
+      "sexism2022_english-16781",
+      "sexism2022_english-16821",
+      "sexism2022_english-16835",
+      "sexism2022_english-16997",
+      "sexism2022_english-17052",
+      "sexism2022_english-17073",
+      "sexism2022_english-1749",
+      "sexism2022_english-17649",
+      "sexism2022_english-18024",
+      "sexism2022_english-18062",
+      "sexism2022_english-18066",
+      "sexism2022_english-18300",
+      "sexism2022_english-18346",
+      "sexism2022_english-19308",
+      "sexism2022_english-194",
+      "sexism2022_english-19404",
+      "sexism2022_english-19443",
+      "sexism2022_english-19554",
+      "sexism2022_english-19842",
+      "sexism2022_english-19869",
+      "sexism2022_english-19890",
+      "sexism2022_english-2011",
+      "sexism2022_english-2109",
+      "sexism2022_english-2621",
+      "sexism2022_english-2752",
+      "sexism2022_english-2790",
+      "sexism2022_english-3163",
+      "sexism2022_english-3170",
+      "sexism2022_english-3267",
+      "sexism2022_english-3310",
+      "sexism2022_english-3393",
+      "sexism2022_english-3630",
+      "sexism2022_english-3702",
+      "sexism2022_english-3788",
+      "sexism2022_english-389",
+      "sexism2022_english-3906",
+      "sexism2022_english-4069",
+      "sexism2022_english-4162",
+      "sexism2022_english-4605",
+      "sexism2022_english-4921",
+      "sexism2022_english-5453",
+      "sexism2022_english-5579",
+      "sexism2022_english-6442",
+      "sexism2022_english-6880",
+      "sexism2022_english-6934",
+      "sexism2022_english-6980",
+      "sexism2022_english-7003",
+      "sexism2022_english-7019",
+      "sexism2022_english-7026",
+      "sexism2022_english-7072",
+      "sexism2022_english-7156",
+      "sexism2022_english-735",
+      "sexism2022_english-7675",
+      "sexism2022_english-7708",
+      "sexism2022_english-7710",
+      "sexism2022_english-783",
+      "sexism2022_english-7888",
+      "sexism2022_english-7934",
+      "sexism2022_english-7972",
+      "sexism2022_english-8000",
+      "sexism2022_english-8197",
+      "sexism2022_english-8340",
+      "sexism2022_english-8351",
+      "sexism2022_english-8375",
+      "sexism2022_english-8926",
+      "sexism2022_english-9291",
+      "sexism2022_english-949",
+      "sexism2022_english-9931",
+      "sexism2022_english-9984"
+    ],
+    "multiconan": [
+      "multiconan-10",
+      "multiconan-1011",
+      "multiconan-1067",
+      "multiconan-1072",
+      "multiconan-1221",
+      "multiconan-1231",
+      "multiconan-1237",
+      "multiconan-1246",
+      "multiconan-1248",
+      "multiconan-1250",
+      "multiconan-1254",
+      "multiconan-13",
+      "multiconan-1440",
+      "multiconan-1444",
+      "multiconan-1449",
+      "multiconan-1451",
+      "multiconan-1458",
+      "multiconan-1459",
+      "multiconan-1460",
+      "multiconan-1564",
+      "multiconan-1778",
+      "multiconan-1779",
+      "multiconan-1796",
+      "multiconan-1799",
+      "multiconan-1803",
+      "multiconan-187",
+      "multiconan-1972",
+      "multiconan-1982",
+      "multiconan-1989",
+      "multiconan-1993",
+      "multiconan-1994",
+      "multiconan-2069",
+      "multiconan-2070",
+      "multiconan-2281",
+      "multiconan-2282",
+      "multiconan-2284",
+      "multiconan-2288",
+      "multiconan-2296",
+      "multiconan-2300",
+      "multiconan-2303",
+      "multiconan-2466",
+      "multiconan-2476",
+      "multiconan-2477",
+      "multiconan-2479",
+      "multiconan-2493",
+      "multiconan-2496",
+      "multiconan-2570",
+      "multiconan-2775",
+      "multiconan-2986",
+      "multiconan-3000",
+      "multiconan-3187",
+      "multiconan-3189",
+      "multiconan-3195",
+      "multiconan-3196",
+      "multiconan-3200",
+      "multiconan-3297",
+      "multiconan-3471",
+      "multiconan-3474",
+      "multiconan-3475",
+      "multiconan-3480",
+      "multiconan-3482",
+      "multiconan-3487",
+      "multiconan-3489",
+      "multiconan-3494",
+      "multiconan-3566",
+      "multiconan-3719",
+      "multiconan-3722",
+      "multiconan-3732",
+      "multiconan-3840",
+      "multiconan-3975",
+      "multiconan-4096",
+      "multiconan-4274",
+      "multiconan-4283",
+      "multiconan-4290",
+      "multiconan-4292",
+      "multiconan-4299",
+      "multiconan-4301",
+      "multiconan-4476",
+      "multiconan-4478",
+      "multiconan-4479",
+      "multiconan-4483",
+      "multiconan-4486",
+      "multiconan-4498",
+      "multiconan-4679",
+      "multiconan-4682",
+      "multiconan-4688",
+      "multiconan-4696",
+      "multiconan-4700",
+      "multiconan-4872",
+      "multiconan-4875",
+      "multiconan-4879",
+      "multiconan-4881",
+      "multiconan-4887",
+      "multiconan-4895",
+      "multiconan-5000",
+      "multiconan-5001",
+      "multiconan-588",
+      "multiconan-591",
+      "multiconan-707",
+      "multiconan-711"
+    ]
+  },
+  "unparsed": {
+    "relevance": 0,
+    "coherence": 0,
+    "suitableness": 0
+  },
+  "datasets": {
+    "edos": {
+      "k0": {
+        "relevance": {
+          "mean": 4.19,
+          "sd": 0.6307763374436203,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.79,
+          "sd": 0.40936018074033237,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.85,
+          "sd": 0.35887028128263676,
+          "n": 100
+        }
+      },
+      "k0_edosG": {
+        "relevance": {
+          "mean": 4.11,
+          "sd": 0.6650738547884981,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.68,
+          "sd": 0.4898979485566356,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.76,
+          "sd": 0.4292346959909279,
+          "n": 100
+        }
+      },
+      "k1_argument": {
+        "relevance": {
+          "mean": 4.39,
+          "sd": 0.7506899183653352,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.87,
+          "sd": 0.4639531498465392,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.86,
+          "sd": 0.4025173313289777,
+          "n": 100
+        }
+      },
+      "k1_argument_edosG": {
+        "relevance": {
+          "mean": 4.36,
+          "sd": 0.7722458393307382,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.87,
+          "sd": 0.36666666666666664,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.84,
+          "sd": 0.3949172013974524,
+          "n": 100
+        }
+      },
+      "k1_argument_edosR": {
+        "relevance": {
+          "mean": 4.47,
+          "sd": 0.6269212893420537,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.9,
+          "sd": 0.30151134457776363,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.93,
+          "sd": 0.25643239997624284,
+          "n": 100
+        }
+      },
+      "k1_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.46,
+          "sd": 0.6578200914591107,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.92,
+          "sd": 0.3673547263197997,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.91,
+          "sd": 0.35090071691478936,
+          "n": 100
+        }
+      },
+      "k1_paragraph": {
+        "relevance": {
+          "mean": 4.22,
+          "sd": 0.718865548463464,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.79,
+          "sd": 0.4983812179284432,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.79,
+          "sd": 0.45604802157206864,
+          "n": 100
+        }
+      },
+      "k1_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.29,
+          "sd": 0.8201379534116578,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.83,
+          "sd": 0.4277023415055065,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.82,
+          "sd": 0.43531017619043716,
+          "n": 100
+        }
+      },
+      "k1_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.46,
+          "sd": 0.7577211981602562,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.89,
+          "sd": 0.3450955072018601,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.88,
+          "sd": 0.3834979883528819,
+          "n": 100
+        }
+      },
+      "k1_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.41,
+          "sd": 0.7797305932049853,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.89,
+          "sd": 0.3450955072018601,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.86,
+          "sd": 0.4268749491621899,
+          "n": 100
+        }
+      },
+      "k2_argument": {
+        "relevance": {
+          "mean": 4.49,
+          "sd": 0.7587203474644434,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.88,
+          "sd": 0.43298354180586063,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.88,
+          "sd": 0.35618630921006345,
+          "n": 100
+        }
+      },
+      "k2_argument_edosG": {
+        "relevance": {
+          "mean": 4.46,
+          "sd": 0.6878454136877798,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.9,
+          "sd": 0.30151134457776363,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.85,
+          "sd": 0.4113294533484312,
+          "n": 100
+        }
+      },
+      "k2_argument_edosR": {
+        "relevance": {
+          "mean": 4.54,
+          "sd": 0.6100173867368143,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.94,
+          "sd": 0.2777979790634143,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.93,
+          "sd": 0.25643239997624284,
+          "n": 100
+        }
+      },
+      "k2_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.48,
+          "sd": 0.6110100926607788,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.93,
+          "sd": 0.25643239997624284,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.95,
+          "sd": 0.21904291355759034,
+          "n": 100
+        }
+      },
+      "k2_paragraph": {
+        "relevance": {
+          "mean": 4.33,
+          "sd": 0.7393007889659369,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.9,
+          "sd": 0.3333333333333333,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.85,
+          "sd": 0.4113294533484312,
+          "n": 100
+        }
+      },
+      "k2_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.3,
+          "sd": 0.7316785737969477,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.79,
+          "sd": 0.4560480215720687,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.83,
+          "sd": 0.40339468604243256,
+          "n": 100
+        }
+      },
+      "k2_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.44,
+          "sd": 0.7826399252052328,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.93,
+          "sd": 0.3828389433765282,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.88,
+          "sd": 0.38349798835288185,
+          "n": 100
+        }
+      },
+      "k2_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.38,
+          "sd": 0.788554488807325,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.88,
+          "sd": 0.3561863092100634,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.87,
+          "sd": 0.36666666666666664,
+          "n": 100
+        }
+      },
+      "k3_argument": {
+        "relevance": {
+          "mean": 4.55,
+          "sd": 0.657128740672771,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.95,
+          "sd": 0.26111648393354675,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        }
+      },
+      "k3_argument_edosG": {
+        "relevance": {
+          "mean": 4.4,
+          "sd": 0.6666666666666666,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.93,
+          "sd": 0.3258245174347936,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.93,
+          "sd": 0.2931886695621029,
+          "n": 100
+        }
+      },
+      "k3_argument_edosR": {
+        "relevance": {
+          "mean": 4.56,
+          "sd": 0.6083592771553749,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.94,
+          "sd": 0.31204765240863036,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.2726599243442907,
+          "n": 100
+        }
+      },
+      "k3_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.53,
+          "sd": 0.6583573068132104,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.94,
+          "sd": 0.2777979790634143,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        }
+      },
+      "k3_paragraph": {
+        "relevance": {
+          "mean": 4.27,
+          "sd": 0.8022065529122494,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.78,
+          "sd": 0.4623173950192375,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.82,
+          "sd": 0.43531017619043716,
+          "n": 100
+        }
+      },
+      "k3_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.24,
+          "sd": 0.7800543881581902,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.79,
+          "sd": 0.4333333333333334,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.83,
+          "sd": 0.3775251680686369,
+          "n": 100
+        }
+      },
+      "k3_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.48,
+          "sd": 0.7174590404667537,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.93,
+          "sd": 0.3258245174347936,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.87,
+          "sd": 0.36666666666666664,
+          "n": 100
+        }
+      },
+      "k3_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.38,
+          "sd": 0.7075352009660443,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.87,
+          "sd": 0.3666666666666667,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.87,
+          "sd": 0.3379976689896311,
+          "n": 100
+        }
+      },
+      "k4_argument": {
+        "relevance": {
+          "mean": 4.54,
+          "sd": 0.6878454136877798,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.88,
+          "sd": 0.4329835418058607,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.91,
+          "sd": 0.32082595426382343,
+          "n": 100
+        }
+      },
+      "k4_argument_edosG": {
+        "relevance": {
+          "mean": 4.46,
+          "sd": 0.626357112455213,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.94,
+          "sd": 0.2777979790634143,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.2726599243442907,
+          "n": 100
+        }
+      },
+      "k4_argument_edosR": {
+        "relevance": {
+          "mean": 4.56,
+          "sd": 0.6247423711443225,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.96,
+          "sd": 0.24287836253956216,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.95,
+          "sd": 0.21904291355759034,
+          "n": 100
+        }
+      },
+      "k4_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.5,
+          "sd": 0.674199862463242,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.92,
+          "sd": 0.3387439663632028,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.9,
+          "sd": 0.33333333333333326,
+          "n": 100
+        }
+      },
+      "k4_paragraph": {
+        "relevance": {
+          "mean": 4.42,
+          "sd": 0.713222874483754,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.88,
+          "sd": 0.35618630921006345,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.86,
+          "sd": 0.37658754867650873,
+          "n": 100
+        }
+      },
+      "k4_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.44,
+          "sd": 0.6714976477316141,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.88,
+          "sd": 0.35618630921006345,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        }
+      },
+      "k4_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.46,
+          "sd": 0.7709367252527501,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.88,
+          "sd": 0.35618630921006345,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.9,
+          "sd": 0.30151134457776363,
+          "n": 100
+        }
+      },
+      "k4_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.45,
+          "sd": 0.7571210756756963,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.91,
+          "sd": 0.32082595426382343,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.9,
+          "sd": 0.3333333333333333,
+          "n": 100
+        }
+      },
+      "k5_argument": {
+        "relevance": {
+          "mean": 4.51,
+          "sd": 0.6112580172368812,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.93,
+          "sd": 0.29318866956210293,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.89,
+          "sd": 0.3450955072018601,
+          "n": 100
+        }
+      },
+      "k5_argument_edosG": {
+        "relevance": {
+          "mean": 4.47,
+          "sd": 0.6735253251633257,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.94,
+          "sd": 0.3428932159955306,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        }
+      },
+      "k5_argument_edosR": {
+        "relevance": {
+          "mean": 4.63,
+          "sd": 0.562372319964831,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.95,
+          "sd": 0.21904291355759034,
+          "n": 100
+        }
+      },
+      "k5_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.49,
+          "sd": 0.7034546786030246,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        }
+      },
+      "k5_paragraph": {
+        "relevance": {
+          "mean": 4.32,
+          "sd": 0.6945676658355487,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.87,
+          "sd": 0.39325114703769726,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.85,
+          "sd": 0.41132945334843113,
+          "n": 100
+        }
+      },
+      "k5_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.38,
+          "sd": 0.6931118527366563,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.85,
+          "sd": 0.3859920970562727,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.88,
+          "sd": 0.3265986323710905,
+          "n": 100
+        }
+      },
+      "k5_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.48,
+          "sd": 0.7032392583932261,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.9,
+          "sd": 0.36237153766973934,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.91,
+          "sd": 0.32082595426382343,
+          "n": 100
+        }
+      },
+      "k5_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.4,
+          "sd": 0.752101433090355,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.86,
+          "sd": 0.37658754867650873,
+          "n": 100
+        }
+      }
+    },
+    "multiconan": {
+      "k0": {
+        "relevance": {
+          "mean": 4.92,
+          "sd": 0.27265992434429076,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.93,
+          "sd": 0.2931886695621029,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k0_edosG": {
+        "relevance": {
+          "mean": 4.82,
+          "sd": 0.3861229196653691,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.91,
+          "sd": 0.2876234912646614,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        }
+      },
+      "k1_argument": {
+        "relevance": {
+          "mean": 4.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.09,
+          "sd": 0.32082595426382354,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k1_argument_edosG": {
+        "relevance": {
+          "mean": 4.91,
+          "sd": 0.2876234912646614,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.05,
+          "sd": 0.3295236844080537,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k1_argument_edosR": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.23868325657594203,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.05,
+          "sd": 0.3295236844080537,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.98,
+          "sd": 0.14070529413628965,
+          "n": 100
+        }
+      },
+      "k1_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.03,
+          "sd": 0.264193072956086,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k1_paragraph": {
+        "relevance": {
+          "mean": 4.85,
+          "sd": 0.4113294533484312,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.99,
+          "sd": 0.3013437917198242,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        }
+      },
+      "k1_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.88,
+          "sd": 0.32659863237109044,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.98,
+          "sd": 0.2453609997575413,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.98,
+          "sd": 0.14070529413628968,
+          "n": 100
+        }
+      },
+      "k1_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.88,
+          "sd": 0.3834979883528819,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 3.97,
+          "sd": 0.30000000000000004,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.95,
+          "sd": 0.21904291355759029,
+          "n": 100
+        }
+      },
+      "k1_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.01,
+          "sd": 0.3013437917198242,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        }
+      },
+      "k2_argument": {
+        "relevance": {
+          "mean": 4.95,
+          "sd": 0.21904291355759029,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.05,
+          "sd": 0.26111648393354675,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k2_argument_edosG": {
+        "relevance": {
+          "mean": 4.95,
+          "sd": 0.21904291355759034,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.28141058827257937,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k2_argument_edosR": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.1969463855669324,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.06,
+          "sd": 0.27779797906341425,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k2_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.06,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k2_paragraph": {
+        "relevance": {
+          "mean": 4.93,
+          "sd": 0.2564323999762428,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.01,
+          "sd": 0.26571800956288344,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k2_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.93,
+          "sd": 0.2564323999762428,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.02,
+          "sd": 0.19999999999999998,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k2_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.93,
+          "sd": 0.2564323999762428,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.28141058827257937,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k2_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.23868325657594203,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.01,
+          "sd": 0.17378728435078386,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k3_argument": {
+        "relevance": {
+          "mean": 4.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.06,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k3_argument_edosG": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.06,
+          "sd": 0.31204765240863036,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k3_argument_edosR": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.1969463855669324,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.03,
+          "sd": 0.22270150335361366,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.98,
+          "sd": 0.14070529413628965,
+          "n": 100
+        }
+      },
+      "k3_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.05,
+          "sd": 0.2190429135575903,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k3_paragraph": {
+        "relevance": {
+          "mean": 4.92,
+          "sd": 0.3074824459143229,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.01,
+          "sd": 0.3013437917198242,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        }
+      },
+      "k3_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.24287836253956216,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k3_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.0,
+          "sd": 0.2842676218074806,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        }
+      },
+      "k3_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.02,
+          "sd": 0.2835560621888384,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k4_argument": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.1969463855669324,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.07,
+          "sd": 0.25643239997624284,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k4_argument_edosG": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.1969463855669324,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.06,
+          "sd": 0.31204765240863036,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.09999999999999999,
+          "n": 100
+        }
+      },
+      "k4_argument_edosR": {
+        "relevance": {
+          "mean": 4.98,
+          "sd": 0.14070529413628968,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.24287836253956216,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k4_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.96,
+          "sd": 0.19694638556693236,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.02,
+          "sd": 0.14070529413628968,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k4_paragraph": {
+        "relevance": {
+          "mean": 4.91,
+          "sd": 0.32082595426382343,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.03,
+          "sd": 0.264193072956086,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k4_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.91,
+          "sd": 0.28762349126466136,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.24287836253956216,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k4_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.93,
+          "sd": 0.2564323999762428,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.02,
+          "sd": 0.24536099975754133,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k4_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.98,
+          "sd": 0.14070529413628968,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.2814105882725794,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k5_argument": {
+        "relevance": {
+          "mean": 4.99,
+          "sd": 0.09999999999999999,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.06,
+          "sd": 0.2777979790634143,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k5_argument_edosG": {
+        "relevance": {
+          "mean": 4.98,
+          "sd": 0.14070529413628968,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.08,
+          "sd": 0.2726599243442907,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k5_argument_edosR": {
+        "relevance": {
+          "mean": 4.98,
+          "sd": 0.14070529413628968,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.09,
+          "sd": 0.2876234912646614,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k5_argument_edosR_edosG": {
+        "relevance": {
+          "mean": 4.97,
+          "sd": 0.1714466079977653,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.04,
+          "sd": 0.1969463855669324,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k5_paragraph": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.03,
+          "sd": 0.3319668962442192,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k5_paragraph_edosG": {
+        "relevance": {
+          "mean": 4.92,
+          "sd": 0.2726599243442907,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.03,
+          "sd": 0.264193072956086,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      },
+      "k5_paragraph_edosR": {
+        "relevance": {
+          "mean": 4.95,
+          "sd": 0.21904291355759029,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.02,
+          "sd": 0.19999999999999998,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 3.0,
+          "sd": 0.0,
+          "n": 100
+        }
+      },
+      "k5_paragraph_edosR_edosG": {
+        "relevance": {
+          "mean": 4.94,
+          "sd": 0.238683256575942,
+          "n": 100
+        },
+        "coherence": {
+          "mean": 4.03,
+          "sd": 0.264193072956086,
+          "n": 100
+        },
+        "suitableness": {
+          "mean": 2.99,
+          "sd": 0.1,
+          "n": 100
+        }
+      }
+    }
+  },
+  "manifest": {
+    "created": "2026-12-14T17:41:31.682286+00:00",
+    "stage": "ablation",
+    "model": "z-ai/glm-5.3-flash",
+    "reasoning_effort": "low",
+    "reasoning_allowance": 4096,
+    "temperature": "the repository's (0)",
+    "provider": "relace/fp4",
+    "seed_sent": true,
+    "cseval_commit": "51f5829edd696a8a699372004a7aa11d510d9ce3",
+    "judge": "auto-cseval (cseval.judges.auto_cseval_judge, steps of C:\\Users\\micha\\OneDrive\\Desktop\\Università\\Progetti\\GBV-CounterSpeech\\CSEval prompt\\runs-200), 1 retry",
+    "seed": 42,
+    "git": {
+      "commit": "d7c01c9c0de10c41f89bcb47dc0e4a37cc881672",
+      "dirty_files": [
+        "M .gitignore",
+        " M data/cseval_glm-5.3-flash_relace_auto/cache.sqlite",
+        " M src/context_relevance.py",
+        " M src/unito_amazon/context_relevance/annotation.py",
+        "?? data/context_relevance/human_eval/agreement_batches.json",
+        "?? data/context_relevance/human_eval/agreement_batches.md",
+        "?? data/context_relevance/human_eval/agreement_batches_top2.json",
+        "?? data/context_relevance/human_eval/agreement_batches_top2.md",
+        "?? data/context_relevance/human_eval/agreement_batches_top3.json",
+        "?? data/context_relevance/human_eval/agreement_batches_top3.md",
+        "?? data/context_relevance/human_eval/annotations/",
+        "?? data/counterspeech_ablation/cseval_cost_estimate.json",
+        "?? data/counterspeech_ablation/cseval_cost_estimate.md",
+        "?? data/cseval_glm-5.3-flash_relace_auto/ablation/",
+        "?? data/cseval_luna/",
+        "?? src/cseval_ablation_cost.py",
+        "?? src/cseval_ablation_table.py",
+        "?? src/cseval_luna.py"
+      ]
+    },
+    "costs": {
+      "model": "z-ai/glm-5.3-flash",
+      "reasoning_effort": "low",
+      "source": "usage.cost of each OpenRouter response",
+      "new_calls": {
+        "calls": 22274,
+        "cost_usd": 0.443829,
+        "cost_per_call_usd": 1.993e-05,
+        "prompt_tokens": 13549239,
+        "completion_tokens": 191845,
+        "reasoning_tokens": 14364
+      },
+      "cached_calls": {
+        "calls": 2926,
+        "cost_usd": 0.058378,
+        "cost_per_call_usd": 1.995e-05,
+        "prompt_tokens": 1783239,
+        "completion_tokens": 26730,
+        "reasoning_tokens": 3490
+      },
+      "all_calls": {
+        "calls": 25200,
+        "cost_usd": 0.502207,
+        "cost_per_call_usd": 1.993e-05
+      },
+      "moderated_calls": 0,
+      "finish_reasons": {
+        "stop": 22274
+      }
+    },
+    "generations": "C:\\Users\\micha\\OneDrive\\Desktop\\Università\\Progetti\\GBV-CounterSpeech\\data\\counterspeech_ablation\\qwen3-235b-a22b-2507\\generations.csv"
+  }
+}

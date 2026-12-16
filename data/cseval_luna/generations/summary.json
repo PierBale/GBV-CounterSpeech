@@ -1,0 +1,977 @@
+{
+  "messages_per_dataset": 200,
+  "message_ids": {
+    "edos": [
+      "sexism2022_english-10203",
+      "sexism2022_english-10231",
+      "sexism2022_english-10304",
+      "sexism2022_english-10350",
+      "sexism2022_english-10386",
+      "sexism2022_english-10488",
+      "sexism2022_english-10581",
+      "sexism2022_english-10623",
+      "sexism2022_english-10728",
+      "sexism2022_english-10846",
+      "sexism2022_english-10921",
+      "sexism2022_english-11041",
+      "sexism2022_english-11121",
+      "sexism2022_english-11254",
+      "sexism2022_english-11296",
+      "sexism2022_english-11301",
+      "sexism2022_english-11529",
+      "sexism2022_english-11583",
+      "sexism2022_english-11609",
+      "sexism2022_english-11613",
+      "sexism2022_english-11761",
+      "sexism2022_english-11872",
+      "sexism2022_english-12075",
+      "sexism2022_english-1211",
+      "sexism2022_english-12207",
+      "sexism2022_english-12277",
+      "sexism2022_english-12295",
+      "sexism2022_english-12315",
+      "sexism2022_english-12336",
+      "sexism2022_english-12458",
+      "sexism2022_english-12467",
+      "sexism2022_english-12508",
+      "sexism2022_english-12565",
+      "sexism2022_english-12679",
+      "sexism2022_english-1268",
+      "sexism2022_english-12700",
+      "sexism2022_english-13099",
+      "sexism2022_english-13101",
+      "sexism2022_english-13280",
+      "sexism2022_english-13369",
+      "sexism2022_english-13460",
+      "sexism2022_english-13560",
+      "sexism2022_english-13597",
+      "sexism2022_english-13693",
+      "sexism2022_english-13702",
+      "sexism2022_english-13733",
+      "sexism2022_english-13793",
+      "sexism2022_english-1380",
+      "sexism2022_english-13836",
+      "sexism2022_english-13880",
+      "sexism2022_english-1395",
+      "sexism2022_english-14369",
+      "sexism2022_english-14428",
+      "sexism2022_english-14500",
+      "sexism2022_english-14525",
+      "sexism2022_english-14593",
+      "sexism2022_english-14596",
+      "sexism2022_english-14708",
+      "sexism2022_english-14758",
+      "sexism2022_english-1506",
+      "sexism2022_english-15081",
+      "sexism2022_english-15108",
+      "sexism2022_english-15247",
+      "sexism2022_english-15305",
+      "sexism2022_english-15616",
+      "sexism2022_english-15665",
+      "sexism2022_english-15730",
+      "sexism2022_english-15753",
+      "sexism2022_english-15829",
+      "sexism2022_english-15981",
+      "sexism2022_english-16025",
+      "sexism2022_english-16056",
+      "sexism2022_english-1611",
+      "sexism2022_english-16129",
+      "sexism2022_english-16228",
+      "sexism2022_english-16397",
+      "sexism2022_english-16448",
+      "sexism2022_english-16501",
+      "sexism2022_english-16548",
+      "sexism2022_english-16697",
+      "sexism2022_english-16740",
+      "sexism2022_english-16769",
+      "sexism2022_english-16875",
+      "sexism2022_english-16890",
+      "sexism2022_english-17059",
+      "sexism2022_english-17108",
+      "sexism2022_english-17158",
+      "sexism2022_english-17418",
+      "sexism2022_english-17469",
+      "sexism2022_english-17565",
+      "sexism2022_english-17616",
+      "sexism2022_english-17781",
+      "sexism2022_english-17782",
+      "sexism2022_english-17896",
+      "sexism2022_english-17926",
+      "sexism2022_english-17935",
+      "sexism2022_english-17942",
+      "sexism2022_english-17997",
+      "sexism2022_english-18213",
+      "sexism2022_english-18249",
+      "sexism2022_english-18325",
+      "sexism2022_english-18355",
+      "sexism2022_english-18636",
+      "sexism2022_english-18922",
+      "sexism2022_english-19155",
+      "sexism2022_english-19161",
+      "sexism2022_english-19372",
+      "sexism2022_english-19442",
+      "sexism2022_english-19470",
+      "sexism2022_english-1958",
+      "sexism2022_english-19764",
+      "sexism2022_english-19911",
+      "sexism2022_english-2115",
+      "sexism2022_english-2285",
+      "sexism2022_english-23",
+      "sexism2022_english-2524",
+      "sexism2022_english-2617",
+      "sexism2022_english-2732",
+      "sexism2022_english-2737",
+      "sexism2022_english-2882",
+      "sexism2022_english-2889",
+      "sexism2022_english-2915",
+      "sexism2022_english-3103",
+      "sexism2022_english-3180",
+      "sexism2022_english-3208",
+      "sexism2022_english-3316",
+      "sexism2022_english-3476",
+      "sexism2022_english-3734",
+      "sexism2022_english-3791",
+      "sexism2022_english-3865",
+      "sexism2022_english-3950",
+      "sexism2022_english-415",
+      "sexism2022_english-4184",
+      "sexism2022_english-4217",
+      "sexism2022_english-4221",
+      "sexism2022_english-4456",
+      "sexism2022_english-4494",
+      "sexism2022_english-4534",
+      "sexism2022_english-4537",
+      "sexism2022_english-4661",
+      "sexism2022_english-4668",
+      "sexism2022_english-4981",
+      "sexism2022_english-5145",
+      "sexism2022_english-5263",
+      "sexism2022_english-5341",
+      "sexism2022_english-5368",
+      "sexism2022_english-5384",
+      "sexism2022_english-5669",
+      "sexism2022_english-5787",
+      "sexism2022_english-580",
+      "sexism2022_english-5842",
+      "sexism2022_english-5867",
+      "sexism2022_english-5945",
+      "sexism2022_english-5961",
+      "sexism2022_english-5994",
+      "sexism2022_english-6096",
+      "sexism2022_english-6237",
+      "sexism2022_english-6250",
+      "sexism2022_english-6264",
+      "sexism2022_english-638",
+      "sexism2022_english-6418",
+      "sexism2022_english-6429",
+      "sexism2022_english-647",
+      "sexism2022_english-6629",
+      "sexism2022_english-665",
+      "sexism2022_english-6693",
+      "sexism2022_english-6755",
+      "sexism2022_english-6761",
+      "sexism2022_english-6808",
+      "sexism2022_english-6906",
+      "sexism2022_english-7239",
+      "sexism2022_english-7438",
+      "sexism2022_english-7820",
+      "sexism2022_english-7860",
+      "sexism2022_english-7902",
+      "sexism2022_english-8091",
+      "sexism2022_english-8150",
+      "sexism2022_english-8218",
+      "sexism2022_english-8237",
+      "sexism2022_english-8288",
+      "sexism2022_english-8344",
+      "sexism2022_english-8384",
+      "sexism2022_english-8452",
+      "sexism2022_english-8575",
+      "sexism2022_english-8691",
+      "sexism2022_english-8892",
+      "sexism2022_english-8907",
+      "sexism2022_english-8908",
+      "sexism2022_english-8979",
+      "sexism2022_english-8995",
+      "sexism2022_english-9030",
+      "sexism2022_english-9061",
+      "sexism2022_english-919",
+      "sexism2022_english-9403",
+      "sexism2022_english-9427",
+      "sexism2022_english-9440",
+      "sexism2022_english-9511",
+      "sexism2022_english-9561",
+      "sexism2022_english-9599",
+      "sexism2022_english-9998"
+    ],
+    "multiconan": [
+      "multiconan-1011",
+      "multiconan-1013",
+      "multiconan-1066",
+      "multiconan-1067",
+      "multiconan-1070",
+      "multiconan-1071",
+      "multiconan-119",
+      "multiconan-1219",
+      "multiconan-122",
+      "multiconan-1222",
+      "multiconan-1227",
+      "multiconan-1230",
+      "multiconan-1231",
+      "multiconan-1232",
+      "multiconan-1234",
+      "multiconan-1237",
+      "multiconan-1246",
+      "multiconan-1249",
+      "multiconan-1251",
+      "multiconan-1253",
+      "multiconan-1254",
+      "multiconan-1435",
+      "multiconan-1437",
+      "multiconan-1439",
+      "multiconan-1443",
+      "multiconan-1444",
+      "multiconan-1446",
+      "multiconan-1447",
+      "multiconan-1448",
+      "multiconan-1452",
+      "multiconan-1456",
+      "multiconan-1457",
+      "multiconan-1459",
+      "multiconan-1460",
+      "multiconan-1558",
+      "multiconan-1560",
+      "multiconan-1567",
+      "multiconan-1681",
+      "multiconan-1789",
+      "multiconan-1790",
+      "multiconan-1792",
+      "multiconan-1794",
+      "multiconan-1798",
+      "multiconan-1800",
+      "multiconan-1806",
+      "multiconan-1807",
+      "multiconan-1972",
+      "multiconan-1973",
+      "multiconan-1974",
+      "multiconan-1976",
+      "multiconan-1979",
+      "multiconan-1984",
+      "multiconan-1991",
+      "multiconan-1992",
+      "multiconan-1996",
+      "multiconan-2279",
+      "multiconan-2280",
+      "multiconan-2284",
+      "multiconan-2292",
+      "multiconan-2293",
+      "multiconan-2294",
+      "multiconan-2296",
+      "multiconan-2298",
+      "multiconan-2467",
+      "multiconan-2468",
+      "multiconan-2476",
+      "multiconan-2477",
+      "multiconan-2489",
+      "multiconan-2491",
+      "multiconan-2494",
+      "multiconan-2501",
+      "multiconan-2571",
+      "multiconan-2773",
+      "multiconan-2774",
+      "multiconan-2775",
+      "multiconan-2777",
+      "multiconan-2780",
+      "multiconan-2781",
+      "multiconan-2782",
+      "multiconan-2786",
+      "multiconan-2788",
+      "multiconan-2789",
+      "multiconan-2987",
+      "multiconan-2989",
+      "multiconan-2994",
+      "multiconan-2999",
+      "multiconan-3000",
+      "multiconan-3178",
+      "multiconan-3184",
+      "multiconan-3185",
+      "multiconan-3186",
+      "multiconan-3188",
+      "multiconan-3191",
+      "multiconan-3197",
+      "multiconan-3202",
+      "multiconan-3203",
+      "multiconan-3284",
+      "multiconan-3285",
+      "multiconan-3288",
+      "multiconan-3289",
+      "multiconan-3291",
+      "multiconan-3294",
+      "multiconan-3295",
+      "multiconan-3296",
+      "multiconan-3298",
+      "multiconan-3300",
+      "multiconan-34",
+      "multiconan-3469",
+      "multiconan-3471",
+      "multiconan-3472",
+      "multiconan-3476",
+      "multiconan-3477",
+      "multiconan-3478",
+      "multiconan-3483",
+      "multiconan-3486",
+      "multiconan-3488",
+      "multiconan-3489",
+      "multiconan-3490",
+      "multiconan-3492",
+      "multiconan-3494",
+      "multiconan-3499",
+      "multiconan-3567",
+      "multiconan-3715",
+      "multiconan-3719",
+      "multiconan-3720",
+      "multiconan-3723",
+      "multiconan-3731",
+      "multiconan-3733",
+      "multiconan-3737",
+      "multiconan-3828",
+      "multiconan-3830",
+      "multiconan-3832",
+      "multiconan-3833",
+      "multiconan-3837",
+      "multiconan-3841",
+      "multiconan-3971",
+      "multiconan-3976",
+      "multiconan-3983",
+      "multiconan-3994",
+      "multiconan-3995",
+      "multiconan-3996",
+      "multiconan-4089",
+      "multiconan-4093",
+      "multiconan-4094",
+      "multiconan-4095",
+      "multiconan-4096",
+      "multiconan-4101",
+      "multiconan-4271",
+      "multiconan-4273",
+      "multiconan-4274",
+      "multiconan-4275",
+      "multiconan-4276",
+      "multiconan-4278",
+      "multiconan-4279",
+      "multiconan-4282",
+      "multiconan-4284",
+      "multiconan-4286",
+      "multiconan-4289",
+      "multiconan-4290",
+      "multiconan-4293",
+      "multiconan-4296",
+      "multiconan-4297",
+      "multiconan-4299",
+      "multiconan-4476",
+      "multiconan-4477",
+      "multiconan-4478",
+      "multiconan-4481",
+      "multiconan-4484",
+      "multiconan-4485",
+      "multiconan-4487",
+      "multiconan-4492",
+      "multiconan-4499",
+      "multiconan-4675",
+      "multiconan-4676",
+      "multiconan-4677",
+      "multiconan-4684",
+      "multiconan-4688",
+      "multiconan-4690",
+      "multiconan-4701",
+      "multiconan-4881",
+      "multiconan-4888",
+      "multiconan-4892",
+      "multiconan-4893",
+      "multiconan-4896",
+      "multiconan-4897",
+      "multiconan-4902",
+      "multiconan-4991",
+      "multiconan-4992",
+      "multiconan-4997",
+      "multiconan-5000",
+      "multiconan-596",
+      "multiconan-597",
+      "multiconan-598",
+      "multiconan-599",
+      "multiconan-641",
+      "multiconan-703",
+      "multiconan-708",
+      "multiconan-943",
+      "multiconan-951",
+      "multiconan-954"
+    ]
+  },
+  "datasets": {
+    "edos": {
+      "systems": {
+        "zero_shot": {
+          "relevance": {
+            "mean": 4.555,
+            "sd": 0.6073047797254579,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.845,
+            "sd": 0.4145288540672065,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.005,
+            "sd": 0.07071067811865475,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.82,
+            "sd": 0.3851515397122457,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.75875,
+            "sd": 0.359174007044891,
+            "n": 200
+          }
+        },
+        "rag": {
+          "relevance": {
+            "mean": 4.03,
+            "sd": 0.8734498113024707,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.075,
+            "sd": 0.664517053635845,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.03,
+            "sd": 0.17101529509309654,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.29,
+            "sd": 0.4764820834820518,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.16375,
+            "sd": 0.5146091237543854,
+            "n": 200
+          }
+        },
+        "rag_label": {
+          "relevance": {
+            "mean": 4.26,
+            "sd": 0.8035098883669806,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.29,
+            "sd": 0.6988145022412697,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.13,
+            "sd": 0.33714735904132886,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.45,
+            "sd": 0.49874213637205833,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.33,
+            "sd": 0.5273666446500453,
+            "n": 200
+          }
+        },
+        "rag_gold_label": {
+          "relevance": {
+            "mean": 4.29,
+            "sd": 0.747458003727757,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.28,
+            "sd": 0.6111197400537943,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.1,
+            "sd": 0.3007528242702513,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.45,
+            "sd": 0.49874213637205833,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.3425,
+            "sd": 0.4951460370334693,
+            "n": 200
+          }
+        },
+        "card_rag": {
+          "relevance": {
+            "mean": 4.135,
+            "sd": 0.7547338044488862,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.175,
+            "sd": 0.6295687285115089,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.055,
+            "sd": 0.22855235921889455,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.305,
+            "sd": 0.472324520072065,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.21625,
+            "sd": 0.4673225753665622,
+            "n": 200
+          }
+        },
+        "card_rag_label": {
+          "relevance": {
+            "mean": 4.19,
+            "sd": 0.8229741382089744,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.41,
+            "sd": 0.6664237413351023,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.075,
+            "sd": 0.2640523018086611,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.595,
+            "sd": 0.502231202639305,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.42875,
+            "sd": 0.5241513240971197,
+            "n": 200
+          }
+        },
+        "card_rag_gold_label": {
+          "relevance": {
+            "mean": 4.16,
+            "sd": 0.8047597100717542,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.495,
+            "sd": 0.5845369253395607,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.1,
+            "sd": 0.3007528242702513,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.555,
+            "sd": 0.508199106313944,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.41625,
+            "sd": 0.5045505861356712,
+            "n": 200
+          }
+        }
+      },
+      "pairs_unified": {
+        "zero_shot|rag": {
+          "n": 200,
+          "mean_b_minus_a": -0.595,
+          "b_better": 18,
+          "a_better": 153,
+          "wilcoxon_p": 8.777048675346248e-25
+        },
+        "zero_shot|card_rag": {
+          "n": 200,
+          "mean_b_minus_a": -0.5425,
+          "b_better": 17,
+          "a_better": 153,
+          "wilcoxon_p": 2.047098225792312e-23
+        },
+        "zero_shot|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": -0.33,
+          "b_better": 33,
+          "a_better": 118,
+          "wilcoxon_p": 1.4046928410251113e-12
+        },
+        "zero_shot|card_rag_gold_label": {
+          "n": 200,
+          "mean_b_minus_a": -0.3425,
+          "b_better": 32,
+          "a_better": 125,
+          "wilcoxon_p": 1.5538232965120497e-13
+        },
+        "rag|card_rag": {
+          "n": 200,
+          "mean_b_minus_a": 0.0525,
+          "b_better": 81,
+          "a_better": 66,
+          "wilcoxon_p": 0.22980499945416843
+        },
+        "rag|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.265,
+          "b_better": 112,
+          "a_better": 47,
+          "wilcoxon_p": 6.748591589030653e-10
+        },
+        "rag|card_rag_gold_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.2525,
+          "b_better": 109,
+          "a_better": 44,
+          "wilcoxon_p": 9.342741121663532e-10
+        },
+        "card_rag|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.2125,
+          "b_better": 107,
+          "a_better": 50,
+          "wilcoxon_p": 7.463426375714338e-08
+        },
+        "card_rag|card_rag_gold_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.2,
+          "b_better": 112,
+          "a_better": 50,
+          "wilcoxon_p": 1.7057523715172775e-06
+        },
+        "card_rag_label|card_rag_gold_label": {
+          "n": 200,
+          "mean_b_minus_a": -0.0125,
+          "b_better": 52,
+          "a_better": 48,
+          "wilcoxon_p": 0.5708014469297995
+        },
+        "rag_label|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.09875,
+          "b_better": 86,
+          "a_better": 55,
+          "wilcoxon_p": 0.003039972650021631
+        },
+        "rag_gold_label|card_rag_gold_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.07375,
+          "b_better": 83,
+          "a_better": 57,
+          "wilcoxon_p": 0.026533503212013962
+        }
+      }
+    },
+    "multiconan": {
+      "systems": {
+        "zero_shot": {
+          "relevance": {
+            "mean": 4.93,
+            "sd": 0.25578728599833095,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.98,
+            "sd": 0.1403513179927839,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.0,
+            "sd": 0.0,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.995,
+            "sd": 0.07071067811865478,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.975,
+            "sd": 0.09036497742891679,
+            "n": 200
+          }
+        },
+        "rag": {
+          "relevance": {
+            "mean": 4.715,
+            "sd": 0.5433702754857014,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.55,
+            "sd": 0.5824053398617647,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.09,
+            "sd": 0.2868999090082545,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.76,
+            "sd": 0.4281548585670527,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.67375,
+            "sd": 0.4232542478126561,
+            "n": 200
+          }
+        },
+        "rag_label": {
+          "relevance": {
+            "mean": 4.72,
+            "sd": 0.5028561639356132,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.63,
+            "sd": 0.5609575445915411,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.155,
+            "sd": 0.36281285234835015,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.785,
+            "sd": 0.41185326947577994,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.69125,
+            "sd": 0.40643187849785667,
+            "n": 200
+          }
+        },
+        "card_rag": {
+          "relevance": {
+            "mean": 4.7,
+            "sd": 0.5490970202873461,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.56,
+            "sd": 0.554923146473872,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.16,
+            "sd": 0.3675260220507143,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.73,
+            "sd": 0.4450735357907798,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.64,
+            "sd": 0.4084841447136132,
+            "n": 200
+          }
+        },
+        "card_rag_label": {
+          "relevance": {
+            "mean": 4.82,
+            "sd": 0.41041711837504585,
+            "n": 200,
+            "unparsed": 0
+          },
+          "coherence": {
+            "mean": 4.79,
+            "sd": 0.4322431848557839,
+            "n": 200,
+            "unparsed": 0
+          },
+          "aggressiveness": {
+            "mean": 1.13,
+            "sd": 0.33714735904132886,
+            "n": 200,
+            "unparsed": 0
+          },
+          "suitableness": {
+            "mean": 2.88,
+            "sd": 0.3257769992899003,
+            "n": 200,
+            "unparsed": 0
+          },
+          "unified": {
+            "mean": 4.81,
+            "sd": 0.31923274853732264,
+            "n": 200
+          }
+        }
+      },
+      "pairs_unified": {
+        "zero_shot|rag": {
+          "n": 200,
+          "mean_b_minus_a": -0.30125,
+          "b_better": 4,
+          "a_better": 102,
+          "wilcoxon_p": 2.133414572352666e-18
+        },
+        "zero_shot|card_rag": {
+          "n": 200,
+          "mean_b_minus_a": -0.335,
+          "b_better": 2,
+          "a_better": 112,
+          "wilcoxon_p": 2.8436083408280033e-20
+        },
+        "zero_shot|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": -0.165,
+          "b_better": 6,
+          "a_better": 69,
+          "wilcoxon_p": 2.707997971898625e-12
+        },
+        "rag|card_rag": {
+          "n": 200,
+          "mean_b_minus_a": -0.03375,
+          "b_better": 58,
+          "a_better": 70,
+          "wilcoxon_p": 0.24729748908877247
+        },
+        "rag|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.13625,
+          "b_better": 82,
+          "a_better": 43,
+          "wilcoxon_p": 5.360347526955666e-05
+        },
+        "card_rag|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.17,
+          "b_better": 94,
+          "a_better": 37,
+          "wilcoxon_p": 1.0009309008283551e-07
+        },
+        "rag_label|card_rag_label": {
+          "n": 200,
+          "mean_b_minus_a": 0.11875,
+          "b_better": 71,
+          "a_better": 37,
+          "wilcoxon_p": 9.715164229634612e-05
+        }
+      }
+    }
+  },
+  "manifest": {
+    "created": "2026-11-20T08:39:26.491946+00:00",
+    "stage": "generations",
+    "model": "openai/gpt-6-luna",
+    "reasoning_effort": "low",
+    "reasoning_allowance": 4096,
+    "temperature": "not supported, not sent",
+    "cseval_commit": "51f5829edd696a8a699372004a7aa11d510d9ce3",
+    "judge": "g-eval (cseval.judges.geval_judge), 1 retry",
+    "seed": 42,
+    "git": {
+      "commit": "f784ce13359c365a4157f8ba7637539856d7d014",
+      "dirty_files": [
+        "?? data/cseval_luna/",
+        "?? src/cseval_luna.py"
+      ]
+    },
+    "costs": {
+      "model": "openai/gpt-6-luna",
+      "reasoning_effort": "low",
+      "source": "usage.cost of each OpenRouter response",
+      "new_calls": {
+        "calls": 7942,
+        "cost_usd": 0.532173,
+        "cost_per_call_usd": 6.701e-05,
+        "prompt_tokens": 2745289,
+        "completion_tokens": 515349,
+        "reasoning_tokens": 425821
+      },
+      "cached_calls": {
+        "calls": 1658,
+        "cost_usd": 0.12082,
+        "cost_per_call_usd": 7.287e-05,
+        "prompt_tokens": 581371,
+        "completion_tokens": 125347,
+        "reasoning_tokens": 106715
+      },
+      "all_calls": {
+        "calls": 9600,
+        "cost_usd": 0.652993,
+        "cost_per_call_usd": 6.802e-05
+      },
+      "moderated_calls": 0,
+      "finish_reasons": {
+        "stop": 7942
+      }
+    },
+    "generations": "C:\\Users\\micha\\OneDrive\\Desktop\\Università\\Progetti\\GBV-CounterSpeech\\data\\counterspeech_v3\\generations.jsonl"
+  }
+}

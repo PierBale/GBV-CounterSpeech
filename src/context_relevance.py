@@ -28,6 +28,11 @@ Run from src:
                                                                                 # annotated pairs only
   python context_relevance.py judge --judge-model deepseek/deepseek-v4.1-flash-1017 --judge-provider deepinfra/fp8       --reasoning-effort low --only-judged-by anthropic/claude-haiku-5.5   # second judge, same pairs
   python context_relevance.py agreement --versions custom ragas --workbooks A.xlsx B.xlsx
+  python context_relevance.py agreement-batches          # the annotated batches, as
+                                   # human_eval/annotations/batch<N>_<annotator>.xlsx: agreement, human scores
+                                   # paragraph vs card, judge vs humans (dev / test batches)
+  python context_relevance.py agreement-batches --top-per-batch 3   # only the 3 annotators per batch most in
+                                   # agreement with the others (sensitivity analysis)
 Common options: --output-dir (default data/context_relevance), --messages-per-split N|all,
 --splits dev test, --datasets edos multiconan, --retrievers qwen3 bge_m3, --k-max 10, --eval-k 5. EDOS dev labels: EDOS Classifier/
 run_official_task_c.sh with EDOS_SPLIT=dev DATASETS=edos (run_context_relevance stage "classifier").
@@ -44,7 +49,8 @@ from unito_amazon.context_relevance.config import (DEFAULT_VERSIONS, JUDGE_VERSI
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("stage", choices=["retrieve", "judge", "metrics", "annotate", "annotate-batches", "agreement"])
+    parser.add_argument("stage", choices=["retrieve", "judge", "metrics", "annotate", "annotate-batches", "agreement",
+                                          "agreement-batches"])
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--device")
     parser.add_argument("--datasets", nargs="+", choices=["edos", "multiconan"])
@@ -82,6 +88,10 @@ def main() -> None:
                         help="annotate-batches: messages per dataset (each with a paragraph and a card)")
     parser.add_argument("--batches", type=int, default=4, help="annotate-batches: workbooks")
     parser.add_argument("--workbooks", nargs="+", type=Path, help="agreement: annotated workbooks")
+    parser.add_argument("--annotations-dir", type=Path,
+                        help="agreement-batches: folder of batch<N>/<annotator>.xlsx (default human_eval/annotations)")
+    parser.add_argument("--top-per-batch", type=int,
+                        help="agreement-batches: only the N annotators of each batch most in agreement with the others")
     args = parser.parse_args()
 
     config = RelevanceConfig()
@@ -153,6 +163,11 @@ def main() -> None:
         from unito_amazon.context_relevance.annotation import write_annotation_batches
 
         write_annotation_batches(config, args.per_dataset, args.batches)
+    elif args.stage == "agreement-batches":
+        from unito_amazon.context_relevance.annotation import run_batch_agreement
+
+        run_batch_agreement(config, args.annotations_dir.resolve() if args.annotations_dir else None,
+                            tuple(args.versions), args.top_per_batch)
     else:
         from unito_amazon.context_relevance.annotation import run_agreement
 

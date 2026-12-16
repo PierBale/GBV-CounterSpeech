@@ -1,0 +1,498 @@
+{
+  "judge_model": "anthropic/claude-haiku-5.5",
+  "annotations": "C:\\Users\\micha\\OneDrive\\Desktop\\Università\\Progetti\\GBV-CounterSpeech\\data\\context_relevance\\human_eval\\annotations",
+  "top_per_batch": 3,
+  "annotator_reliability": [
+    {
+      "annotator": "A01",
+      "batch": "2",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.332,
+      "spearman_vs_others_mean": 0.364,
+      "kendall_vs_others_mean": 0.301,
+      "exact_agreement_vs_others": 0.396,
+      "mean_rating": 0.769,
+      "selected": false
+    },
+    {
+      "annotator": "A02",
+      "batch": "4",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.286,
+      "spearman_vs_others_mean": 0.468,
+      "kendall_vs_others_mean": 0.36,
+      "exact_agreement_vs_others": 0.372,
+      "mean_rating": 0.708,
+      "selected": true
+    },
+    {
+      "annotator": "A03",
+      "batch": "4",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.355,
+      "spearman_vs_others_mean": 0.43,
+      "kendall_vs_others_mean": 0.351,
+      "exact_agreement_vs_others": 0.363,
+      "mean_rating": 0.875,
+      "selected": true
+    },
+    {
+      "annotator": "A04",
+      "batch": "2",
+      "rows": 26,
+      "alpha_vs_others_mean": -0.041,
+      "spearman_vs_others_mean": 0.238,
+      "kendall_vs_others_mean": 0.202,
+      "exact_agreement_vs_others": 0.351,
+      "mean_rating": 1.5,
+      "selected": false
+    },
+    {
+      "annotator": "A05",
+      "batch": "1",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.517,
+      "spearman_vs_others_mean": 0.662,
+      "kendall_vs_others_mean": 0.54,
+      "exact_agreement_vs_others": 0.477,
+      "mean_rating": 1.346,
+      "selected": true
+    },
+    {
+      "annotator": "A06",
+      "batch": "3",
+      "rows": 23,
+      "alpha_vs_others_mean": 0.382,
+      "spearman_vs_others_mean": 0.324,
+      "kendall_vs_others_mean": 0.254,
+      "exact_agreement_vs_others": 0.467,
+      "mean_rating": 0.609,
+      "selected": false
+    },
+    {
+      "annotator": "A07",
+      "batch": "4",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.279,
+      "spearman_vs_others_mean": 0.471,
+      "kendall_vs_others_mean": 0.401,
+      "exact_agreement_vs_others": 0.389,
+      "mean_rating": 1.375,
+      "selected": false
+    },
+    {
+      "annotator": "A08",
+      "batch": "1",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.58,
+      "spearman_vs_others_mean": 0.632,
+      "kendall_vs_others_mean": 0.548,
+      "exact_agreement_vs_others": 0.5,
+      "mean_rating": 1.192,
+      "selected": true
+    },
+    {
+      "annotator": "A09",
+      "batch": "1",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.255,
+      "spearman_vs_others_mean": 0.294,
+      "kendall_vs_others_mean": 0.235,
+      "exact_agreement_vs_others": 0.415,
+      "mean_rating": 0.885,
+      "selected": false
+    },
+    {
+      "annotator": "A10",
+      "batch": "2",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.593,
+      "spearman_vs_others_mean": 0.66,
+      "kendall_vs_others_mean": 0.547,
+      "exact_agreement_vs_others": 0.519,
+      "mean_rating": 0.808,
+      "selected": true
+    },
+    {
+      "annotator": "A11",
+      "batch": "2",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.5,
+      "spearman_vs_others_mean": 0.617,
+      "kendall_vs_others_mean": 0.53,
+      "exact_agreement_vs_others": 0.506,
+      "mean_rating": 0.692,
+      "selected": false
+    },
+    {
+      "annotator": "A12",
+      "batch": "1",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.382,
+      "spearman_vs_others_mean": 0.392,
+      "kendall_vs_others_mean": 0.318,
+      "exact_agreement_vs_others": 0.408,
+      "mean_rating": 1.0,
+      "selected": false
+    },
+    {
+      "annotator": "A13",
+      "batch": "3",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.352,
+      "spearman_vs_others_mean": 0.376,
+      "kendall_vs_others_mean": 0.312,
+      "exact_agreement_vs_others": 0.411,
+      "mean_rating": 0.958,
+      "selected": false
+    },
+    {
+      "annotator": "A14",
+      "batch": "4",
+      "rows": 17,
+      "alpha_vs_others_mean": -0.36,
+      "spearman_vs_others_mean": 0.027,
+      "kendall_vs_others_mean": 0.023,
+      "exact_agreement_vs_others": 0.306,
+      "mean_rating": 0.294,
+      "selected": false
+    },
+    {
+      "annotator": "A15",
+      "batch": "1",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.299,
+      "spearman_vs_others_mean": 0.256,
+      "kendall_vs_others_mean": 0.202,
+      "exact_agreement_vs_others": 0.438,
+      "mean_rating": 1.038,
+      "selected": false
+    },
+    {
+      "annotator": "A16",
+      "batch": "3",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.574,
+      "spearman_vs_others_mean": 0.543,
+      "kendall_vs_others_mean": 0.468,
+      "exact_agreement_vs_others": 0.537,
+      "mean_rating": 0.792,
+      "selected": true
+    },
+    {
+      "annotator": "A17",
+      "batch": "4",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.307,
+      "spearman_vs_others_mean": 0.46,
+      "kendall_vs_others_mean": 0.384,
+      "exact_agreement_vs_others": 0.451,
+      "mean_rating": 1.333,
+      "selected": true
+    },
+    {
+      "annotator": "A18",
+      "batch": "1",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.64,
+      "spearman_vs_others_mean": 0.648,
+      "kendall_vs_others_mean": 0.566,
+      "exact_agreement_vs_others": 0.5,
+      "mean_rating": 1.308,
+      "selected": true
+    },
+    {
+      "annotator": "A19",
+      "batch": "2",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.577,
+      "spearman_vs_others_mean": 0.639,
+      "kendall_vs_others_mean": 0.528,
+      "exact_agreement_vs_others": 0.506,
+      "mean_rating": 0.808,
+      "selected": true
+    },
+    {
+      "annotator": "A19",
+      "batch": "3",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.574,
+      "spearman_vs_others_mean": 0.508,
+      "kendall_vs_others_mean": 0.443,
+      "exact_agreement_vs_others": 0.526,
+      "mean_rating": 0.833,
+      "selected": true
+    },
+    {
+      "annotator": "A20",
+      "batch": "4",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.138,
+      "spearman_vs_others_mean": 0.28,
+      "kendall_vs_others_mean": 0.232,
+      "exact_agreement_vs_others": 0.372,
+      "mean_rating": 1.333,
+      "selected": false
+    },
+    {
+      "annotator": "A21",
+      "batch": "2",
+      "rows": 26,
+      "alpha_vs_others_mean": 0.444,
+      "spearman_vs_others_mean": 0.445,
+      "kendall_vs_others_mean": 0.358,
+      "exact_agreement_vs_others": 0.422,
+      "mean_rating": 0.962,
+      "selected": false
+    },
+    {
+      "annotator": "A22",
+      "batch": "3",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.568,
+      "spearman_vs_others_mean": 0.559,
+      "kendall_vs_others_mean": 0.483,
+      "exact_agreement_vs_others": 0.516,
+      "mean_rating": 0.625,
+      "selected": true
+    },
+    {
+      "annotator": "A23",
+      "batch": "2",
+      "rows": 24,
+      "alpha_vs_others_mean": 0.532,
+      "spearman_vs_others_mean": 0.568,
+      "kendall_vs_others_mean": 0.476,
+      "exact_agreement_vs_others": 0.417,
+      "mean_rating": 1.0,
+      "selected": true
+    }
+  ],
+  "annotators": {
+    "A02": 24,
+    "A03": 24,
+    "A05": 26,
+    "A08": 26,
+    "A10": 26,
+    "A16": 24,
+    "A17": 24,
+    "A18": 26,
+    "A19": 50,
+    "A22": 24,
+    "A23": 24
+  },
+  "pairs": 100,
+  "pairs_rated": 100,
+  "agreement": {
+    "all": {
+      "pairs_rated_twice": 100,
+      "annotators": 11,
+      "alpha_ordinal": 0.491,
+      "exact_agreement": 0.53,
+      "mean_pairwise_spearman": 0.484,
+      "mean_pairwise_kendall": 0.445,
+      "annotator_pairs_correlated": 12
+    },
+    "batch 1": {
+      "pairs_rated_twice": 26,
+      "annotators": 3,
+      "alpha_ordinal": 0.567,
+      "exact_agreement": 0.577,
+      "mean_pairwise_spearman": 0.577,
+      "mean_pairwise_kendall": 0.531,
+      "annotator_pairs_correlated": 3
+    },
+    "batch 2": {
+      "pairs_rated_twice": 26,
+      "annotators": 3,
+      "alpha_ordinal": 0.491,
+      "exact_agreement": 0.514,
+      "mean_pairwise_spearman": 0.464,
+      "mean_pairwise_kendall": 0.418,
+      "annotator_pairs_correlated": 3
+    },
+    "batch 3": {
+      "pairs_rated_twice": 24,
+      "annotators": 3,
+      "alpha_ordinal": 0.569,
+      "exact_agreement": 0.639,
+      "mean_pairwise_spearman": 0.581,
+      "mean_pairwise_kendall": 0.545,
+      "annotator_pairs_correlated": 3
+    },
+    "batch 4": {
+      "pairs_rated_twice": 24,
+      "annotators": 3,
+      "alpha_ordinal": 0.242,
+      "exact_agreement": 0.389,
+      "mean_pairwise_spearman": 0.316,
+      "mean_pairwise_kendall": 0.286,
+      "annotator_pairs_correlated": 3
+    },
+    "edos": {
+      "pairs_rated_twice": 50,
+      "annotators": 11,
+      "alpha_ordinal": 0.454,
+      "exact_agreement": 0.514,
+      "mean_pairwise_spearman": 0.411,
+      "mean_pairwise_kendall": 0.378,
+      "annotator_pairs_correlated": 12
+    },
+    "multiconan": {
+      "pairs_rated_twice": 50,
+      "annotators": 11,
+      "alpha_ordinal": 0.489,
+      "exact_agreement": 0.547,
+      "mean_pairwise_spearman": 0.491,
+      "mean_pairwise_kendall": 0.464,
+      "annotator_pairs_correlated": 12
+    },
+    "chunks": {
+      "pairs_rated_twice": 50,
+      "annotators": 11,
+      "alpha_ordinal": 0.534,
+      "exact_agreement": 0.596,
+      "mean_pairwise_spearman": 0.506,
+      "mean_pairwise_kendall": 0.478,
+      "annotator_pairs_correlated": 12
+    },
+    "cards": {
+      "pairs_rated_twice": 50,
+      "annotators": 11,
+      "alpha_ordinal": 0.372,
+      "exact_agreement": 0.467,
+      "mean_pairwise_spearman": 0.393,
+      "mean_pairwise_kendall": 0.36,
+      "annotator_pairs_correlated": 12
+    }
+  },
+  "scores": {
+    "edos": {
+      "chunks": {
+        "pairs": 25,
+        "mean": 0.6,
+        "sd": 0.601,
+        "ratings": {
+          "0": 38,
+          "1": 25,
+          "2": 10
+        }
+      },
+      "cards": {
+        "pairs": 25,
+        "mean": 1.0,
+        "sd": 0.593,
+        "ratings": {
+          "0": 23,
+          "1": 29,
+          "2": 23
+        }
+      },
+      "cards_minus_chunks": {
+        "units": 25,
+        "mean": 0.4,
+        "cards_better": 14,
+        "chunks_better": 5,
+        "wilcoxon_p": 0.016766765950726074
+      }
+    },
+    "multiconan": {
+      "chunks": {
+        "pairs": 25,
+        "mean": 0.907,
+        "sd": 0.663,
+        "ratings": {
+          "0": 27,
+          "1": 28,
+          "2": 20
+        }
+      },
+      "cards": {
+        "pairs": 25,
+        "mean": 1.36,
+        "sd": 0.569,
+        "ratings": {
+          "0": 12,
+          "1": 24,
+          "2": 39
+        }
+      },
+      "cards_minus_chunks": {
+        "units": 25,
+        "mean": 0.453,
+        "cards_better": 15,
+        "chunks_better": 7,
+        "wilcoxon_p": 0.024671838594864447
+      }
+    },
+    "all": {
+      "chunks": {
+        "pairs": 50,
+        "mean": 0.753,
+        "sd": 0.645,
+        "ratings": {
+          "0": 65,
+          "1": 53,
+          "2": 30
+        }
+      },
+      "cards": {
+        "pairs": 50,
+        "mean": 1.18,
+        "sd": 0.603,
+        "ratings": {
+          "0": 35,
+          "1": 53,
+          "2": 62
+        }
+      },
+      "cards_minus_chunks": {
+        "units": 50,
+        "mean": 0.427,
+        "cards_better": 29,
+        "chunks_better": 12,
+        "wilcoxon_p": 0.001174007526064797
+      }
+    }
+  },
+  "judges": {
+    "custom": {
+      "all": {
+        "pairs": 38,
+        "alpha_interval_with_human_mean": 0.244,
+        "spearman": 0.233,
+        "spearman_p": 0.15960364787908116,
+        "kendall": 0.199,
+        "exact_agreement_rounded": 0.42,
+        "judge_mean": {
+          "chunks": 0.947,
+          "cards": 1.211
+        }
+      },
+      "dev": {
+        "pairs": 22,
+        "alpha_interval_with_human_mean": 0.237,
+        "spearman": 0.191,
+        "spearman_p": 0.3943646457967981,
+        "kendall": 0.163,
+        "exact_agreement_rounded": 0.422,
+        "judge_mean": {
+          "chunks": 1.0,
+          "cards": 1.273
+        }
+      },
+      "test": {
+        "pairs": 16,
+        "alpha_interval_with_human_mean": 0.24,
+        "spearman": 0.221,
+        "spearman_p": 0.4099690793831676,
+        "kendall": 0.19,
+        "exact_agreement_rounded": 0.417,
+        "judge_mean": {
+          "chunks": 0.875,
+          "cards": 1.125
+        }
+      }
+    }
+  }
+}

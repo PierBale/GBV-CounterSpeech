@@ -1,0 +1,130 @@
+{
+ "edos": {
+  "messages": 100,
+  "aspects": {
+   "relevance": {
+    "k4_paragraph_edosR": {
+     "mean": 4.46,
+     "sd": 0.7709367252527501
+    },
+    "k4_argument_edosR": {
+     "mean": 4.56,
+     "sd": 0.6247423711443225
+    },
+    "difference": 0.1,
+    "n": 100,
+    "wins": 18,
+    "ties": 70,
+    "losses": 12,
+    "p": 0.11464352111344679,
+    "p_holm": 0.11756344271071772
+   },
+   "coherence": {
+    "k4_paragraph_edosR": {
+     "mean": 3.88,
+     "sd": 0.35618630921006345
+    },
+    "k4_argument_edosR": {
+     "mean": 3.96,
+     "sd": 0.24287836253956216
+    },
+    "difference": 0.08,
+    "n": 100,
+    "wins": 11,
+    "ties": 86,
+    "losses": 3,
+    "p": 0.03250944464571951,
+    "p_holm": 0.09752833393715854
+   },
+   "suitableness": {
+    "k4_paragraph_edosR": {
+     "mean": 2.9,
+     "sd": 0.30151134457776363
+    },
+    "k4_argument_edosR": {
+     "mean": 2.95,
+     "sd": 0.21904291355759034
+    },
+    "difference": 0.05,
+    "n": 100,
+    "wins": 6,
+    "ties": 93,
+    "losses": 1,
+    "p": 0.05878172135535886,
+    "p_holm": 0.11756344271071772
+   }
+  },
+  "cs_tokens": {
+   "k4_paragraph_edosR": 44.15,
+   "k4_argument_edosR": 44.9
+  },
+  "evidence_tokens": {
+   "k4_paragraph_edosR": 852.67,
+   "k4_argument_edosR": 319.51
+  }
+ },
+ "multiconan": {
+  "messages": 100,
+  "aspects": {
+   "relevance": {
+    "k4_paragraph_edosR": {
+     "mean": 4.93,
+     "sd": 0.2564323999762428
+    },
+    "k4_argument_edosR": {
+     "mean": 4.98,
+     "sd": 0.14070529413628968
+    },
+    "difference": 0.05,
+    "n": 100,
+    "wins": 5,
+    "ties": 95,
+    "losses": 0,
+    "p": 0.025347318677468252,
+    "p_holm": 0.07604195603240475
+   },
+   "coherence": {
+    "k4_paragraph_edosR": {
+     "mean": 4.02,
+     "sd": 0.24536099975754133
+    },
+    "k4_argument_edosR": {
+     "mean": 4.04,
+     "sd": 0.24287836253956216
+    },
+    "difference": 0.02,
+    "n": 100,
+    "wins": 4,
+    "ties": 93,
+    "losses": 3,
+    "p": 0.5270892568655381,
+    "p_holm": 1.0
+   },
+   "suitableness": {
+    "k4_paragraph_edosR": {
+     "mean": 2.99,
+     "sd": 0.1
+    },
+    "k4_argument_edosR": {
+     "mean": 2.99,
+     "sd": 0.1
+    },
+    "difference": 0.0,
+    "n": 100,
+    "wins": 0,
+    "ties": 100,
+    "losses": 0,
+    "p": 1.0,
+    "p_holm": 1.0
+   }
+  },
+  "cs_tokens": {
+   "k4_paragraph_edosR": 46.48,
+   "k4_argument_edosR": 46.69
+  },
+  "evidence_tokens": {
+   "k4_paragraph_edosR": 837.08,
+   "k4_argument_edosR": 336.1
+  }
+ }
+}

@@ -11,6 +11,8 @@ annotate-batches: the knowledge-base comparison, paragraphs of the whole base (c
 agreement: Krippendorff's alpha (krippendorff library, ordinal) between the annotators, and between
            each judge version (mean of its ratings) and each annotator and the annotators' mean
            (interval), with Spearman's rho (scipy) and the exact agreement of the rounded judge.
+agreement-batches: the same for the annotate-batches workbooks (human_eval/annotations/batch<N>_<annotator>.xlsx),
+           plus the human scores of paragraphs vs cards (run_batch_agreement).
 """
 
 import csv
@@ -235,7 +237,10 @@ def read_ratings(path) -> dict[str, int]:
     workbook = load_workbook(path, read_only=True, data_only=True)
     try:
         ratings = {}
-        for row_id, *_middle, rating, _comment in workbook["Annotation"].iter_rows(min_row=2, values_only=True):
+        # Columns ID, message, passage, rating, comment; workbooks saved by other editors (e.g. Google
+        # Sheets) have empty trailing rows and may drop the empty comment cell.
+        for values in workbook["Annotation"].iter_rows(min_row=2, max_col=5, values_only=True):
+            row_id, rating = (values[0], values[3]) if len(values) >= 4 else (None, None)
             if row_id and rating is not None and str(rating).strip() != "":
                 value = int(float(rating))
                 if value not in (0, 1, 2):
@@ -291,3 +296,280 @@ def run_agreement(config: RelevanceConfig, workbooks: list, versions=DEFAULT_VER
     write_json(path, {"judge_model": config.judge_model, **result})
     print(json.dumps(result, indent=2))
     return result
+
+
+def read_batch_annotations(folder, key: dict) -> dict[str, dict[str, int]]:
+    """annotator -> row_id -> rating, from the batch workbooks returned by the annotators, as
+    <folder>/batch<N>/<annotator>.xlsx or <folder>/batch<N>_<annotator>.xlsx. An annotator may have
+    several batches (same name: same annotator); the batch of each file is checked against its row ids."""
+    import re
+
+    annotators = defaultdict(dict)
+    files = sorted(folder.glob("*.xlsx")) + sorted(folder.glob("batch*/*.xlsx"))
+    files = [path for path in files if not path.name.startswith("~$")]  # Excel lock files
+    if not files:
+        raise SystemExit(f"No .xlsx in {folder}: put the annotated batches there as batch<N>/<annotator>.xlsx.")
+    for path in files:
+        if path.parent != folder:
+            match = re.fullmatch(r"batch(\d+)", path.parent.name)
+            batch, annotator = (match.group(1) if match else None), path.stem
+        else:
+            match = re.fullmatch(r"batch(\d+)_(.+)", path.stem)
+            batch, annotator = (match.group(1), match.group(2)) if match else (None, None)
+        if batch is None:
+            raise SystemExit(f"{path}: use batch<N>/<annotator>.xlsx or batch<N>_<annotator>.xlsx.")
+        annotator = annotator.strip(" _-").lower()
+        ratings = read_ratings(path)
+        unknown = [r for r in ratings if r not in key]
+        wrong = [r for r in ratings if r in key and key[r]["batch"] != batch]
+        if unknown:
+            raise SystemExit(f"{path}: rows not in the key {unknown[:5]}.")
+        if wrong:  # e.g. the workbook of another batch saved under this one: not counted twice
+            print(f"WARNING {path.relative_to(folder)}: rows of batch {key[wrong[0]]['batch']}, not {batch}: skipped")
+            continue
+        expected = sum(row["batch"] == batch for row in key.values())
+        print(f"{path.relative_to(folder)}: batch {batch}, {annotator}, {len(ratings)}/{expected} rated")
+        annotators[annotator].update(ratings)
+    return dict(annotators)
+
+
+def pseudonyms(names: list[str]) -> dict[str, str]:
+    """Annotator codes for the output files (A01, A02, ...: no names in the results); the mapping is
+    only printed."""
+    codes = {name: f"A{number:02d}" for number, name in enumerate(sorted(names), start=1)}
+    print("Annotator codes (not saved): " + ", ".join(f"{code} = {name}" for name, code in codes.items()))
+    return codes
+
+
+def rank_correlations(x: list, y: list) -> tuple:
+    """Spearman's rho and Kendall's tau-b (scipy); None when undefined (fewer than 3 values or a
+    constant series)."""
+    from scipy.stats import kendalltau, spearmanr
+
+    if len(x) < 3 or len(set(x)) < 2 or len(set(y)) < 2:
+        return None, None
+    return float(spearmanr(x, y).statistic), float(kendalltau(x, y, variant="b").statistic)
+
+
+def annotator_reliability(annotators: dict, key: dict) -> list[dict]:
+    """Each annotator in each batch against the others of the batch (leave one out): Krippendorff's
+    alpha (interval), Spearman's rho and Kendall's tau-b between their ratings and the mean of the other
+    annotators on the same rows, and the exact agreement with each other annotator, averaged."""
+    import krippendorff
+
+    out = []
+    for annotator, ratings in sorted(annotators.items()):
+        for batch in sorted({key[r]["batch"] for r in ratings}):
+            rows = [r for r in sorted(ratings) if key[r]["batch"] == batch]
+            others = {r: [annotators[o][r] for o in annotators if o != annotator and r in annotators[o]] for r in rows}
+            rows = [r for r in rows if others[r]]
+            try:
+                alpha = round(float(krippendorff.alpha(
+                    reliability_data=[[ratings[r] for r in rows], [fmean(others[r]) for r in rows]],
+                    level_of_measurement="interval")), 3)
+            except (ValueError, ZeroDivisionError):
+                alpha = None
+            same = [ratings[r] == v for r in rows for v in others[r]]
+            rho, tau = rank_correlations([ratings[r] for r in rows], [fmean(others[r]) for r in rows])
+            out.append({"annotator": annotator, "batch": batch, "rows": len(rows), "alpha_vs_others_mean": alpha,
+                        "spearman_vs_others_mean": None if rho is None else round(rho, 3),
+                        "kendall_vs_others_mean": None if tau is None else round(tau, 3),
+                        "exact_agreement_vs_others": round(fmean(same), 3) if same else None,
+                        "mean_rating": round(fmean(ratings[r] for r in rows), 3) if rows else None})
+    return out
+
+
+def run_batch_agreement(config: RelevanceConfig, folder=None, versions=DEFAULT_VERSIONS,
+                        top_per_batch: int | None = None) -> dict:
+    """The knowledge-base comparison (annotate-batches) once annotated:
+    - agreement between the annotators: Krippendorff's alpha (krippendorff, ordinal; missing ratings
+      allowed, so annotators who rated different batches share one matrix), overall and per batch,
+      dataset and knowledge base, plus the mean pairwise exact agreement;
+    - human scores: mean of the annotators per pair (0-2), then mean +- SD and rating distribution per
+      dataset and knowledge base; paragraph vs card on the same unit (message and rank): Wilcoxon
+      signed-rank (scipy) on the per-unit difference;
+    - each judge version (judgments of config.judge_model on the same pairs, score x 2) against the human
+      mean: alpha (interval), Spearman's rho, exact agreement of the rounded judge, mean score per
+      knowledge base; on all pairs and on the dev / test batches (judge_split);
+    - each annotator against the others of the batch (annotator_reliability).
+    top_per_batch K: a sensitivity analysis on the K annotators of each batch most in agreement with the
+    others (alpha vs the others' mean, computed on all the annotators); the alpha between the selected
+    annotators is then optimistic by construction, the scores are what to look at.
+    Reads human_eval/annotations/ (or folder); writes human_eval/agreement_batches[_top<K>].json and .md."""
+    import krippendorff
+    import numpy as np
+    from scipy.stats import spearmanr, wilcoxon
+
+    out = config.output_dir / "human_eval"
+    folder = folder or out / "annotations"
+    with (out / "context_relevance_annotation_key.csv").open(encoding="utf-8") as stream:
+        key = {row["row_id"]: row for row in csv.DictReader(stream)}
+    if "unit" not in next(iter(key.values())):
+        raise SystemExit("The key is not the one of annotate-batches.")
+    annotators = read_batch_annotations(folder, key)
+    codes = pseudonyms(list(annotators))
+    annotators = {codes[name]: ratings for name, ratings in annotators.items()}
+    reliability = annotator_reliability(annotators, key)
+    if top_per_batch:
+        keep = set()
+        for batch in sorted({entry["batch"] for entry in reliability}):
+            ranked = sorted((e for e in reliability if e["batch"] == batch),
+                            key=lambda e: -1e9 if e["alpha_vs_others_mean"] is None else e["alpha_vs_others_mean"],
+                            reverse=True)
+            keep |= {(e["annotator"], batch) for e in ranked[:top_per_batch]}
+        for entry in reliability:
+            entry["selected"] = (entry["annotator"], entry["batch"]) in keep
+        annotators = {a: {r: v for r, v in ratings.items() if (a, key[r]["batch"]) in keep}
+                      for a, ratings in annotators.items()}
+        annotators = {a: ratings for a, ratings in annotators.items() if ratings}
+    names = sorted(annotators)
+
+    def subset(test) -> list[str]:
+        return [r for r in sorted(key) if test(key[r])]
+
+    def agreement(rows: list[str]) -> dict:
+        matrix = [[annotators[a].get(r, np.nan) for r in rows] for a in names]
+        matrix = [line for line in matrix if not all(np.isnan(v) for v in line)]
+        rated = sum(sum(not np.isnan(line[i]) for line in matrix) >= 2 for i in range(len(rows)))
+        try:
+            alpha = round(float(krippendorff.alpha(reliability_data=matrix, level_of_measurement="ordinal")), 3)
+        except (ValueError, ZeroDivisionError):
+            alpha = None
+        pairs = [[annotators[a][r] == annotators[b][r] for r in rows if r in annotators[a] and r in annotators[b]]
+                 for i, a in enumerate(names) for b in names[i + 1:]]
+        same = [v for pair in pairs for v in pair]
+        # Rank correlation of every two annotators on the rows both rated, averaged over the pairs
+        # where it is defined (as the mean pairwise Cohen's kappa of the pairwise evaluation).
+        rhos, taus = [], []
+        for i, a in enumerate(names):
+            for b in names[i + 1:]:
+                shared = [r for r in rows if r in annotators[a] and r in annotators[b]]
+                rho, tau = rank_correlations([annotators[a][r] for r in shared], [annotators[b][r] for r in shared])
+                if rho is not None:
+                    rhos.append(rho)
+                    taus.append(tau)
+        return {"pairs_rated_twice": rated, "annotators": len(matrix), "alpha_ordinal": alpha,
+                "exact_agreement": round(fmean(same), 3) if same else None,
+                "mean_pairwise_spearman": round(fmean(rhos), 3) if rhos else None,
+                "mean_pairwise_kendall": round(fmean(taus), 3) if taus else None,
+                "annotator_pairs_correlated": len(rhos)}
+
+    human = {r: fmean(v) for r in key if (v := [annotators[a][r] for a in names if r in annotators[a]])}
+    all_ratings = {r: [annotators[a][r] for a in names if r in annotators[a]] for r in key}
+    groups = {"all": subset(lambda k: True),
+              **{f"batch {b}": subset(lambda k, b=b: k["batch"] == b) for b in sorted({k["batch"] for k in key.values()})},
+              **{d: subset(lambda k, d=d: k["dataset"] == d) for d in config.datasets},
+              **{s: subset(lambda k, s=s: k["drawn_for"] == s) for s in KB_SETTINGS}}
+    result = {"annotations": str(folder), "top_per_batch": top_per_batch, "annotator_reliability": reliability,
+              "annotators": {a: len(annotators[a]) for a in names},
+              "pairs": len(key), "pairs_rated": len(human),
+              "agreement": {name: agreement(rows) for name, rows in groups.items()}, "scores": {}, "judges": {}}
+
+    for dataset in (*config.datasets, "all"):
+        entry = {}
+        for setting in KB_SETTINGS:
+            rows = subset(lambda k: k["drawn_for"] == setting and dataset in ("all", k["dataset"]))
+            values = [human[r] for r in rows if r in human]
+            ratings = [v for r in rows for v in all_ratings[r]]
+            entry[setting] = {"pairs": len(values), "mean": round(float(np.mean(values)), 3) if values else None,
+                              "sd": round(float(np.std(values, ddof=1)), 3) if len(values) > 1 else None,
+                              "ratings": {str(v): ratings.count(v) for v in (0, 1, 2)}}
+        by_unit = defaultdict(dict)
+        for r in subset(lambda k: dataset in ("all", k["dataset"])):
+            if r in human:
+                by_unit[key[r]["unit"]][key[r]["drawn_for"]] = human[r]
+        diff = [u["cards"] - u["chunks"] for u in by_unit.values() if len(u) == 2]
+        entry["cards_minus_chunks"] = {
+            "units": len(diff), "mean": round(float(np.mean(diff)), 3) if diff else None,
+            "cards_better": sum(d > 0 for d in diff), "chunks_better": sum(d < 0 for d in diff),
+            "wilcoxon_p": float(wilcoxon(diff).pvalue) if any(diff) else None}
+        result["scores"][dataset] = entry
+
+    if config.judge_model:
+        for version in versions:
+            judgments = latest_judgments(config.judgments_path(config.judge_model, version))
+            judge = {r: j["score"] * 2 for r in key
+                     if (j := judgments.get((key[r]["message_id"], key[r]["passage_id"]))) is not None}
+            if not judge:
+                continue
+            entry = {}
+            for split in ("all", "dev", "test"):
+                rows = [r for r in subset(lambda k: split in ("all", k["judge_split"])) if r in judge and r in human]
+                if len(rows) < 3:
+                    continue
+                rho = spearmanr([judge[r] for r in rows], [human[r] for r in rows])
+                entry[split] = {
+                    "pairs": len(rows),
+                    "alpha_interval_with_human_mean": round(float(krippendorff.alpha(
+                        reliability_data=[[judge[r] for r in rows], [human[r] for r in rows]],
+                        level_of_measurement="interval")), 3),
+                    "spearman": round(float(rho.statistic), 3), "spearman_p": float(rho.pvalue),
+                    "kendall": round(rank_correlations([judge[r] for r in rows], [human[r] for r in rows])[1], 3),
+                    "exact_agreement_rounded": round(fmean(round(judge[r] + 1e-9) == a for r in rows
+                                                           for a in all_ratings[r]), 3),
+                    "judge_mean": {s: round(fmean(judge[r] for r in rows if key[r]["drawn_for"] == s), 3)
+                                   for s in KB_SETTINGS if any(key[r]["drawn_for"] == s for r in rows)}}
+            result["judges"][version] = entry
+
+    name = f"agreement_batches_top{top_per_batch}" if top_per_batch else "agreement_batches"
+    write_json(out / f"{name}.json", {"judge_model": config.judge_model, **result})
+    (out / f"{name}.md").write_text(batch_markdown(result, config), encoding="utf-8")
+    print(f"Written {out / name}.md and .json")  # .md not printed: Windows consoles
+    return result
+
+
+def batch_markdown(result: dict, config: RelevanceConfig) -> str:
+    names = {"chunks": "Paragraph", "cards": "Argument (card)", "edos": "EDOS", "multiconan": "MTCo", "all": "Totale"}
+    top = result.get("top_per_batch")
+    lines = ["# Context relevance: valutazione umana (paragraph vs card)"
+             + (f", solo i {top} annotatori più concordi per batch" if top else ""), "",
+             f"- annotazioni: {result['annotations']}",
+             "- annotatori: " + ", ".join(f"{a} ({n} coppie)" for a, n in result["annotators"].items()),
+             f"- coppie valutate: {result['pairs_rated']}/{result['pairs']}", "",
+             "## Agreement tra annotatori", "",
+             "| Sottoinsieme | Coppie valutate da ≥2 | Annotatori | α ordinale | Accordo esatto | "
+             "ρ medio a coppie | τ-b medio a coppie | Coppie di annotatori |", "|---|---|---|---|---|---|---|---|"]
+    for name, a in result["agreement"].items():
+        cells = [a[k] if a[k] is not None else "–" for k in ("alpha_ordinal", "exact_agreement",
+                                                             "mean_pairwise_spearman", "mean_pairwise_kendall")]
+        lines.append(f"| {names.get(name, name)} | {a['pairs_rated_twice']} | {a['annotators']} | "
+                     + " | ".join(map(str, cells)) + f" | {a['annotator_pairs_correlated']} |")
+    lines += ["", "## Accordo di ogni annotatore con gli altri del batch (leave-one-out, tutti gli annotatori)", "",
+              "| Batch | Annotatore | Righe | α intervallo vs media degli altri | ρ vs media | τ-b vs media | "
+              "Accordo esatto vs altri | Rating medio |" + (" Selezionato |" if top else ""),
+              "|---|---|---|---|---|---|---|---|" + ("---|" if top else "")]
+    for e in sorted(result["annotator_reliability"],
+                    key=lambda e: (e["batch"], -(e["alpha_vs_others_mean"] if e["alpha_vs_others_mean"] is not None else -9))):
+        lines.append(f"| {e['batch']} | {e['annotator']} | {e['rows']} | {e['alpha_vs_others_mean']} | "
+                     f"{e['spearman_vs_others_mean']} | {e['kendall_vs_others_mean']} | "
+                     f"{e['exact_agreement_vs_others']} | {e['mean_rating']} |"
+                     + ((" sì |" if e.get("selected") else " |") if top else ""))
+    if top:
+        lines += ["", f"Selezione: per ogni batch i {top} annotatori con α più alto contro la media degli altri. "
+                      "L'α tra i selezionati è ottimista per costruzione: contano soprattutto gli score."]
+    lines += ["", "## Score medi umani (0–2, media degli annotatori per coppia)", "",
+              "| Dataset | Knowledge base | Coppie | Media ± SD | Rating 0 / 1 / 2 |", "|---|---|---|---|---|"]
+    for dataset, entry in result["scores"].items():
+        for setting in KB_SETTINGS:
+            s = entry[setting]
+            mean = f"{s['mean']:.2f} ± {s['sd']:.2f}" if s["sd"] is not None else "–"
+            lines.append(f"| {names[dataset]} | {names[setting]} | {s['pairs']} | {mean} | "
+                         + " / ".join(str(s["ratings"][v]) for v in ("0", "1", "2")) + " |")
+        d = entry["cards_minus_chunks"]
+        p = ("<0.001" if d["wilcoxon_p"] < 0.001 else f"{d['wilcoxon_p']:.3f}") if d["wilcoxon_p"] is not None else "–"
+        lines.append(f"| {names[dataset]} | *card − paragraph* | {d['units']} unità | "
+                     f"{d['mean'] if d['mean'] is not None else '–'} | card meglio {d['cards_better']}, "
+                     f"paragraph meglio {d['chunks_better']}, Wilcoxon p = {p} |")
+    if result["judges"]:
+        lines += ["", f"## Giudice ({config.judge_model}) contro la media umana", "",
+                  "| Versione | Batch | Coppie | α intervallo | Spearman ρ (p) | Kendall τ-b | Accordo esatto (arrotondato) | "
+                  "Media giudice paragraph / card |", "|---|---|---|---|---|---|---|---|"]
+        for version, entry in result["judges"].items():
+            for split, e in entry.items():
+                means = " / ".join(f"{e['judge_mean'].get(s, float('nan')):.2f}" for s in KB_SETTINGS)
+                lines.append(f"| {version} | {split} | {e['pairs']} | {e['alpha_interval_with_human_mean']} | "
+                             f"{e['spearman']} ({e['spearman_p']:.3g}) | {e['kendall']} | {e['exact_agreement_rounded']} | {means} |")
+    lines += ["", "Note: α di Krippendorff (libreria krippendorff) con rating mancanti ammessi; accordo esatto = "
+              "media sulle coppie di annotatori che hanno valutato la stessa riga; Wilcoxon appaiato sulle unità "
+              "(stesso messaggio e stesso rank); giudice = score × 2, batch dev/test come nella chiave.", ""]
+    return "\n".join(lines)

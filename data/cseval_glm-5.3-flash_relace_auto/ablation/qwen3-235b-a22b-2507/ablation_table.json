@@ -1,0 +1,576 @@
+{
+ "edos": {
+  "messages": 100,
+  "systems": 42,
+  "unparsed": {
+   "relevance": 0,
+   "coherence": 0,
+   "suitableness": 0
+  },
+  "groups": [
+   {
+    "group": "$k$",
+    "test": "Friedman",
+    "rows": [
+     {
+      "label": "0",
+      "systems": 2,
+      "n": 200,
+      "relevance": {
+       "mean": 4.15,
+       "sd": 0.6477638380997728
+      },
+      "coherence": {
+       "mean": 3.735,
+       "sd": 0.45365627968816047
+      },
+      "suitableness": {
+       "mean": 2.805,
+       "sd": 0.39719493840616527
+      },
+      "cs_tokens": 33.555,
+      "evidence_tokens": null
+     },
+     {
+      "label": "1",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.3825,
+       "sd": 0.7395115595332871
+      },
+      "coherence": {
+       "mean": 3.87,
+       "sd": 0.39470842837376374
+      },
+      "suitableness": {
+       "mean": 2.86125,
+       "sd": 0.3933087874085907
+      },
+      "cs_tokens": 43.0525,
+      "evidence_tokens": 151.7825
+     },
+     {
+      "label": "2",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.4275,
+       "sd": 0.7179052757719689
+      },
+      "coherence": {
+       "mean": 3.89375,
+       "sd": 0.35724006365306865
+      },
+      "suitableness": {
+       "mean": 2.88,
+       "sd": 0.35813450742250247
+      },
+      "cs_tokens": 43.91125,
+      "evidence_tokens": 303.845
+     },
+     {
+      "label": "3",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.42625,
+       "sd": 0.7090058526725325
+      },
+      "coherence": {
+       "mean": 3.89125,
+       "sd": 0.3564860310909162
+      },
+      "suitableness": {
+       "mean": 2.885,
+       "sd": 0.3419373501671017
+      },
+      "cs_tokens": 44.275,
+      "evidence_tokens": 453.35
+     },
+     {
+      "label": "4",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.47875,
+       "sd": 0.691119016065945
+      },
+      "coherence": {
+       "mean": 3.90625,
+       "sd": 0.33927101043731095
+      },
+      "suitableness": {
+       "mean": 2.9075,
+       "sd": 0.31074821893208304
+      },
+      "cs_tokens": 44.645,
+      "evidence_tokens": 605.1475
+     },
+     {
+      "label": "5",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.46,
+       "sd": 0.679320871207099
+      },
+      "coherence": {
+       "mean": 3.9125,
+       "sd": 0.327838523700354
+      },
+      "suitableness": {
+       "mean": 2.8975,
+       "sd": 0.331105403890675
+      },
+      "cs_tokens": 44.55625,
+      "evidence_tokens": 755.5475
+     }
+    ],
+    "p": {
+     "relevance": 1.1041701393317576e-13,
+     "coherence": 0.005269469726831469,
+     "suitableness": 0.009737696459317994
+    },
+    "p_holm": {
+     "relevance": 9.937531253985818e-13,
+     "coherence": 0.015808409180494407,
+     "suitableness": 0.015808409180494407
+    }
+   },
+   {
+    "group": "Evidence",
+    "test": "Wilcoxon",
+    "rows": [
+     {
+      "label": "Paragraph",
+      "systems": 20,
+      "n": 2000,
+      "relevance": {
+       "mean": 4.3775,
+       "sd": 0.7458363667339986
+      },
+      "coherence": {
+       "mean": 3.868,
+       "sd": 0.3829482010172279
+      },
+      "suitableness": {
+       "mean": 2.8625,
+       "sd": 0.37903242973576246
+      },
+      "cs_tokens": 43.7405,
+      "evidence_tokens": 654.008
+     },
+     {
+      "label": "Argument",
+      "systems": 20,
+      "n": 2000,
+      "relevance": {
+       "mean": 4.4925,
+       "sd": 0.6634484395308787
+      },
+      "coherence": {
+       "mean": 3.9215,
+       "sd": 0.324638945942429
+      },
+      "suitableness": {
+       "mean": 2.91,
+       "sd": 0.3129680087281184
+      },
+      "cs_tokens": 44.4355,
+      "evidence_tokens": 253.861
+     }
+    ],
+    "p": {
+     "relevance": 0.00011075254052164315,
+     "coherence": 0.0005023748844110733,
+     "suitableness": 0.00720127947687853
+    },
+    "p_holm": {
+     "relevance": 0.000775267783651502,
+     "coherence": 0.0025118744220553667,
+     "suitableness": 0.015808409180494407
+    }
+   },
+   {
+    "group": "EDOS label",
+    "test": "Friedman",
+    "rows": [
+     {
+      "label": "None",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.404,
+       "sd": 0.7206270209361451
+      },
+      "coherence": {
+       "mean": 3.873,
+       "sd": 0.4012879664680116
+      },
+      "suitableness": {
+       "mean": 2.863,
+       "sd": 0.3852004405233454
+      },
+      "cs_tokens": 45.37,
+      "evidence_tokens": 468.505
+     },
+     {
+      "label": "Generation",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.38,
+       "sd": 0.7156200892317879
+      },
+      "coherence": {
+       "mean": 3.872,
+       "sd": 0.37383921109984675
+      },
+      "suitableness": {
+       "mean": 2.874,
+       "sd": 0.3581232361244551
+      },
+      "cs_tokens": 44.422,
+      "evidence_tokens": 468.505
+     },
+     {
+      "label": "Retrieval",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.508,
+       "sd": 0.6799988223507438
+      },
+      "coherence": {
+       "mean": 3.924,
+       "sd": 0.31356390468662415
+      },
+      "suitableness": {
+       "mean": 2.912,
+       "sd": 0.3038887104654405
+      },
+      "cs_tokens": 43.85,
+      "evidence_tokens": 439.364
+     },
+     {
+      "label": "Both",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.448,
+       "sd": 0.7097885599245733
+      },
+      "coherence": {
+       "mean": 3.91,
+       "sd": 0.32558563544174673
+      },
+      "suitableness": {
+       "mean": 2.896,
+       "sd": 0.33955750514353134
+      },
+      "cs_tokens": 42.71,
+      "evidence_tokens": 439.364
+     }
+    ],
+    "p": {
+     "relevance": 1.3353232261809085e-05,
+     "coherence": 0.0004131926146374594,
+     "suitableness": 0.003843549457534688
+    },
+    "p_holm": {
+     "relevance": 0.00010682585809447268,
+     "coherence": 0.0024791556878247566,
+     "suitableness": 0.015374197830138752
+    }
+   }
+  ]
+ },
+ "multiconan": {
+  "messages": 100,
+  "systems": 42,
+  "unparsed": {
+   "relevance": 0,
+   "coherence": 0,
+   "suitableness": 0
+  },
+  "groups": [
+   {
+    "group": "$k$",
+    "test": "Friedman",
+    "rows": [
+     {
+      "label": "0",
+      "systems": 2,
+      "n": 200,
+      "relevance": {
+       "mean": 4.87,
+       "sd": 0.33714735904132886
+      },
+      "coherence": {
+       "mean": 3.92,
+       "sd": 0.2898622095108511
+      },
+      "suitableness": {
+       "mean": 2.985,
+       "sd": 0.12185748327926267
+      },
+      "cs_tokens": 37.84,
+      "evidence_tokens": null
+     },
+     {
+      "label": "1",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.91125,
+       "sd": 0.3057618360349593
+      },
+      "coherence": {
+       "mean": 4.02125,
+       "sd": 0.3015162973986585
+      },
+      "suitableness": {
+       "mean": 2.9775,
+       "sd": 0.1483956757986724
+      },
+      "cs_tokens": 45.76875,
+      "evidence_tokens": 152.5875
+     },
+     {
+      "label": "2",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.94375,
+       "sd": 0.2305479949434945
+      },
+      "coherence": {
+       "mean": 4.03625,
+       "sd": 0.2500281586144352
+      },
+      "suitableness": {
+       "mean": 2.995,
+       "sd": 0.07057780481969143
+      },
+      "cs_tokens": 46.56375,
+      "evidence_tokens": 296.8375
+     },
+     {
+      "label": "3",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.95125,
+       "sd": 0.2212116763581807
+      },
+      "coherence": {
+       "mean": 4.03375,
+       "sd": 0.264950346022272
+      },
+      "suitableness": {
+       "mean": 2.9875,
+       "sd": 0.11117193440229614
+      },
+      "cs_tokens": 47.375,
+      "evidence_tokens": 439.645
+     },
+     {
+      "label": "4",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.94875,
+       "sd": 0.2262463740642522
+      },
+      "coherence": {
+       "mean": 4.04,
+       "sd": 0.25195108490832724
+      },
+      "suitableness": {
+       "mean": 2.99375,
+       "sd": 0.07885880349466863
+      },
+      "cs_tokens": 47.2025,
+      "evidence_tokens": 579.6175
+     },
+     {
+      "label": "5",
+      "systems": 8,
+      "n": 800,
+      "relevance": {
+       "mean": 4.95875,
+       "sd": 0.19899229864155124
+      },
+      "coherence": {
+       "mean": 4.0475,
+       "sd": 0.2652011775628568
+      },
+      "suitableness": {
+       "mean": 2.99625,
+       "sd": 0.06116055319062466
+      },
+      "cs_tokens": 47.65375,
+      "evidence_tokens": 721.585
+     }
+    ],
+    "p": {
+     "relevance": 0.00611219774531514,
+     "coherence": 1.8640118935108614e-06,
+     "suitableness": 0.0025617260094830184
+    },
+    "p_holm": {
+     "relevance": 0.0305609887265757,
+     "coherence": 1.6776107041597753e-05,
+     "suitableness": 0.017932082066381128
+    }
+   },
+   {
+    "group": "Evidence",
+    "test": "Wilcoxon",
+    "rows": [
+     {
+      "label": "Paragraph",
+      "systems": 20,
+      "n": 2000,
+      "relevance": {
+       "mean": 4.925,
+       "sd": 0.27642938809631235
+      },
+      "coherence": {
+       "mean": 4.017,
+       "sd": 0.26598190387053267
+      },
+      "suitableness": {
+       "mean": 2.985,
+       "sd": 0.12158285732617818
+      },
+      "cs_tokens": 47.1365,
+      "evidence_tokens": 614.73
+     },
+     {
+      "label": "Argument",
+      "systems": 20,
+      "n": 2000,
+      "relevance": {
+       "mean": 4.9605,
+       "sd": 0.19483000119253283
+      },
+      "coherence": {
+       "mean": 4.0545,
+       "sd": 0.26751735040251723
+      },
+      "suitableness": {
+       "mean": 2.995,
+       "sd": 0.07055131993359293
+      },
+      "cs_tokens": 46.689,
+      "evidence_tokens": 261.379
+     }
+    ],
+    "p": {
+     "relevance": 0.0041421929027685355,
+     "coherence": 0.0002649185768952335,
+     "suitableness": 0.007911788680711459
+    },
+    "p_holm": {
+     "relevance": 0.02485315741661121,
+     "coherence": 0.002119348615161868,
+     "suitableness": 0.031647154722845836
+    }
+   },
+   {
+    "group": "EDOS label",
+    "test": "Friedman",
+    "rows": [
+     {
+      "label": "None",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.939,
+       "sd": 0.2556253984727346
+      },
+      "coherence": {
+       "mean": 4.04,
+       "sd": 0.2836908184634823
+      },
+      "suitableness": {
+       "mean": 2.988,
+       "sd": 0.10893974420691409
+      },
+      "cs_tokens": 46.838,
+      "evidence_tokens": 432.289
+     },
+     {
+      "label": "Generation",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.936,
+       "sd": 0.24487540497968344
+      },
+      "coherence": {
+       "mean": 4.04,
+       "sd": 0.272900118128363
+      },
+      "suitableness": {
+       "mean": 2.993,
+       "sd": 0.08341437500789631
+      },
+      "cs_tokens": 47.531,
+      "evidence_tokens": 432.289
+     },
+     {
+      "label": "Retrieval",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.945,
+       "sd": 0.23670874726344826
+      },
+      "coherence": {
+       "mean": 4.032,
+       "sd": 0.27027587581774487
+      },
+      "suitableness": {
+       "mean": 2.984,
+       "sd": 0.12553788177183717
+      },
+      "cs_tokens": 46.461,
+      "evidence_tokens": 443.82
+     },
+     {
+      "label": "Both",
+      "systems": 10,
+      "n": 1000,
+      "relevance": {
+       "mean": 4.951,
+       "sd": 0.22056211743553705
+      },
+      "coherence": {
+       "mean": 4.031,
+       "sd": 0.2410333941533768
+      },
+      "suitableness": {
+       "mean": 2.995,
+       "sd": 0.07056897321046963
+      },
+      "cs_tokens": 46.821,
+      "evidence_tokens": 443.82
+     }
+    ],
+    "p": {
+     "relevance": 0.3473716041908003,
+     "coherence": 0.8146912189003962,
+     "suitableness": 0.2434066261617996
+    },
+    "p_holm": {
+     "relevance": 0.7302198784853988,
+     "coherence": 0.8146912189003962,
+     "suitableness": 0.7302198784853988
+    }
+   }
+  ]
+ }
+}

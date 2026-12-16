@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Dataset} & \textbf{Aspect} & \texttt{k4\_paragraph\_edosR} & \texttt{k4\_argument\_edosR} & $\Delta$ & $p$ \\
+\midrule
+EDOS ($n$=100) & Relevance & 4.46 $\pm$ 0.77 & \textbf{4.56 $\pm$ 0.62} & +0.10 & 0.118 \\
+ & Coherence & 3.88 $\pm$ 0.36 & \textbf{3.96 $\pm$ 0.24} & +0.08 & 0.098 \\
+ & Suitableness & 2.90 $\pm$ 0.30 & \textbf{2.95 $\pm$ 0.22} & +0.05 & 0.118 \\
+\midrule
+MTCo ($n$=100) & Relevance & 4.93 $\pm$ 0.26 & \textbf{4.98 $\pm$ 0.14} & +0.05 & 0.076 \\
+ & Coherence & 4.02 $\pm$ 0.25 & \textbf{4.04 $\pm$ 0.24} & +0.02 & 1.000 \\
+ & Suitableness & \textbf{2.99 $\pm$ 0.10} & \textbf{2.99 $\pm$ 0.10} & +0.00 & 1.000 \\
+\bottomrule
+\end{tabular}
+\caption{Qwen3-235B-A22B-2507: \texttt{k4\_paragraph\_edosR} vs \texttt{k4\_argument\_edosR}, scored by GLM-5.3 Flash (Auto-CSEval) on the same test messages: mean $\pm$ SD, $\Delta$ = second $-$ first, $p$ = Wilcoxon signed-rank on the paired scores, Holm-adjusted over the aspects of each dataset. Best per row in bold.}
+\label{tab:compare-qwen3-235b-a22b-2507-k4_paragraph_edosR-k4_argument_edosR}
+\end{table}

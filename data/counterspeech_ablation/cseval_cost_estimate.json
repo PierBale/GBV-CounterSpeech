@@ -1,0 +1,119 @@
+{
+ "judge": "z-ai/glm-5.3-flash|reasoning=low|allowance=4096|temperature=request|provider=relace/fp4",
+ "judge_dir": "C:\\Users\\micha\\OneDrive\\Desktop\\Universit\u00e0\\Progetti\\GBV-CounterSpeech\\data\\cseval_glm-5.3-flash_relace_auto",
+ "aspects": [
+  "relevance",
+  "coherence",
+  "suitableness"
+ ],
+ "calibration": {
+  "calls": 1608,
+  "tokens_intercept": 74.16158656722726,
+  "tokens_per_char": 0.1829085532601604,
+  "token_fit_max_abs_error": 24.128631722137584,
+  "completion_tokens": {
+   "relevance": 10.04726368159204,
+   "coherence": 11.121890547263682,
+   "suitableness": 9.54726368159204
+  },
+  "price_prompt_per_mtok": 0.03184448876047289,
+  "price_completion_per_mtok": 0.0767961305344581,
+  "observed_cost_per_call": 2.0852746019900497e-05,
+  "observed_prompt_tokens_per_call": 630.8383084577115
+ },
+ "generators": {
+  "qwen3.5-9b": {
+   "systems": 42,
+   "all": {
+    "messages": {
+     "edos": 970,
+     "multiconan": 560
+    },
+    "counterspeeches": 64260,
+    "calls": 192780,
+    "prompt_tokens_per_call": 626.6807002905861,
+    "cost_usd": 3.9987636709623633,
+    "cost_per_message_usd": {
+     "edos": 0.0026266126878269616,
+     "multiconan": 0.0025909810067325173
+    }
+   },
+   "test only": {
+    "messages": {
+     "edos": 970,
+     "multiconan": 448
+    },
+    "counterspeeches": 59556,
+    "calls": 178668,
+    "prompt_tokens_per_call": 627.1439180562821,
+    "cost_usd": 3.7086792356491496,
+    "cost_per_message_usd": {
+     "edos": 0.0026266126878269616,
+     "multiconan": 0.002591216358162938
+    }
+   }
+  },
+  "qwen3-235b-a22b-2507": {
+   "systems": 42,
+   "all": {
+    "messages": {
+     "edos": 970,
+     "multiconan": 560
+    },
+    "counterspeeches": 64260,
+    "calls": 192780,
+    "prompt_tokens_per_call": 608.1662672950791,
+    "cost_usd": 3.885103927033752,
+    "cost_per_message_usd": {
+     "edos": 0.0025494870169652352,
+     "multiconan": 0.0025216098581740606
+    }
+   },
+   "test only": {
+    "messages": {
+     "edos": 970,
+     "multiconan": 448
+    },
+    "counterspeeches": 59556,
+    "calls": 178668,
+    "prompt_tokens_per_call": 608.5136733237391,
+    "cost_usd": 3.602680760695386,
+    "cost_per_message_usd": {
+     "edos": 0.0025494870169652352,
+     "multiconan": 0.0025216034692837224
+    }
+   }
+  },
+  "gemma-4-26b-a4b": {
+   "systems": 42,
+   "all": {
+    "messages": {
+     "edos": 970,
+     "multiconan": 560
+    },
+    "counterspeeches": 64260,
+    "calls": 192780,
+    "prompt_tokens_per_call": 609.5920915565456,
+    "cost_usd": 3.893857034432981,
+    "cost_per_message_usd": {
+     "edos": 0.002557906782927376,
+     "multiconan": 0.0025226561696311185
+    }
+   },
+   "test only": {
+    "messages": {
+     "edos": 970,
+     "multiconan": 448
+    },
+    "counterspeeches": 59556,
+    "calls": 178668,
+    "prompt_tokens_per_call": 610.0425641397981,
+    "cost_usd": 3.611379524302606,
+    "cost_per_message_usd": {
+     "edos": 0.002557906782927376,
+     "multiconan": 0.0025227900554978836
+    }
+   }
+  }
+ }
+}
