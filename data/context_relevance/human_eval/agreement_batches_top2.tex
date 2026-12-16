@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Knowledge base} & \textbf{EDOS} & \textbf{MTCo} & \textbf{All} \\
+\midrule
+Paragraph & 0.52 $\pm$ 0.59 & 0.96 $\pm$ 0.69 & 0.74 $\pm$ 0.67 \\
+Argument card & \textbf{1.08 $\pm$ 0.64} & \textbf{1.42 $\pm$ 0.59} & \textbf{1.25 $\pm$ 0.63} \\
+\midrule
+$\Delta$ card $-$ paragraph & +0.56 & +0.46 & +0.51 \\
+Wilcoxon & $p = 0.003$ & $p = 0.009$ & $p < 0.001$ \\
+Card / paragraph better & 16 / 5 & 13 / 7 & 29 / 12 \\
+\midrule
+\multicolumn{4}{l}{\textit{Ratings 0 / 1 / 2 (\%)}} \\
+Paragraph & 56 / 36 / 8 & 32 / 40 / 28 & 44 / 38 / 18 \\
+Argument card & 24 / 44 / 32 & 14 / 30 / 56 & 19 / 37 / 44 \\
+\bottomrule
+\end{tabular}
+\caption{Human context relevance of the retrieved evidence for the hateful message (0 = not relevant, 1 = partially relevant, 2 = relevant): mean $\pm$ SD over the passage--message pairs of the mean rating of the annotators. Paragraph and argument card are compared on the same units (same message, same rank, Qwen3-Embedding-8B retriever): 25 EDOS, 25 MTCo units, 100 pairs, 200 ratings by 7 annotators (only the 2 annotators per batch most in agreement with the others). $\Delta$: mean per-unit difference, Wilcoxon signed-rank test on the paired units. Higher mean of each dataset in bold.}
+\label{tab:human-context-relevance-top2}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Subset} & \textbf{Pairs} & \textbf{Annot.} & \textbf{$\alpha$} & \textbf{Exact} & \textbf{$\rho$} \\
+\midrule
+All & 100 & 7 & 0.546 & 0.580 & 0.554 \\
+\midrule
+EDOS & 50 & 7 & 0.579 & 0.580 & 0.587 \\
+MTCo & 50 & 7 & 0.469 & 0.580 & 0.438 \\
+Paragraph & 50 & 7 & 0.575 & 0.620 & 0.498 \\
+Argument card & 50 & 7 & 0.367 & 0.540 & 0.432 \\
+\bottomrule
+\end{tabular}
+\caption{Inter-annotator agreement on the human context relevance (only the 2 annotators per batch most in agreement with the others: optimistic by construction). Pairs: pairs rated by at least two annotators. $\alpha$: Krippendorff's alpha (ordinal, missing ratings allowed); Exact: exact agreement, mean over the annotator pairs that rated the same passage; $\rho$: Spearman correlation, mean over the annotator pairs.}
+\label{tab:human-context-relevance-agreement-top2}
+\end{table}
