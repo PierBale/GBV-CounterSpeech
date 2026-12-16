@@ -515,8 +515,71 @@ def run_batch_agreement(config: RelevanceConfig, folder=None, versions=DEFAULT_V
     write_json(out / f"{name}.json", {"judge_model": config.judge_model, **result})
     (out / f"{name}.md").write_text(batch_markdown(result, config), encoding="utf-8")
     (out / f"{name}.tex").write_text(batch_latex(result, config), encoding="utf-8")
-    print(f"Written {out / name}.md, .tex and .json")  # .md not printed: Windows consoles
+    batch_boxplot(result, config, key, human, out / f"{name}_boxplot")
+    print(f"Written {out / name}.md, .tex, .json and _boxplot.pdf / .png")  # .md not printed: Windows consoles
     return result
+
+
+def batch_boxplot(result: dict, config: RelevanceConfig, key: dict, human: dict, out_stem) -> None:
+    """Box plots of the human context relevance per pair (mean of its annotators, 0-2): paragraph vs argument
+    card, per dataset and overall; every pair is a point (horizontal jitter only), the white diamond is the mean,
+    and above each group the mean card - paragraph difference on the same units with its Wilcoxon p (from result).
+    Colors of the project palette (#6f866b, #97a572, #cfc177, #ffd985), too light for lines on white: used as box
+    fills only, with dark outlines and dark points; the knowledge bases are also named in the legend.
+    Monospace font; written as out_stem.pdf (fonts embedded) and .png."""
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import numpy as np
+    from matplotlib.patches import Patch
+
+    ink, muted, grid, edge = "#191919", "#666666", "#e6e6e6", "#3d3d3d"
+    kb = {"chunks": ("Paragraph", "#6d9167"), "cards": ("Card", "#d7c042")}  # palette slots 1 and 3, chroma x 1.5 (OKLCH)
+    heads = {"edos": "EDOS", "multiconan": "MTCo", "all": "All"}
+    datasets = [d for d in (*config.datasets, "all") if d in result["scores"]]
+    plt.rcParams.update({"font.family": "monospace", "font.size": 7, "text.color": ink, "axes.labelcolor": ink,
+                         "xtick.color": ink, "ytick.color": muted, "pdf.fonttype": 42, "ps.fonttype": 42})
+    fig, ax = plt.subplots(figsize=(3.4, 2.4))
+    rng = np.random.default_rng(0)
+    labels = []
+    for group, dataset in enumerate(datasets):
+        for offset, (setting, (name, color)) in zip((-0.2, 0.2), kb.items()):
+            values = [v for r, v in human.items() if key[r]["drawn_for"] == setting
+                      and dataset in ("all", key[r]["dataset"])]
+            x = group + offset
+            ax.boxplot([values], positions=[x], widths=0.3, patch_artist=True, showfliers=False, whis=(0, 100),
+                       boxprops={"facecolor": color, "edgecolor": edge, "linewidth": 0.8},
+                       whiskerprops={"color": edge, "linewidth": 0.8}, capprops={"color": edge, "linewidth": 0.8},
+                       medianprops={"color": ink, "linewidth": 1.4})
+            ax.scatter(x + rng.uniform(-0.09, 0.09, len(values)), values, s=6, color=ink, alpha=0.45,
+                       linewidths=0, zorder=3)
+            ax.scatter([x], [np.mean(values)], marker="D", s=16, facecolor="white", edgecolor=ink, linewidths=0.8,
+                       zorder=4)
+            count = len(values)
+        labels.append(f"{heads[dataset]}\nn={count}")
+        diff = result["scores"][dataset]["cards_minus_chunks"]
+        p = diff["wilcoxon_p"]
+        p_text = "p<0.001" if p is not None and p < 0.001 else ("p=–" if p is None else f"p={p:.3f}")
+        ax.text(group, 2.1, f"Δ {diff['mean']:+.2f}\n{p_text}", ha="center", va="bottom", fontsize=6, color=ink,
+                linespacing=1.3)
+    ax.set_xticks(range(len(datasets)), labels)
+    ax.set_xlim(-0.55, len(datasets) - 0.45)
+    ax.set_ylim(-0.1, 2.5)
+    ax.set_yticks([0, 0.5, 1, 1.5, 2])
+    ax.set_ylabel("Context relevance\n(mean of the annotators)")
+    ax.yaxis.grid(True, color=grid, linewidth=0.6)
+    ax.set_axisbelow(True)
+    for side in ("top", "right", "left"):
+        ax.spines[side].set_visible(False)
+    ax.spines["bottom"].set_color(muted)
+    ax.tick_params(axis="both", length=0)
+    ax.legend(handles=[Patch(facecolor=color, edgecolor=edge, linewidth=0.8, label=name) for name, color in kb.values()],
+              loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, frameon=False, handlelength=1.2,
+              columnspacing=1.5)
+    fig.savefig(out_stem.with_suffix(".pdf"), bbox_inches="tight")
+    fig.savefig(out_stem.with_suffix(".png"), bbox_inches="tight", dpi=200)
+    plt.close(fig)
 
 
 def batch_latex(result: dict, config: RelevanceConfig) -> str:

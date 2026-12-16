@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Generator} & \textbf{Total} & \textbf{Wins (ours)} & \textbf{\% Wins} \\
+\midrule
+\multicolumn{4}{l}{\textit{vs Wilk et al. (2025)}} \\
+Qwen3-235B & 45 & 2 & 4.4 \\
+Gemma-4-26B & 45 & 2 & 4.4 \\
+Qwen3.5-9B & 45 & 2 & 4.4 \\
+\midrule
+\multicolumn{4}{l}{\textit{vs Bonaldi et al. (2025), human}} \\
+Qwen3-235B & 26 & 26 & 100.0 \\
+Gemma-4-26B & 26 & 23 & 88.5 \\
+Qwen3.5-9B & 26 & 25 & 96.2 \\
+\midrule
+\multicolumn{4}{l}{\textit{vs Russo (2025), run 2}} \\
+Qwen3-235B & 6 & 5 & 83.3 \\
+Gemma-4-26B & 6 & 5 & 83.3 \\
+Qwen3.5-9B & 6 & 6 & 100.0 \\
+\bottomrule
+\end{tabular}
+\caption{JudgeLM-7B pairwise wins of our card-based counterspeech (Ours, $k = 4$) against three competitors, per generator, on the WOMEN hateful messages of our MTCo dev set (Total). Each pair is judged in both presentation orders and the outcomes are combined (for a competitor with several counterspeeches for a message, their mean): a message is a win when Ours is preferred overall; ties and losses are not wins. Format of Table 6 of Damo et al.\ (2025).}
+\label{tab:competitors-judgelm-table6-dev}
+\end{table}

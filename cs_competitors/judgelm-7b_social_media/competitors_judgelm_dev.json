@@ -1,0 +1,107 @@
+{
+ "wilk": [
+  {
+   "label": "Ours (Qwen3-235B)",
+   "n": 45,
+   "wins": 2,
+   "ties": 8,
+   "losses": 35,
+   "ours_score": 7.9,
+   "their_score": 8.588888888888889,
+   "p": 1.0244548320770264e-08,
+   "p_holm": 2.0489096641540527e-08
+  },
+  {
+   "label": "Ours (Gemma-4-26B)",
+   "n": 45,
+   "wins": 2,
+   "ties": 2,
+   "losses": 41,
+   "ours_score": 7.527777777777778,
+   "their_score": 8.53888888888889,
+   "p": 2.1532287064474076e-10,
+   "p_holm": 6.459686119342223e-10
+  },
+  {
+   "label": "Ours (Qwen3.5-9B)",
+   "n": 45,
+   "wins": 2,
+   "ties": 16,
+   "losses": 27,
+   "ours_score": 8.03888888888889,
+   "their_score": 8.494444444444444,
+   "p": 1.6242265701293945e-06,
+   "p_holm": 1.6242265701293945e-06
+  }
+ ],
+ "bonaldi_human": [
+  {
+   "label": "Ours (Qwen3-235B)",
+   "n": 26,
+   "wins": 26,
+   "ties": 0,
+   "losses": 0,
+   "ours_score": 8.375,
+   "their_score": 6.336538461538462,
+   "p": 2.9802322387695312e-08,
+   "p_holm": 8.940696716308594e-08
+  },
+  {
+   "label": "Ours (Gemma-4-26B)",
+   "n": 26,
+   "wins": 23,
+   "ties": 3,
+   "losses": 0,
+   "ours_score": 8.125,
+   "their_score": 6.413461538461538,
+   "p": 2.384185791015625e-07,
+   "p_holm": 2.384185791015625e-07
+  },
+  {
+   "label": "Ours (Qwen3.5-9B)",
+   "n": 26,
+   "wins": 25,
+   "ties": 1,
+   "losses": 0,
+   "ours_score": 8.365384615384615,
+   "their_score": 6.173076923076923,
+   "p": 5.960464477539063e-08,
+   "p_holm": 1.1920928955078125e-07
+  }
+ ],
+ "russo_run2": [
+  {
+   "label": "Ours (Qwen3-235B)",
+   "n": 6,
+   "wins": 5,
+   "ties": 1,
+   "losses": 0,
+   "ours_score": 8.25,
+   "their_score": 6.25,
+   "p": 0.0625,
+   "p_holm": 0.125
+  },
+  {
+   "label": "Ours (Gemma-4-26B)",
+   "n": 6,
+   "wins": 5,
+   "ties": 1,
+   "losses": 0,
+   "ours_score": 8.083333333333334,
+   "their_score": 6.5,
+   "p": 0.0625,
+   "p_holm": 0.125
+  },
+  {
+   "label": "Ours (Qwen3.5-9B)",
+   "n": 6,
+   "wins": 6,
+   "ties": 0,
+   "losses": 0,
+   "ours_score": 8.166666666666666,
+   "their_score": 6.083333333333333,
+   "p": 0.03125,
+   "p_holm": 0.09375
+  }
+ ]
+}

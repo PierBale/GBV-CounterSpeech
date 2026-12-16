@@ -35,3 +35,8 @@ CSEval prompt/runs-200/*
 docs/*
 data/cseval_glm-5.3-flash_relace_auto/ablation/qwen3-235b-a22b-2507/k4_argument_edosR__k4_paragraph_edosR__all/*
 data/cseval_glm-5.3-flash_relace_auto/cache.sqlite
+data/cseval_glm-5.3-flash_relace_auto/ablation/qwen3.5-9b/k0__k4_argument__k4_argument_edosR__k4_paragraph__k4_paragraph_edosR__test_messages_460/main_table_judge.tex
+data/cseval_glm-5.3-flash_relace_auto/cache.sqlite
+data/cseval_glm-5.3-flash_relace_auto/cache.sqlite
+data/cseval_luna/cache.sqlite
+Multitarget_conan_test/*

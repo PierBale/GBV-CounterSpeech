@@ -1,0 +1,112 @@
+[
+  {
+    "competitor": "Bonaldi",
+    "split": "train",
+    "items": 1584,
+    "distinct_hate_speech": 325,
+    "in_our_dev": 15,
+    "in_our_test": 78,
+    "items_in_our_dev": 76,
+    "items_in_our_test": 376
+  },
+  {
+    "competitor": "Bonaldi",
+    "split": "all splits",
+    "items": 2384,
+    "distinct_hate_speech": 525,
+    "in_our_dev": 26,
+    "in_our_test": 123,
+    "items_in_our_dev": 120,
+    "items_in_our_test": 556
+  },
+  {
+    "competitor": "Bonaldi",
+    "split": "dev",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 5,
+    "in_our_test": 23,
+    "items_in_our_dev": 20,
+    "items_in_our_test": 92
+  },
+  {
+    "competitor": "Bonaldi",
+    "split": "test",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Russo (run1)",
+    "split": "test",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Russo (run1)",
+    "split": "all splits",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Russo (run2)",
+    "split": "test",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Russo (run2)",
+    "split": "all splits",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Russo (run3)",
+    "split": "test",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Russo (run3)",
+    "split": "all splits",
+    "items": 400,
+    "distinct_hate_speech": 100,
+    "in_our_dev": 6,
+    "in_our_test": 22,
+    "items_in_our_dev": 24,
+    "items_in_our_test": 88
+  },
+  {
+    "competitor": "Wilk",
+    "split": "all",
+    "items": 1880,
+    "distinct_hate_speech": 1695,
+    "in_our_dev": 45,
+    "in_our_test": 187,
+    "items_in_our_dev": 48,
+    "items_in_our_test": 194
+  }
+]

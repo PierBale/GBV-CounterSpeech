@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{System} & \textbf{Relevance (1--5)} & \textbf{Coherence (1--5)} & \textbf{Suitableness (1--3)} & \textbf{CS words} \\
+\midrule
+\multicolumn{5}{l}{\textit{vs Wilk et al. (2025), 187 HS}} \\
+Wilk et al. (2025) & \textbf{4.98 $\pm$ 0.15} & \textbf{4.55 $\pm$ 0.50} & 2.95 $\pm$ 0.21 & 120.2 \\
+Ours (Qwen3-235B) & 4.96 $\pm$ 0.24 & 4.07 $\pm$ 0.28$^{*}$ & \textbf{2.99 $\pm$ 0.07}$^{*}$ & 39.5 \\
+Ours (Gemma-4-26B) & 4.86 $\pm$ 0.38$^{*}$ & 3.96 $\pm$ 0.23$^{*}$ & 2.97 $\pm$ 0.16 & 39.4 \\
+Ours (Qwen3.5-9B) & 4.91 $\pm$ 0.32$^{*}$ & 4.05 $\pm$ 0.36$^{*}$ & 2.97 $\pm$ 0.16 & 53.5 \\
+\midrule
+\multicolumn{5}{l}{\textit{vs Bonaldi et al. (2025), human, 123 HS}} \\
+Bonaldi et al. (2025), human & 4.36 $\pm$ 0.69 & 3.04 $\pm$ 0.63 & 2.36 $\pm$ 0.53 & 33.7 \\
+Ours (Qwen3-235B) & \textbf{4.95 $\pm$ 0.22}$^{*}$ & \textbf{4.07 $\pm$ 0.31}$^{*}$ & \textbf{2.99 $\pm$ 0.09}$^{*}$ & 38.3 \\
+Ours (Gemma-4-26B) & 4.91 $\pm$ 0.31$^{*}$ & 3.99 $\pm$ 0.16$^{*}$ & 2.98 $\pm$ 0.15$^{*}$ & 39.4 \\
+Ours (Qwen3.5-9B) & 4.90 $\pm$ 0.32$^{*}$ & 4.04 $\pm$ 0.32$^{*}$ & 2.95 $\pm$ 0.22$^{*}$ & 53.0 \\
+\midrule
+\multicolumn{5}{l}{\textit{vs Russo (2025), run 2, 22 HS}} \\
+Russo (2025), run 2 & 3.55 $\pm$ 1.06 & 2.27 $\pm$ 0.63 & 1.86 $\pm$ 0.64 & 36.4 \\
+Ours (Qwen3-235B) & \textbf{4.91 $\pm$ 0.29}$^{*}$ & \textbf{4.05 $\pm$ 0.38}$^{*}$ & \textbf{3.00 $\pm$ 0.00}$^{*}$ & 38.5 \\
+Ours (Gemma-4-26B) & 4.82 $\pm$ 0.50$^{*}$ & 3.91 $\pm$ 0.29$^{*}$ & 2.91 $\pm$ 0.29$^{*}$ & 38.9 \\
+Ours (Qwen3.5-9B) & 4.82 $\pm$ 0.50$^{*}$ & 4.00 $\pm$ 0.44$^{*}$ & 2.91 $\pm$ 0.29$^{*}$ & 50.6 \\
+\bottomrule
+\end{tabular}
+\caption{Competitors and our systems on the same hateful messages (WOMEN, our MTCo test set), scored by GLM-5.3 Flash (Auto-CSEval): mean $\pm$ SD over the hateful messages (a competitor with several counterspeeches for a message: their mean). Wilk: GPT-4o with retrieval; Bonaldi: human knowledge-grounded counterspeech (ML-MTCONAN-KN, all splits); Russo: TrenTeam run 2 (ML-MTCONAN-KN test). Our systems: $k = 4$. $^{*}$: different from the competitor of the block (Wilcoxon signed-rank on the paired messages, $p < 0.05$ after Holm correction over the rows and aspects of the block). Best of each block in bold. CS words: mean length of the counterspeech in words.}
+\label{tab:competitors-cseval-test}
+\end{table}

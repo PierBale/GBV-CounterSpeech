@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrc}
+\toprule
+\textbf{System} & \textbf{Ours wins} & \textbf{Ties} & \textbf{Comp.\ wins} & \textbf{Score (Ours / Comp.)} \\
+\midrule
+\multicolumn{5}{l}{\textit{vs Wilk et al. (2025), 187 HS}} \\
+Ours (Qwen3-235B) & 1 (0.5\%) & 22 (11.8\%) & \textbf{164 (87.7\%)}$^{*}$ & 7.82 / 8.70 \\
+Ours (Gemma-4-26B) & 0 (0.0\%) & 17 (9.1\%) & \textbf{170 (90.9\%)}$^{*}$ & 7.55 / 8.63 \\
+Ours (Qwen3.5-9B) & 6 (3.2\%) & 38 (20.3\%) & \textbf{143 (76.5\%)}$^{*}$ & 7.84 / 8.58 \\
+\midrule
+\multicolumn{5}{l}{\textit{vs Bonaldi et al. (2025), human, 123 HS}} \\
+Ours (Qwen3-235B) & \textbf{121 (98.4\%)}$^{*}$ & 2 (1.6\%) & 0 (0.0\%) & 8.28 / 6.43 \\
+Ours (Gemma-4-26B) & \textbf{113 (91.9\%)}$^{*}$ & 10 (8.1\%) & 0 (0.0\%) & 8.12 / 6.52 \\
+Ours (Qwen3.5-9B) & \textbf{121 (98.4\%)}$^{*}$ & 2 (1.6\%) & 0 (0.0\%) & 8.25 / 6.24 \\
+\midrule
+\multicolumn{5}{l}{\textit{vs Russo (2025), run 2, 22 HS}} \\
+Ours (Qwen3-235B) & \textbf{22 (100.0\%)}$^{*}$ & 0 (0.0\%) & 0 (0.0\%) & 8.05 / 5.75 \\
+Ours (Gemma-4-26B) & \textbf{22 (100.0\%)}$^{*}$ & 0 (0.0\%) & 0 (0.0\%) & 8.05 / 5.95 \\
+Ours (Qwen3.5-9B) & \textbf{22 (100.0\%)}$^{*}$ & 0 (0.0\%) & 0 (0.0\%) & 8.14 / 5.77 \\
+\bottomrule
+\end{tabular}
+\caption{Pairwise evaluation by JudgeLM-7B (criteria of Damo et al.\ (2025) for the comparison with other counterspeech systems) of Ours ($k = 4$) against the competitors on the same hateful messages (WOMEN, our MTCo test set). Each pair is judged in both presentation orders; per message the outcomes are combined (win 1, tie 0.5, loss 0; for a competitor with several counterspeeches for a message, their mean), so a disagreement between the orders counts as a tie. Wilk: GPT-4o with retrieval; Bonaldi: human knowledge-grounded counterspeech (ML-MTCONAN-KN, all splits); Russo: TrenTeam run 2 (ML-MTCONAN-KN test). The larger of Ours wins and Comp.\ wins in bold; $^{*}$: sign test on wins vs.\ losses, $p < 0.05$ after Holm correction over the rows of the block. Score: mean JudgeLM score (1--10) of Ours and of the competitor.}
+\label{tab:competitors-judgelm-test}
+\end{table}

@@ -2,6 +2,7 @@
  "edos": {
   "messages": 100,
   "systems": 42,
+  "split": "dev",
   "unparsed": {
    "relevance": 0,
    "coherence": 0,
@@ -130,12 +131,12 @@
     "p": {
      "relevance": 0.03547570161855464,
      "coherence": 0.004619409005806932,
-     "suitableness": 1.0737419979123205e-10
+     "suitableness": 1.0737419979123204e-10
     },
     "p_holm": {
      "relevance": 0.07095140323710929,
      "coherence": 0.013858227017420795,
-     "suitableness": 9.663677981210886e-10
+     "suitableness": 9.663677981210884e-10
     }
    },
    {
@@ -182,7 +183,7 @@
      }
     ],
     "p": {
-     "relevance": 0.06035552235974414,
+     "relevance": 0.06035552235974415,
      "coherence": 0.0022308588777771635,
      "suitableness": 9.85153747625205e-07
     },
@@ -289,6 +290,7 @@
  "multiconan": {
   "messages": 100,
   "systems": 42,
+  "split": "dev",
   "unparsed": {
    "relevance": 0,
    "coherence": 0,

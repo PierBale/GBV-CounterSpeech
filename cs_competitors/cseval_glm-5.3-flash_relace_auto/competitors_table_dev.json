@@ -1,0 +1,320 @@
+{
+ "wilk": [
+  {
+   "label": "Wilk et al. (2025)",
+   "competitor": true,
+   "n": 45,
+   "counterspeech": 48,
+   "cs_words": 118.43333333333334,
+   "relevance": [
+    4.977777777777778,
+    0.14907119849998604
+   ],
+   "coherence": [
+    4.5777777777777775,
+    0.4994946941609586
+   ],
+   "suitableness": [
+    2.977777777777778,
+    0.149071198499986
+   ],
+   "p": {}
+  },
+  {
+   "label": "Ours (Qwen3-235B)",
+   "competitor": false,
+   "n": 45,
+   "cs_words": 39.111111111111114,
+   "relevance": [
+    4.955555555555556,
+    0.20840907713999263
+   ],
+   "coherence": [
+    4.044444444444444,
+    0.298142396999972
+   ],
+   "suitableness": [
+    2.977777777777778,
+    0.14907119849998599
+   ],
+   "p": {
+    "relevance": 0.31731050786291415,
+    "coherence": 5.744711919156881e-06,
+    "suitableness": 1.0
+   },
+   "p_holm": {
+    "relevance": 1.0,
+    "coherence": 4.5957695353255045e-05,
+    "suitableness": 1.0
+   }
+  },
+  {
+   "label": "Ours (Gemma-4-26B)",
+   "competitor": false,
+   "n": 45,
+   "cs_words": 38.91111111111111,
+   "relevance": [
+    4.866666666666666,
+    0.3437758254761643
+   ],
+   "coherence": [
+    3.977777777777778,
+    0.26014758825860307
+   ],
+   "suitableness": [
+    2.977777777777778,
+    0.14907119849998599
+   ],
+   "p": {
+    "relevance": 0.025347318677468252,
+    "coherence": 1.310868288805437e-06,
+    "suitableness": 1.0
+   },
+   "p_holm": {
+    "relevance": 0.1520839120648095,
+    "coherence": 1.1797814599248933e-05,
+    "suitableness": 1.0
+   }
+  },
+  {
+   "label": "Ours (Qwen3.5-9B)",
+   "competitor": false,
+   "n": 45,
+   "cs_words": 54.86666666666667,
+   "relevance": [
+    4.955555555555556,
+    0.20840907713999274
+   ],
+   "coherence": [
+    4.111111111111111,
+    0.31782086308186425
+   ],
+   "suitableness": [
+    2.977777777777778,
+    0.14907119849998604
+   ],
+   "p": {
+    "relevance": 0.31731050786291415,
+    "coherence": 1.1933310815418253e-05,
+    "suitableness": 1.0
+   },
+   "p_holm": {
+    "relevance": 1.0,
+    "coherence": 8.353317570792777e-05,
+    "suitableness": 1.0
+   }
+  }
+ ],
+ "bonaldi_human": [
+  {
+   "label": "Bonaldi et al. (2025), human",
+   "competitor": true,
+   "n": 26,
+   "counterspeech": 30,
+   "cs_words": 28.48076923076923,
+   "relevance": [
+    4.3076923076923075,
+    0.6644836051690528
+   ],
+   "coherence": [
+    3.0961538461538463,
+    0.7213768885850276
+   ],
+   "suitableness": [
+    2.423076923076923,
+    0.5233031185136906
+   ],
+   "p": {}
+  },
+  {
+   "label": "Ours (Qwen3-235B)",
+   "competitor": false,
+   "n": 26,
+   "cs_words": 37.61538461538461,
+   "relevance": [
+    5.0,
+    0.0
+   ],
+   "coherence": [
+    4.0,
+    0.0
+   ],
+   "suitableness": [
+    3.0,
+    0.0
+   ],
+   "p": {
+    "relevance": 0.00035512517057171574,
+    "coherence": 0.00011043396536905361,
+    "suitableness": 0.00022491367198211633
+   },
+   "p_holm": {
+    "relevance": 0.0015743957038748143,
+    "coherence": 0.0009939056883214825,
+    "suitableness": 0.0015743957038748143
+   }
+  },
+  {
+   "label": "Ours (Gemma-4-26B)",
+   "competitor": false,
+   "n": 26,
+   "cs_words": 39.0,
+   "relevance": [
+    4.923076923076923,
+    0.27174648819470304
+   ],
+   "coherence": [
+    3.9615384615384617,
+    0.19611613513818396
+   ],
+   "suitableness": [
+    3.0,
+    0.0
+   ],
+   "p": {
+    "relevance": 0.0013079541774621958,
+    "coherence": 0.00022643954783847315,
+    "suitableness": 0.00022491367198211633
+   },
+   "p_holm": {
+    "relevance": 0.0015743957038748143,
+    "coherence": 0.0015743957038748143,
+    "suitableness": 0.0015743957038748143
+   }
+  },
+  {
+   "label": "Ours (Qwen3.5-9B)",
+   "competitor": false,
+   "n": 26,
+   "cs_words": 52.07692307692308,
+   "relevance": [
+    4.961538461538462,
+    0.196116135138184
+   ],
+   "coherence": [
+    4.0,
+    0.0
+   ],
+   "suitableness": [
+    2.9615384615384617,
+    0.196116135138184
+   ],
+   "p": {
+    "relevance": 0.00029018706942284146,
+    "coherence": 0.00011043396536905361,
+    "suitableness": 0.0003769042540040947
+   },
+   "p_holm": {
+    "relevance": 0.0015743957038748143,
+    "coherence": 0.0009939056883214825,
+    "suitableness": 0.0015743957038748143
+   }
+  }
+ ],
+ "russo_run2": [
+  {
+   "label": "Russo (2025), run 2",
+   "competitor": true,
+   "n": 6,
+   "counterspeech": 6,
+   "cs_words": 32.833333333333336,
+   "relevance": [
+    4.0,
+    0.8944271909999159
+   ],
+   "coherence": [
+    2.6666666666666665,
+    0.5163977794943222
+   ],
+   "suitableness": [
+    2.0,
+    0.6324555320336759
+   ],
+   "p": {}
+  },
+  {
+   "label": "Ours (Qwen3-235B)",
+   "competitor": false,
+   "n": 6,
+   "cs_words": 36.5,
+   "relevance": [
+    5.0,
+    0.0
+   ],
+   "coherence": [
+    4.0,
+    0.0
+   ],
+   "suitableness": [
+    3.0,
+    0.0
+   ],
+   "p": {
+    "relevance": 0.125,
+    "coherence": 0.03125,
+    "suitableness": 0.0625
+   },
+   "p_holm": {
+    "relevance": 0.375,
+    "coherence": 0.28125,
+    "suitableness": 0.375
+   }
+  },
+  {
+   "label": "Ours (Gemma-4-26B)",
+   "competitor": false,
+   "n": 6,
+   "cs_words": 39.666666666666664,
+   "relevance": [
+    5.0,
+    0.0
+   ],
+   "coherence": [
+    4.0,
+    0.0
+   ],
+   "suitableness": [
+    3.0,
+    0.0
+   ],
+   "p": {
+    "relevance": 0.125,
+    "coherence": 0.03125,
+    "suitableness": 0.0625
+   },
+   "p_holm": {
+    "relevance": 0.375,
+    "coherence": 0.28125,
+    "suitableness": 0.375
+   }
+  },
+  {
+   "label": "Ours (Qwen3.5-9B)",
+   "competitor": false,
+   "n": 6,
+   "cs_words": 48.833333333333336,
+   "relevance": [
+    5.0,
+    0.0
+   ],
+   "coherence": [
+    4.0,
+    0.0
+   ],
+   "suitableness": [
+    3.0,
+    0.0
+   ],
+   "p": {
+    "relevance": 0.125,
+    "coherence": 0.03125,
+    "suitableness": 0.0625
+   },
+   "p_holm": {
+    "relevance": 0.375,
+    "coherence": 0.28125,
+    "suitableness": 0.375
+   }
+  }
+ ]
+}

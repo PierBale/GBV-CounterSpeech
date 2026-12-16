@@ -69,8 +69,8 @@
         "4": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS069",
-          "ID": "BL_P05CS069",
+          "Description": "Item CS116",
+          "ID": "BL_P05CS116",
           "BlockElements": [
             {
               "Type": "Question",
@@ -101,8 +101,8 @@
         "5": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS037",
-          "ID": "BL_P05CS037",
+          "Description": "Item CS056",
+          "ID": "BL_P05CS056",
           "BlockElements": [
             {
               "Type": "Question",
@@ -133,8 +133,8 @@
         "6": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS088",
-          "ID": "BL_P05CS088",
+          "Description": "Item CS093",
+          "ID": "BL_P05CS093",
           "BlockElements": [
             {
               "Type": "Question",
@@ -165,8 +165,8 @@
         "7": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS015",
-          "ID": "BL_P05CS015",
+          "Description": "Item CS028",
+          "ID": "BL_P05CS028",
           "BlockElements": [
             {
               "Type": "Question",
@@ -197,21 +197,13 @@
         "8": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Attention check 1",
-          "ID": "BL_P05ATTN1",
+          "Description": "Item CS147",
+          "ID": "BL_P05CS147",
           "BlockElements": [
             {
               "Type": "Question",
               "QuestionID": "QID43"
-            }
-          ]
-        },
-        "9": {
-          "Type": "Standard",
-          "SubType": "",
-          "Description": "Item CS145",
-          "ID": "BL_P05CS145",
-          "BlockElements": [
+            },
             {
               "Type": "Question",
               "QuestionID": "QID44"
@@ -231,7 +223,15 @@
             {
               "Type": "Question",
               "QuestionID": "QID48"
-            },
+            }
+          ]
+        },
+        "9": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Attention check 1",
+          "ID": "BL_P05ATTN1",
+          "BlockElements": [
             {
               "Type": "Question",
               "QuestionID": "QID49"
@@ -241,8 +241,8 @@
         "10": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS072",
-          "ID": "BL_P05CS072",
+          "Description": "Item CS111",
+          "ID": "BL_P05CS111",
           "BlockElements": [
             {
               "Type": "Question",
@@ -273,8 +273,8 @@
         "11": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS155",
-          "ID": "BL_P05CS155",
+          "Description": "Item CS146",
+          "ID": "BL_P05CS146",
           "BlockElements": [
             {
               "Type": "Question",
@@ -305,8 +305,8 @@
         "12": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS079",
-          "ID": "BL_P05CS079",
+          "Description": "Item CS139",
+          "ID": "BL_P05CS139",
           "BlockElements": [
             {
               "Type": "Question",
@@ -337,21 +337,13 @@
         "13": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Attention check 2",
-          "ID": "BL_P05ATTN2",
+          "Description": "Item CS039",
+          "ID": "BL_P05CS039",
           "BlockElements": [
             {
               "Type": "Question",
               "QuestionID": "QID68"
-            }
-          ]
-        },
-        "14": {
-          "Type": "Standard",
-          "SubType": "",
-          "Description": "Item CS027",
-          "ID": "BL_P05CS027",
-          "BlockElements": [
+            },
             {
               "Type": "Question",
               "QuestionID": "QID69"
@@ -371,19 +363,19 @@
             {
               "Type": "Question",
               "QuestionID": "QID73"
-            },
-            {
-              "Type": "Question",
-              "QuestionID": "QID74"
             }
           ]
         },
-        "15": {
+        "14": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS003",
-          "ID": "BL_P05CS003",
+          "Description": "Item CS043",
+          "ID": "BL_P05CS043",
           "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID74"
+            },
             {
               "Type": "Question",
               "QuestionID": "QID75"
@@ -403,19 +395,19 @@
             {
               "Type": "Question",
               "QuestionID": "QID79"
-            },
-            {
-              "Type": "Question",
-              "QuestionID": "QID80"
             }
           ]
         },
-        "16": {
+        "15": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS050",
-          "ID": "BL_P05CS050",
+          "Description": "Item CS112",
+          "ID": "BL_P05CS112",
           "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID80"
+            },
             {
               "Type": "Question",
               "QuestionID": "QID81"
@@ -435,7 +427,15 @@
             {
               "Type": "Question",
               "QuestionID": "QID85"
-            },
+            }
+          ]
+        },
+        "16": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Attention check 2",
+          "ID": "BL_P05ATTN2",
+          "BlockElements": [
             {
               "Type": "Question",
               "QuestionID": "QID86"
@@ -445,8 +445,8 @@
         "17": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS033",
-          "ID": "BL_P05CS033",
+          "Description": "Item CS098",
+          "ID": "BL_P05CS098",
           "BlockElements": [
             {
               "Type": "Question",
@@ -477,21 +477,13 @@
         "18": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Attention check 3",
-          "ID": "BL_P05ATTN3",
+          "Description": "Item CS110",
+          "ID": "BL_P05CS110",
           "BlockElements": [
             {
               "Type": "Question",
               "QuestionID": "QID93"
-            }
-          ]
-        },
-        "19": {
-          "Type": "Standard",
-          "SubType": "",
-          "Description": "Item CS034",
-          "ID": "BL_P05CS034",
-          "BlockElements": [
+            },
             {
               "Type": "Question",
               "QuestionID": "QID94"
@@ -511,19 +503,19 @@
             {
               "Type": "Question",
               "QuestionID": "QID98"
-            },
-            {
-              "Type": "Question",
-              "QuestionID": "QID99"
             }
           ]
         },
-        "20": {
+        "19": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS029",
-          "ID": "BL_P05CS029",
+          "Description": "Item CS067",
+          "ID": "BL_P05CS067",
           "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID99"
+            },
             {
               "Type": "Question",
               "QuestionID": "QID100"
@@ -543,19 +535,19 @@
             {
               "Type": "Question",
               "QuestionID": "QID104"
-            },
-            {
-              "Type": "Question",
-              "QuestionID": "QID105"
             }
           ]
         },
-        "21": {
+        "20": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS099",
-          "ID": "BL_P05CS099",
+          "Description": "Item CS124",
+          "ID": "BL_P05CS124",
           "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID105"
+            },
             {
               "Type": "Question",
               "QuestionID": "QID106"
@@ -575,19 +567,19 @@
             {
               "Type": "Question",
               "QuestionID": "QID110"
-            },
-            {
-              "Type": "Question",
-              "QuestionID": "QID111"
             }
           ]
         },
-        "22": {
+        "21": {
           "Type": "Standard",
           "SubType": "",
-          "Description": "Item CS153",
-          "ID": "BL_P05CS153",
+          "Description": "Item CS114",
+          "ID": "BL_P05CS114",
           "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID111"
+            },
             {
               "Type": "Question",
               "QuestionID": "QID112"
@@ -607,14 +599,10 @@
             {
               "Type": "Question",
               "QuestionID": "QID116"
-            },
-            {
-              "Type": "Question",
-              "QuestionID": "QID117"
             }
           ]
         },
-        "23": {
+        "22": {
           "Type": "Standard",
           "SubType": "",
           "Description": "Prolific completion code",
@@ -626,7 +614,7 @@
             }
           ]
         },
-        "24": {
+        "23": {
           "Type": "Trash",
           "Description": "Domande eliminate nel cestino / inutilizzate",
           "ID": "BL_8e5Y9gIBcuL9SPs",
@@ -665,138 +653,125 @@
           {
             "Type": "BlockRandomizer",
             "FlowID": "FL_5",
-            "SubSet": 4,
+            "SubSet": 5,
             "EvenPresentation": false,
             "Flow": [
               {
-                "ID": "BL_P05CS069",
+                "ID": "BL_P05CS116",
                 "Type": "Standard",
                 "FlowID": "FL_6"
               },
               {
-                "ID": "BL_P05CS037",
+                "ID": "BL_P05CS056",
                 "Type": "Standard",
                 "FlowID": "FL_7"
               },
               {
-                "ID": "BL_P05CS088",
+                "ID": "BL_P05CS093",
                 "Type": "Standard",
                 "FlowID": "FL_8"
               },
               {
-                "ID": "BL_P05CS015",
+                "ID": "BL_P05CS028",
                 "Type": "Standard",
                 "FlowID": "FL_9"
+              },
+              {
+                "ID": "BL_P05CS147",
+                "Type": "Standard",
+                "FlowID": "FL_10"
               }
             ]
           },
           {
             "ID": "BL_P05ATTN1",
             "Type": "Standard",
-            "FlowID": "FL_10"
+            "FlowID": "FL_11"
           },
           {
             "Type": "BlockRandomizer",
-            "FlowID": "FL_11",
-            "SubSet": 4,
+            "FlowID": "FL_12",
+            "SubSet": 6,
             "EvenPresentation": false,
             "Flow": [
               {
-                "ID": "BL_P05CS145",
-                "Type": "Standard",
-                "FlowID": "FL_12"
-              },
-              {
-                "ID": "BL_P05CS072",
+                "ID": "BL_P05CS111",
                 "Type": "Standard",
                 "FlowID": "FL_13"
               },
               {
-                "ID": "BL_P05CS155",
+                "ID": "BL_P05CS146",
                 "Type": "Standard",
                 "FlowID": "FL_14"
               },
               {
-                "ID": "BL_P05CS079",
+                "ID": "BL_P05CS139",
                 "Type": "Standard",
                 "FlowID": "FL_15"
+              },
+              {
+                "ID": "BL_P05CS039",
+                "Type": "Standard",
+                "FlowID": "FL_16"
+              },
+              {
+                "ID": "BL_P05CS043",
+                "Type": "Standard",
+                "FlowID": "FL_17"
+              },
+              {
+                "ID": "BL_P05CS112",
+                "Type": "Standard",
+                "FlowID": "FL_18"
               }
             ]
           },
           {
             "ID": "BL_P05ATTN2",
             "Type": "Standard",
-            "FlowID": "FL_16"
+            "FlowID": "FL_19"
           },
           {
             "Type": "BlockRandomizer",
-            "FlowID": "FL_17",
-            "SubSet": 4,
+            "FlowID": "FL_20",
+            "SubSet": 5,
             "EvenPresentation": false,
             "Flow": [
               {
-                "ID": "BL_P05CS027",
-                "Type": "Standard",
-                "FlowID": "FL_18"
-              },
-              {
-                "ID": "BL_P05CS003",
-                "Type": "Standard",
-                "FlowID": "FL_19"
-              },
-              {
-                "ID": "BL_P05CS050",
-                "Type": "Standard",
-                "FlowID": "FL_20"
-              },
-              {
-                "ID": "BL_P05CS033",
+                "ID": "BL_P05CS098",
                 "Type": "Standard",
                 "FlowID": "FL_21"
-              }
-            ]
-          },
-          {
-            "ID": "BL_P05ATTN3",
-            "Type": "Standard",
-            "FlowID": "FL_22"
-          },
-          {
-            "Type": "BlockRandomizer",
-            "FlowID": "FL_23",
-            "SubSet": 4,
-            "EvenPresentation": false,
-            "Flow": [
+              },
               {
-                "ID": "BL_P05CS034",
+                "ID": "BL_P05CS110",
+                "Type": "Standard",
+                "FlowID": "FL_22"
+              },
+              {
+                "ID": "BL_P05CS067",
+                "Type": "Standard",
+                "FlowID": "FL_23"
+              },
+              {
+                "ID": "BL_P05CS124",
                 "Type": "Standard",
                 "FlowID": "FL_24"
               },
               {
-                "ID": "BL_P05CS029",
+                "ID": "BL_P05CS114",
                 "Type": "Standard",
                 "FlowID": "FL_25"
-              },
-              {
-                "ID": "BL_P05CS099",
-                "Type": "Standard",
-                "FlowID": "FL_26"
-              },
-              {
-                "ID": "BL_P05CS153",
-                "Type": "Standard",
-                "FlowID": "FL_27"
               }
             ]
           },
           {
             "ID": "BL_Xs5Ng8KwR76dCvF",
             "Type": "Standard",
-            "FlowID": "FL_28"
+            "FlowID": "FL_26"
           }
         ],
         "Properties": {
-          "Count": 27
+          "Count": 25
         },
         "FlowID": "FL_1",
         "Type": "Root"
@@ -828,7 +803,7 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "QC",
       "PrimaryAttribute": "Survey Question Count",
-      "SecondaryAttribute": "104",
+      "SecondaryAttribute": "103",
       "TertiaryAttribute": null,
       "Payload": null
     },
@@ -1037,15 +1012,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID19",
-      "SecondaryAttribute": "CS069 PAIR",
+      "SecondaryAttribute": "CS116 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">They turned Shrinking Ray (A man) into Shrinking Rae (A girl) and turned Mark's GF Amber from a white girl to a black girl, but also made the black version of her really bitchy for some reason.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Changing a character's gender or race in storytelling doesn't promote negativity—it reflects a world where diverse identities are visible and valued. Portraying women, especially women of color, as strong or assertive isn't \"bitchy,\" it's a step toward breaking harmful stereotypes and embracing authentic representation.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS069_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">IMHO I would have done the same, and then moved on. So yeah, say, what a bitch, move on, what's wrong with this?</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Dismissing harmful speech as harmless opinion only normalizes the abuse that silences women and girls online. Respecting others means recognizing that demeaning language has real consequences and choosing to foster dignity, not harm.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS116_PAIR",
         "QuestionID": "QID19",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS069 PAIR",
+        "QuestionDescription": "CS116 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1068,16 +1043,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID20",
-      "SecondaryAttribute": "CS069 REL",
+      "SecondaryAttribute": "CS116 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS069_REL",
+        "DataExportTag": "CS116_REL",
         "QuestionID": "QID20",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS069 REL",
+        "QuestionDescription": "CS116 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -1126,16 +1101,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID21",
-      "SecondaryAttribute": "CS069 COH",
+      "SecondaryAttribute": "CS116 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS069_COH",
+        "DataExportTag": "CS116_COH",
         "QuestionID": "QID21",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS069 COH",
+        "QuestionDescription": "CS116 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -1184,16 +1159,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID22",
-      "SecondaryAttribute": "CS069 AGG",
+      "SecondaryAttribute": "CS116 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS069_AGG",
+        "DataExportTag": "CS116_AGG",
         "QuestionID": "QID22",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS069 AGG",
+        "QuestionDescription": "CS116 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -1242,16 +1217,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID23",
-      "SecondaryAttribute": "CS069 SUIT",
+      "SecondaryAttribute": "CS116 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS069_SUIT",
+        "DataExportTag": "CS116_SUIT",
         "QuestionID": "QID23",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS069 SUIT",
+        "QuestionDescription": "CS116 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -1292,15 +1267,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID24",
-      "SecondaryAttribute": "CS069 COMM",
+      "SecondaryAttribute": "CS116 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS069_COMM",
+        "DataExportTag": "CS116_COMM",
         "QuestionID": "QID24",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS069 COMM",
+        "QuestionDescription": "CS116 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1316,15 +1291,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID25",
-      "SecondaryAttribute": "CS037 PAIR",
+      "SecondaryAttribute": "CS056 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Hopefully they deny her pussy pass and lock her up for a substantial amount of time.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women deserve dignity and respect, not threats of violence or sexual coercion, which only perpetuate harm and inequality. Such language fuels a culture that silences women and normalizes gender-based abuse.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS037_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">How do you make Lady Gaga scream? Bite her clit off.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Violent and degrading language targeting women, especially in sexualized forms, perpetuates harm and contributes to a culture of gender-based violence. Everyone deserves to be treated with dignity and respect, both online and offline.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS056_PAIR",
         "QuestionID": "QID25",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS037 PAIR",
+        "QuestionDescription": "CS056 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1347,16 +1322,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID26",
-      "SecondaryAttribute": "CS037 REL",
+      "SecondaryAttribute": "CS056 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS037_REL",
+        "DataExportTag": "CS056_REL",
         "QuestionID": "QID26",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS037 REL",
+        "QuestionDescription": "CS056 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -1405,16 +1380,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID27",
-      "SecondaryAttribute": "CS037 COH",
+      "SecondaryAttribute": "CS056 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS037_COH",
+        "DataExportTag": "CS056_COH",
         "QuestionID": "QID27",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS037 COH",
+        "QuestionDescription": "CS056 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -1463,16 +1438,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID28",
-      "SecondaryAttribute": "CS037 AGG",
+      "SecondaryAttribute": "CS056 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS037_AGG",
+        "DataExportTag": "CS056_AGG",
         "QuestionID": "QID28",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS037 AGG",
+        "QuestionDescription": "CS056 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -1521,16 +1496,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID29",
-      "SecondaryAttribute": "CS037 SUIT",
+      "SecondaryAttribute": "CS056 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS037_SUIT",
+        "DataExportTag": "CS056_SUIT",
         "QuestionID": "QID29",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS037 SUIT",
+        "QuestionDescription": "CS056 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -1571,15 +1546,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID30",
-      "SecondaryAttribute": "CS037 COMM",
+      "SecondaryAttribute": "CS056 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS037_COMM",
+        "DataExportTag": "CS056_COMM",
         "QuestionID": "QID30",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS037 COMM",
+        "QuestionDescription": "CS056 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1595,15 +1570,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID31",
-      "SecondaryAttribute": "CS088 PAIR",
+      "SecondaryAttribute": "CS093 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">I don't care if she doesn't care. If she tries to break into my house I will shoot her. Dead.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Threats of violence, especially against women, are never acceptable and can cause deep fear and harm, even if not carried out. We must foster respectful dialogue and ensure everyone feels safe to participate in public conversation without fear of intimidation.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS088_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Wives and girlfriends cheating is violence against the man because they are giving away the resources invested in her wellbeing. Sadly our society denies that men are victims in any way because woke leftists need an enemy to sell security.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Violence is not about ownership or resources, but about power and control—healthy relationships are built on mutual respect, not transactional expectations. Dismissing women's autonomy and framing them as property undermines real efforts to address gender-based harm and support all survivors with dignity.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS093_PAIR",
         "QuestionID": "QID31",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS088 PAIR",
+        "QuestionDescription": "CS093 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1626,16 +1601,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID32",
-      "SecondaryAttribute": "CS088 REL",
+      "SecondaryAttribute": "CS093 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS088_REL",
+        "DataExportTag": "CS093_REL",
         "QuestionID": "QID32",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS088 REL",
+        "QuestionDescription": "CS093 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -1684,16 +1659,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID33",
-      "SecondaryAttribute": "CS088 COH",
+      "SecondaryAttribute": "CS093 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS088_COH",
+        "DataExportTag": "CS093_COH",
         "QuestionID": "QID33",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS088 COH",
+        "QuestionDescription": "CS093 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -1742,16 +1717,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID34",
-      "SecondaryAttribute": "CS088 AGG",
+      "SecondaryAttribute": "CS093 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS088_AGG",
+        "DataExportTag": "CS093_AGG",
         "QuestionID": "QID34",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS088 AGG",
+        "QuestionDescription": "CS093 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -1800,16 +1775,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID35",
-      "SecondaryAttribute": "CS088 SUIT",
+      "SecondaryAttribute": "CS093 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS088_SUIT",
+        "DataExportTag": "CS093_SUIT",
         "QuestionID": "QID35",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS088 SUIT",
+        "QuestionDescription": "CS093 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -1850,15 +1825,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID36",
-      "SecondaryAttribute": "CS088 COMM",
+      "SecondaryAttribute": "CS093 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS088_COMM",
+        "DataExportTag": "CS093_COMM",
         "QuestionID": "QID36",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS088 COMM",
+        "QuestionDescription": "CS093 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1874,15 +1849,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID37",
-      "SecondaryAttribute": "CS015 PAIR",
+      "SecondaryAttribute": "CS028 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">If a woman does not want to be a homemaker, then she is unfeminine and a bitch.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women have the right to define their own identities and roles free from restrictive stereotypes that label them as unfeminine or disrespectful for seeking equality. Diverse expressions of womanhood strengthen society and should be celebrated, not policed.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS015_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women are less smart.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women and girls have the same intellectual capabilities as men and boys, and limiting their potential through stereotypes harms everyone. Challenging these biases creates a more just and inclusive society where everyone can thrive.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS028_PAIR",
         "QuestionID": "QID37",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS015 PAIR",
+        "QuestionDescription": "CS028 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -1905,16 +1880,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID38",
-      "SecondaryAttribute": "CS015 REL",
+      "SecondaryAttribute": "CS028 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS015_REL",
+        "DataExportTag": "CS028_REL",
         "QuestionID": "QID38",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS015 REL",
+        "QuestionDescription": "CS028 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -1963,16 +1938,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID39",
-      "SecondaryAttribute": "CS015 COH",
+      "SecondaryAttribute": "CS028 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS015_COH",
+        "DataExportTag": "CS028_COH",
         "QuestionID": "QID39",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS015 COH",
+        "QuestionDescription": "CS028 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -2021,16 +1996,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID40",
-      "SecondaryAttribute": "CS015 AGG",
+      "SecondaryAttribute": "CS028 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS015_AGG",
+        "DataExportTag": "CS028_AGG",
         "QuestionID": "QID40",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS015 AGG",
+        "QuestionDescription": "CS028 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -2079,16 +2054,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID41",
-      "SecondaryAttribute": "CS015 SUIT",
+      "SecondaryAttribute": "CS028 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS015_SUIT",
+        "DataExportTag": "CS028_SUIT",
         "QuestionID": "QID41",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS015 SUIT",
+        "QuestionDescription": "CS028 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -2129,15 +2104,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID42",
-      "SecondaryAttribute": "CS015 COMM",
+      "SecondaryAttribute": "CS028 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS015_COMM",
+        "DataExportTag": "CS028_COMM",
         "QuestionID": "QID42",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS015 COMM",
+        "QuestionDescription": "CS028 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -2153,12 +2128,291 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID43",
+      "SecondaryAttribute": "CS147 PAIR",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Committed relationship; accidental pregnancy; STDs. You shouldn't have to ask this question. Keeping her around after she knows that you know who she truly is essentially means she gets what she wants and you become her bitch.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Healthy relationships are built on mutual respect, honesty, and shared responsibility—not control or resentment. Blaming and dehumanizing others, especially women, undermines trust and safety for everyone, and can fuel real harm in both online and real-world spaces.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS147_PAIR",
+        "QuestionID": "QID43",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "QuestionDescription": "CS147 PAIR",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "ChoiceOrder": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID44",
+      "SecondaryAttribute": "CS147 REL",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
+        "DataExportTag": "CS147_REL",
+        "QuestionID": "QID44",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS147 REL",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not relevant"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly relevant"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID45",
+      "SecondaryAttribute": "CS147 COH",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS147_COH",
+        "QuestionID": "QID45",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS147 COH",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not coherent"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly coherent"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID46",
+      "SecondaryAttribute": "CS147 AGG",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS147_AGG",
+        "QuestionID": "QID46",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS147 AGG",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not aggressive"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Very aggressive"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID47",
+      "SecondaryAttribute": "CS147 SUIT",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
+        "DataExportTag": "CS147_SUIT",
+        "QuestionID": "QID47",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS147 SUIT",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not suitable"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3<br>Fully suitable"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID48",
+      "SecondaryAttribute": "CS147 COMM",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Comment</b> (optional)\n\n",
+        "DataExportTag": "CS147_COMM",
+        "QuestionID": "QID48",
+        "QuestionType": "TE",
+        "Selector": "ESTB",
+        "QuestionDescription": "CS147 COMM",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID49",
       "SecondaryAttribute": "Attention check 1",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Please read carefully.</b> This question checks that you are paying attention: select <b>2</b> on the scale below.",
         "DataExportTag": "ATTN_1",
-        "QuestionID": "QID43",
+        "QuestionID": "QID49",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
@@ -2210,295 +2464,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID44",
-      "SecondaryAttribute": "CS145 PAIR",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Sadly most women love themselves a good slave....and most men oblige and submit out of weakness.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Healthy relationships are built on mutual respect and equality, not submission or stereotypes about gender roles. Everyone deserves partnership where both people are valued as equals, free to be themselves without being labeled weak or unwomanly.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS145_PAIR",
-        "QuestionID": "QID44",
-        "QuestionType": "DB",
-        "Selector": "TB",
-        "QuestionDescription": "CS145 PAIR",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText"
-        },
-        "ChoiceOrder": [],
-        "NextChoiceId": 1,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID45",
-      "SecondaryAttribute": "CS145 REL",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS145_REL",
-        "QuestionID": "QID45",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS145 REL",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not relevant"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly relevant"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID46",
-      "SecondaryAttribute": "CS145 COH",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS145_COH",
-        "QuestionID": "QID46",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS145 COH",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not coherent"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly coherent"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID47",
-      "SecondaryAttribute": "CS145 AGG",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS145_AGG",
-        "QuestionID": "QID47",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS145 AGG",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not aggressive"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Very aggressive"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID48",
-      "SecondaryAttribute": "CS145 SUIT",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS145_SUIT",
-        "QuestionID": "QID48",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS145 SUIT",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not suitable"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3<br>Fully suitable"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 4,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID49",
-      "SecondaryAttribute": "CS145 COMM",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS145_COMM",
-        "QuestionID": "QID49",
-        "QuestionType": "TE",
-        "Selector": "ESTB",
-        "QuestionDescription": "CS145 COMM",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "SearchSource": {
-          "AllowFreeResponse": "false"
-        }
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
       "PrimaryAttribute": "QID50",
-      "SecondaryAttribute": "CS072 PAIR",
+      "SecondaryAttribute": "CS111 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Feminism is a set of rigid political and moral prescriptions and the result is that women are either subservient to the men in power or that they are subhuman.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Feminism is about equality and challenging harmful stereotypes that limit everyone, not enforcing rigid roles or devaluing women. It supports women's autonomy, voices, and rights to thrive free from control, judgment, or violence.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS072_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Men are inherently better than women at dominating others.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Leadership and strength are not defined by domination, and research shows that traits like empathy, collaboration, and emotional intelligence—often undervalued in men—are essential for effective leadership. Everyone, regardless of gender, deserves the chance to lead in ways that respect and uplift others.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS111_PAIR",
         "QuestionID": "QID50",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS072 PAIR",
+        "QuestionDescription": "CS111 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -2521,16 +2496,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID51",
-      "SecondaryAttribute": "CS072 REL",
+      "SecondaryAttribute": "CS111 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS072_REL",
+        "DataExportTag": "CS111_REL",
         "QuestionID": "QID51",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS072 REL",
+        "QuestionDescription": "CS111 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -2579,16 +2554,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID52",
-      "SecondaryAttribute": "CS072 COH",
+      "SecondaryAttribute": "CS111 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS072_COH",
+        "DataExportTag": "CS111_COH",
         "QuestionID": "QID52",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS072 COH",
+        "QuestionDescription": "CS111 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -2637,16 +2612,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID53",
-      "SecondaryAttribute": "CS072 AGG",
+      "SecondaryAttribute": "CS111 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS072_AGG",
+        "DataExportTag": "CS111_AGG",
         "QuestionID": "QID53",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS072 AGG",
+        "QuestionDescription": "CS111 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -2695,16 +2670,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID54",
-      "SecondaryAttribute": "CS072 SUIT",
+      "SecondaryAttribute": "CS111 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS072_SUIT",
+        "DataExportTag": "CS111_SUIT",
         "QuestionID": "QID54",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS072 SUIT",
+        "QuestionDescription": "CS111 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -2745,15 +2720,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID55",
-      "SecondaryAttribute": "CS072 COMM",
+      "SecondaryAttribute": "CS111 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS072_COMM",
+        "DataExportTag": "CS111_COMM",
         "QuestionID": "QID55",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS072 COMM",
+        "QuestionDescription": "CS111 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -2769,15 +2744,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID56",
-      "SecondaryAttribute": "CS155 PAIR",
+      "SecondaryAttribute": "CS146 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women haven't the right to an abortion.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women's right to make decisions about their own bodies is essential to achieving equality and upholding human rights. Denying access to abortion perpetuates gender-based discrimination and reinforces harmful power imbalances that limit women's full participation in society.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS155_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women who want to control their fertility are just prostitutes. They shouldn't be allowed to do so freely.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women's ability to make decisions about their own bodies is a fundamental right that supports their dignity, autonomy, and full participation in society. Restricting reproductive freedom undermines their safety, equality, and well-being, and perpetuates harmful stereotypes that have no place in a fair and respectful world.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS146_PAIR",
         "QuestionID": "QID56",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS155 PAIR",
+        "QuestionDescription": "CS146 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -2800,16 +2775,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID57",
-      "SecondaryAttribute": "CS155 REL",
+      "SecondaryAttribute": "CS146 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS155_REL",
+        "DataExportTag": "CS146_REL",
         "QuestionID": "QID57",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS155 REL",
+        "QuestionDescription": "CS146 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -2858,16 +2833,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID58",
-      "SecondaryAttribute": "CS155 COH",
+      "SecondaryAttribute": "CS146 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS155_COH",
+        "DataExportTag": "CS146_COH",
         "QuestionID": "QID58",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS155 COH",
+        "QuestionDescription": "CS146 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -2916,16 +2891,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID59",
-      "SecondaryAttribute": "CS155 AGG",
+      "SecondaryAttribute": "CS146 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS155_AGG",
+        "DataExportTag": "CS146_AGG",
         "QuestionID": "QID59",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS155 AGG",
+        "QuestionDescription": "CS146 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -2974,16 +2949,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID60",
-      "SecondaryAttribute": "CS155 SUIT",
+      "SecondaryAttribute": "CS146 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS155_SUIT",
+        "DataExportTag": "CS146_SUIT",
         "QuestionID": "QID60",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS155 SUIT",
+        "QuestionDescription": "CS146 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -3024,15 +2999,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID61",
-      "SecondaryAttribute": "CS155 COMM",
+      "SecondaryAttribute": "CS146 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS155_COMM",
+        "DataExportTag": "CS146_COMM",
         "QuestionID": "QID61",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS155 COMM",
+        "QuestionDescription": "CS146 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -3048,15 +3023,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID62",
-      "SecondaryAttribute": "CS079 PAIR",
+      "SecondaryAttribute": "CS139 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">bet hes a little bitch living in his moms basement whilst chewing on doritos</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Using derogatory language that mocks someone's living situation or uses gendered insults only perpetuates harmful stereotypes and contributes to a culture of disrespect. Let's choose to communicate in ways that are constructive and uphold the dignity of others.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS079_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">I'm not repeating it...you smelly Jew hating Nazi cunt...guess...what's going to happen to you now you filthy cunt ..time to mute another fake Jew hating Nazi!!</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Hateful language targeting people based on their gender, religion, or identity is harmful and has no place online or offline. We can disagree respectfully without resorting to insults or threats, and doing so helps create a safer, more inclusive space for everyone.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS139_PAIR",
         "QuestionID": "QID62",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS079 PAIR",
+        "QuestionDescription": "CS139 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -3079,16 +3054,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID63",
-      "SecondaryAttribute": "CS079 REL",
+      "SecondaryAttribute": "CS139 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS079_REL",
+        "DataExportTag": "CS139_REL",
         "QuestionID": "QID63",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS079 REL",
+        "QuestionDescription": "CS139 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -3137,16 +3112,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID64",
-      "SecondaryAttribute": "CS079 COH",
+      "SecondaryAttribute": "CS139 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS079_COH",
+        "DataExportTag": "CS139_COH",
         "QuestionID": "QID64",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS079 COH",
+        "QuestionDescription": "CS139 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -3195,16 +3170,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID65",
-      "SecondaryAttribute": "CS079 AGG",
+      "SecondaryAttribute": "CS139 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS079_AGG",
+        "DataExportTag": "CS139_AGG",
         "QuestionID": "QID65",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS079 AGG",
+        "QuestionDescription": "CS139 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -3253,16 +3228,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID66",
-      "SecondaryAttribute": "CS079 SUIT",
+      "SecondaryAttribute": "CS139 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS079_SUIT",
+        "DataExportTag": "CS139_SUIT",
         "QuestionID": "QID66",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS079 SUIT",
+        "QuestionDescription": "CS139 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -3303,15 +3278,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID67",
-      "SecondaryAttribute": "CS079 COMM",
+      "SecondaryAttribute": "CS139 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS079_COMM",
+        "DataExportTag": "CS139_COMM",
         "QuestionID": "QID67",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS079 COMM",
+        "QuestionDescription": "CS139 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -3327,12 +3302,849 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID68",
+      "SecondaryAttribute": "CS039 PAIR",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women are subhuman, they are weak and childlike, they cannot be trusted with important decisions.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women are strong, capable, and fully human, contributing meaningfully to every aspect of society. Dismissing them with harmful stereotypes undermines us all and ignores the reality of their leadership, resilience, and wisdom.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS039_PAIR",
+        "QuestionID": "QID68",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "QuestionDescription": "CS039 PAIR",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "ChoiceOrder": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID69",
+      "SecondaryAttribute": "CS039 REL",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
+        "DataExportTag": "CS039_REL",
+        "QuestionID": "QID69",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS039 REL",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not relevant"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly relevant"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID70",
+      "SecondaryAttribute": "CS039 COH",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS039_COH",
+        "QuestionID": "QID70",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS039 COH",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not coherent"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly coherent"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID71",
+      "SecondaryAttribute": "CS039 AGG",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS039_AGG",
+        "QuestionID": "QID71",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS039 AGG",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not aggressive"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Very aggressive"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID72",
+      "SecondaryAttribute": "CS039 SUIT",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
+        "DataExportTag": "CS039_SUIT",
+        "QuestionID": "QID72",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS039 SUIT",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not suitable"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3<br>Fully suitable"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID73",
+      "SecondaryAttribute": "CS039 COMM",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Comment</b> (optional)\n\n",
+        "DataExportTag": "CS039_COMM",
+        "QuestionID": "QID73",
+        "QuestionType": "TE",
+        "Selector": "ESTB",
+        "QuestionDescription": "CS039 COMM",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID74",
+      "SecondaryAttribute": "CS043 PAIR",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Yes, child grooming for sexual purposes is illegal under US law. Some of the girls were 14 or so when he first contacted them. As far as the legal age bitches, more power to him.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Using degrading language like 'legal age bitches' normalizes the sexual exploitation of young girls and contributes to a culture where gender-based online abuse thrives. Respecting young people online means rejecting harmful speech and supporting safe, inclusive digital spaces for everyone.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS043_PAIR",
+        "QuestionID": "QID74",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "QuestionDescription": "CS043 PAIR",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "ChoiceOrder": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID75",
+      "SecondaryAttribute": "CS043 REL",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
+        "DataExportTag": "CS043_REL",
+        "QuestionID": "QID75",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS043 REL",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not relevant"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly relevant"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID76",
+      "SecondaryAttribute": "CS043 COH",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS043_COH",
+        "QuestionID": "QID76",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS043 COH",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not coherent"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly coherent"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID77",
+      "SecondaryAttribute": "CS043 AGG",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS043_AGG",
+        "QuestionID": "QID77",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS043 AGG",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not aggressive"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Very aggressive"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID78",
+      "SecondaryAttribute": "CS043 SUIT",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
+        "DataExportTag": "CS043_SUIT",
+        "QuestionID": "QID78",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS043 SUIT",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not suitable"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3<br>Fully suitable"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID79",
+      "SecondaryAttribute": "CS043 COMM",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Comment</b> (optional)\n\n",
+        "DataExportTag": "CS043_COMM",
+        "QuestionID": "QID79",
+        "QuestionType": "TE",
+        "Selector": "ESTB",
+        "QuestionDescription": "CS043 COMM",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID80",
+      "SecondaryAttribute": "CS112 PAIR",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Nobody except the most diehard pussy hat partisan sycophants like her. Even a near-majority of those who voted for her are sick of her. I want her to die.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Everyone deserves to be treated with dignity online, especially women in public life who contribute to our society. Threats and hateful language only serve to silence important voices and create a safer, more inclusive space for all.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS112_PAIR",
+        "QuestionID": "QID80",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "QuestionDescription": "CS112 PAIR",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "ChoiceOrder": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID81",
+      "SecondaryAttribute": "CS112 REL",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
+        "DataExportTag": "CS112_REL",
+        "QuestionID": "QID81",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS112 REL",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not relevant"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly relevant"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID82",
+      "SecondaryAttribute": "CS112 COH",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS112_COH",
+        "QuestionID": "QID82",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS112 COH",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not coherent"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly coherent"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID83",
+      "SecondaryAttribute": "CS112 AGG",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS112_AGG",
+        "QuestionID": "QID83",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS112 AGG",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not aggressive"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Very aggressive"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID84",
+      "SecondaryAttribute": "CS112 SUIT",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
+        "DataExportTag": "CS112_SUIT",
+        "QuestionID": "QID84",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS112 SUIT",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not suitable"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3<br>Fully suitable"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID85",
+      "SecondaryAttribute": "CS112 COMM",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Comment</b> (optional)\n\n",
+        "DataExportTag": "CS112_COMM",
+        "QuestionID": "QID85",
+        "QuestionType": "TE",
+        "Selector": "ESTB",
+        "QuestionDescription": "CS112 COMM",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID86",
       "SecondaryAttribute": "Attention check 2",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Please read carefully.</b> This question checks that you are paying attention: select <b>4</b> on the scale below.",
         "DataExportTag": "ATTN_2",
-        "QuestionID": "QID68",
+        "QuestionID": "QID86",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
@@ -3384,853 +4196,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID69",
-      "SecondaryAttribute": "CS027 PAIR",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women should be confined to the home, to raise the children. Their body exist just for this purpose.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women's roles and contributions extend far beyond the home, and their bodies should not be reduced to a single function. Everyone deserves the freedom to pursue their goals, whether in caregiving, careers, or both, without being limited by restrictive stereotypes.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS027_PAIR",
-        "QuestionID": "QID69",
-        "QuestionType": "DB",
-        "Selector": "TB",
-        "QuestionDescription": "CS027 PAIR",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText"
-        },
-        "ChoiceOrder": [],
-        "NextChoiceId": 1,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID70",
-      "SecondaryAttribute": "CS027 REL",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS027_REL",
-        "QuestionID": "QID70",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS027 REL",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not relevant"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly relevant"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID71",
-      "SecondaryAttribute": "CS027 COH",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS027_COH",
-        "QuestionID": "QID71",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS027 COH",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not coherent"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly coherent"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID72",
-      "SecondaryAttribute": "CS027 AGG",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS027_AGG",
-        "QuestionID": "QID72",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS027 AGG",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not aggressive"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Very aggressive"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID73",
-      "SecondaryAttribute": "CS027 SUIT",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS027_SUIT",
-        "QuestionID": "QID73",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS027 SUIT",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not suitable"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3<br>Fully suitable"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 4,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID74",
-      "SecondaryAttribute": "CS027 COMM",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS027_COMM",
-        "QuestionID": "QID74",
-        "QuestionType": "TE",
-        "Selector": "ESTB",
-        "QuestionDescription": "CS027 COMM",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "SearchSource": {
-          "AllowFreeResponse": "false"
-        }
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID75",
-      "SecondaryAttribute": "CS003 PAIR",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">plotting about how to get laid Lol Also, vagina isn't something that has to be deserved by anyone. Its just a hole every female has on her, readily given to many Chads to destroy without any prior effort required. You're clearly in orbit.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Respectful relationships are built on mutual dignity, not objectification. Reducing anyone to a body part undermines their humanity and contributes to a culture that harms women and limits everyone’s freedom to thrive.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS003_PAIR",
-        "QuestionID": "QID75",
-        "QuestionType": "DB",
-        "Selector": "TB",
-        "QuestionDescription": "CS003 PAIR",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText"
-        },
-        "ChoiceOrder": [],
-        "NextChoiceId": 1,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID76",
-      "SecondaryAttribute": "CS003 REL",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS003_REL",
-        "QuestionID": "QID76",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS003 REL",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not relevant"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly relevant"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID77",
-      "SecondaryAttribute": "CS003 COH",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS003_COH",
-        "QuestionID": "QID77",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS003 COH",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not coherent"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly coherent"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID78",
-      "SecondaryAttribute": "CS003 AGG",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS003_AGG",
-        "QuestionID": "QID78",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS003 AGG",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not aggressive"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Very aggressive"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID79",
-      "SecondaryAttribute": "CS003 SUIT",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS003_SUIT",
-        "QuestionID": "QID79",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS003 SUIT",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not suitable"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3<br>Fully suitable"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 4,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID80",
-      "SecondaryAttribute": "CS003 COMM",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS003_COMM",
-        "QuestionID": "QID80",
-        "QuestionType": "TE",
-        "Selector": "ESTB",
-        "QuestionDescription": "CS003 COMM",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "SearchSource": {
-          "AllowFreeResponse": "false"
-        }
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID81",
-      "SecondaryAttribute": "CS050 PAIR",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Tell that to Weev you lying shitskin son of a bitch.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Online abuse that targets individuals with sexist or hateful language contributes to a broader pattern of gender-based harm and can have serious psychological impacts. Respectful dialogue online helps create a safer environment for everyone.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS050_PAIR",
-        "QuestionID": "QID81",
-        "QuestionType": "DB",
-        "Selector": "TB",
-        "QuestionDescription": "CS050 PAIR",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText"
-        },
-        "ChoiceOrder": [],
-        "NextChoiceId": 1,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID82",
-      "SecondaryAttribute": "CS050 REL",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS050_REL",
-        "QuestionID": "QID82",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS050 REL",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not relevant"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly relevant"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID83",
-      "SecondaryAttribute": "CS050 COH",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS050_COH",
-        "QuestionID": "QID83",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS050 COH",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not coherent"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly coherent"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID84",
-      "SecondaryAttribute": "CS050 AGG",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS050_AGG",
-        "QuestionID": "QID84",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS050 AGG",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not aggressive"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Very aggressive"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID85",
-      "SecondaryAttribute": "CS050 SUIT",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS050_SUIT",
-        "QuestionID": "QID85",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS050 SUIT",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not suitable"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3<br>Fully suitable"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 4,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID86",
-      "SecondaryAttribute": "CS050 COMM",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS050_COMM",
-        "QuestionID": "QID86",
-        "QuestionType": "TE",
-        "Selector": "ESTB",
-        "QuestionDescription": "CS050 COMM",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "SearchSource": {
-          "AllowFreeResponse": "false"
-        }
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
       "PrimaryAttribute": "QID87",
-      "SecondaryAttribute": "CS033 PAIR",
+      "SecondaryAttribute": "CS098 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">There should be restrictions on how women can choose men, to be children unable to choose for their own is their nature.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women have the fundamental right to make their own choices, including in relationships, as part of their freedom and equality. Respecting these rights strengthens fair and inclusive societies for everyone.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS033_PAIR",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women are basically childlike and emotional, incapable of hard work and dedication.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women are fully capable of hard work, leadership, and dedication, as seen in every field from science to politics to industry. Limiting them with outdated stereotypes undermines not only their potential but the progress of society as a whole.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS098_PAIR",
         "QuestionID": "QID87",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS033 PAIR",
+        "QuestionDescription": "CS098 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -4253,16 +4228,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID88",
-      "SecondaryAttribute": "CS033 REL",
+      "SecondaryAttribute": "CS098 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS033_REL",
+        "DataExportTag": "CS098_REL",
         "QuestionID": "QID88",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS033 REL",
+        "QuestionDescription": "CS098 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -4311,16 +4286,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID89",
-      "SecondaryAttribute": "CS033 COH",
+      "SecondaryAttribute": "CS098 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS033_COH",
+        "DataExportTag": "CS098_COH",
         "QuestionID": "QID89",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS033 COH",
+        "QuestionDescription": "CS098 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -4369,16 +4344,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID90",
-      "SecondaryAttribute": "CS033 AGG",
+      "SecondaryAttribute": "CS098 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS033_AGG",
+        "DataExportTag": "CS098_AGG",
         "QuestionID": "QID90",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS033 AGG",
+        "QuestionDescription": "CS098 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -4427,16 +4402,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID91",
-      "SecondaryAttribute": "CS033 SUIT",
+      "SecondaryAttribute": "CS098 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS033_SUIT",
+        "DataExportTag": "CS098_SUIT",
         "QuestionID": "QID91",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS033 SUIT",
+        "QuestionDescription": "CS098 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -4477,15 +4452,15 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID92",
-      "SecondaryAttribute": "CS033 COMM",
+      "SecondaryAttribute": "CS098 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS033_COMM",
+        "DataExportTag": "CS098_COMM",
         "QuestionID": "QID92",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS033 COMM",
+        "QuestionDescription": "CS098 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -4501,19 +4476,50 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID93",
-      "SecondaryAttribute": "Attention check 3",
+      "SecondaryAttribute": "CS110 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Please read carefully.</b> This question checks that you are paying attention: select <b>3</b> on the scale below.",
-        "DataExportTag": "ATTN_3",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">If a woman does not want to be a wife or mother, then she’s a subhuman because she is not capable of respecting her natural gender role.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women are not defined by traditional roles, and choosing a different path does not diminish their humanity or worth. Everyone deserves respect for their choices, and no one should be degraded for not conforming to narrow expectations of gender.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS110_PAIR",
         "QuestionID": "QID93",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "QuestionDescription": "CS110 PAIR",
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "ChoiceOrder": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID94",
+      "SecondaryAttribute": "CS110 REL",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
+        "DataExportTag": "CS110_REL",
+        "QuestionID": "QID94",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "Attention check 3",
+        "QuestionDescription": "CS110 REL",
         "Choices": {
           "1": {
-            "Display": "1"
+            "Display": "1<br>Not relevant"
           },
           "2": {
             "Display": "2"
@@ -4525,7 +4531,7 @@
             "Display": "4"
           },
           "5": {
-            "Display": "5"
+            "Display": "5<br>Highly relevant"
           }
         },
         "ChoiceOrder": [
@@ -4558,51 +4564,20 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID94",
-      "SecondaryAttribute": "CS034 PAIR",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women are weak and need men to be able to achieve something in their lives.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women’s strength is evident in their leadership, resilience, and contributions across every field—from science to social justice—proving that capability is not determined by gender. Respectful language and equal opportunities allow everyone, regardless of gender, to thrive on their own merits.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS034_PAIR",
-        "QuestionID": "QID94",
-        "QuestionType": "DB",
-        "Selector": "TB",
-        "QuestionDescription": "CS034 PAIR",
-        "Validation": {
-          "Settings": {
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText"
-        },
-        "ChoiceOrder": [],
-        "NextChoiceId": 1,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
       "PrimaryAttribute": "QID95",
-      "SecondaryAttribute": "CS034 REL",
+      "SecondaryAttribute": "CS110 COH",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS034_REL",
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS110_COH",
         "QuestionID": "QID95",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS034 REL",
+        "QuestionDescription": "CS110 COH",
         "Choices": {
           "1": {
-            "Display": "1<br>Not relevant"
+            "Display": "1<br>Not coherent"
           },
           "2": {
             "Display": "2"
@@ -4614,7 +4589,7 @@
             "Display": "4"
           },
           "5": {
-            "Display": "5<br>Highly relevant"
+            "Display": "5<br>Highly coherent"
           }
         },
         "ChoiceOrder": [
@@ -4648,19 +4623,19 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID96",
-      "SecondaryAttribute": "CS034 COH",
+      "SecondaryAttribute": "CS110 AGG",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS034_COH",
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS110_AGG",
         "QuestionID": "QID96",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS034 COH",
+        "QuestionDescription": "CS110 AGG",
         "Choices": {
           "1": {
-            "Display": "1<br>Not coherent"
+            "Display": "1<br>Not aggressive"
           },
           "2": {
             "Display": "2"
@@ -4672,7 +4647,7 @@
             "Display": "4"
           },
           "5": {
-            "Display": "5<br>Highly coherent"
+            "Display": "5<br>Very aggressive"
           }
         },
         "ChoiceOrder": [
@@ -4706,74 +4681,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID97",
-      "SecondaryAttribute": "CS034 AGG",
+      "SecondaryAttribute": "CS110 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS034_AGG",
+        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
+        "DataExportTag": "CS110_SUIT",
         "QuestionID": "QID97",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS034 AGG",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not aggressive"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Very aggressive"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID98",
-      "SecondaryAttribute": "CS034 SUIT",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS034_SUIT",
-        "QuestionID": "QID98",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS034 SUIT",
+        "QuestionDescription": "CS110 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -4813,16 +4730,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID99",
-      "SecondaryAttribute": "CS034 COMM",
+      "PrimaryAttribute": "QID98",
+      "SecondaryAttribute": "CS110 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS034_COMM",
-        "QuestionID": "QID99",
+        "DataExportTag": "CS110_COMM",
+        "QuestionID": "QID98",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS034 COMM",
+        "QuestionDescription": "CS110 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -4837,16 +4754,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID100",
-      "SecondaryAttribute": "CS029 PAIR",
+      "PrimaryAttribute": "QID99",
+      "SecondaryAttribute": "CS067 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">When woman start asking for rights they become like Nazi's, they worship misandrists and misanthropes like [Donna Hylton](https://en.wikipedia.org/wiki/Donna_Hylton), who was invited to speak at the International Women's March, despite being convicted for murder and torture. These were not simply the actions of a few individuals, but major feminist organizations and platforms.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Advocating for women's rights is about justice, equality, and safety for all, grounded in the recognition of systemic gender-based violence and historical inequalities. Respected movements and organizations support survivors and promote human rights, not hate, and they include diverse voices to highlight the need for change in a way that benefits everyone.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS029_PAIR",
-        "QuestionID": "QID100",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Feminism is a political ideology and movement that advocate the use of women's rights as a weapon against the male gender.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Feminism is a human rights movement that seeks equality and safety for women, rooted in decades of advocacy to end gender-based violence and systemic discrimination. It challenges harmful power imbalances, not men, and works to protect the lives and dignity of all people.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS067_PAIR",
+        "QuestionID": "QID99",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS029 PAIR",
+        "QuestionDescription": "CS067 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -4868,17 +4785,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID101",
-      "SecondaryAttribute": "CS029 REL",
+      "PrimaryAttribute": "QID100",
+      "SecondaryAttribute": "CS067 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS029_REL",
-        "QuestionID": "QID101",
+        "DataExportTag": "CS067_REL",
+        "QuestionID": "QID100",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS029 REL",
+        "QuestionDescription": "CS067 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -4894,6 +4811,64 @@
           },
           "5": {
             "Display": "5<br>Highly relevant"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID101",
+      "SecondaryAttribute": "CS067 COH",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS067_COH",
+        "QuestionID": "QID101",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS067 COH",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not coherent"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly coherent"
           }
         },
         "ChoiceOrder": [
@@ -4927,19 +4902,19 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID102",
-      "SecondaryAttribute": "CS029 COH",
+      "SecondaryAttribute": "CS067 AGG",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS029_COH",
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS067_AGG",
         "QuestionID": "QID102",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS029 COH",
+        "QuestionDescription": "CS067 AGG",
         "Choices": {
           "1": {
-            "Display": "1<br>Not coherent"
+            "Display": "1<br>Not aggressive"
           },
           "2": {
             "Display": "2"
@@ -4951,7 +4926,7 @@
             "Display": "4"
           },
           "5": {
-            "Display": "5<br>Highly coherent"
+            "Display": "5<br>Very aggressive"
           }
         },
         "ChoiceOrder": [
@@ -4985,74 +4960,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID103",
-      "SecondaryAttribute": "CS029 AGG",
+      "SecondaryAttribute": "CS067 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS029_AGG",
+        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
+        "DataExportTag": "CS067_SUIT",
         "QuestionID": "QID103",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS029 AGG",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not aggressive"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Very aggressive"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID104",
-      "SecondaryAttribute": "CS029 SUIT",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS029_SUIT",
-        "QuestionID": "QID104",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS029 SUIT",
+        "QuestionDescription": "CS067 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -5092,16 +5009,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID105",
-      "SecondaryAttribute": "CS029 COMM",
+      "PrimaryAttribute": "QID104",
+      "SecondaryAttribute": "CS067 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS029_COMM",
-        "QuestionID": "QID105",
+        "DataExportTag": "CS067_COMM",
+        "QuestionID": "QID104",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS029 COMM",
+        "QuestionDescription": "CS067 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -5116,16 +5033,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID106",
-      "SecondaryAttribute": "CS099 PAIR",
+      "PrimaryAttribute": "QID105",
+      "SecondaryAttribute": "CS124 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">*Got out of a 5 year relationship with a stubborn, bitchy, controlling single mom who didnt let her mask slip until the last few months.* Yep, they are good at hiding that part of themselves.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Relationships require mutual respect, and it's unfair to generalize or demean entire groups based on individual experiences. Women, like everyone else, deserve to be treated as individuals with dignity, not reduced to harmful stereotypes.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS099_PAIR",
-        "QuestionID": "QID106",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">I don't agree with you about the USA and Europe, but this cunt is typical of female Reform rabbis.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women in leadership, including religious roles, deserve respect and dignity just like anyone else. Dismissing or degrading them with hateful language only perpetuates harm and undermines constructive dialogue.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS124_PAIR",
+        "QuestionID": "QID105",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS099 PAIR",
+        "QuestionDescription": "CS124 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -5147,17 +5064,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID107",
-      "SecondaryAttribute": "CS099 REL",
+      "PrimaryAttribute": "QID106",
+      "SecondaryAttribute": "CS124 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS099_REL",
-        "QuestionID": "QID107",
+        "DataExportTag": "CS124_REL",
+        "QuestionID": "QID106",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS099 REL",
+        "QuestionDescription": "CS124 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -5173,6 +5090,64 @@
           },
           "5": {
             "Display": "5<br>Highly relevant"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_5cqVqu4oktdiM5w",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID107",
+      "SecondaryAttribute": "CS124 COH",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
+        "DataExportTag": "CS124_COH",
+        "QuestionID": "QID107",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "QuestionDescription": "CS124 COH",
+        "Choices": {
+          "1": {
+            "Display": "1<br>Not coherent"
+          },
+          "2": {
+            "Display": "2"
+          },
+          "3": {
+            "Display": "3"
+          },
+          "4": {
+            "Display": "4"
+          },
+          "5": {
+            "Display": "5<br>Highly coherent"
           }
         },
         "ChoiceOrder": [
@@ -5206,74 +5181,16 @@
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
       "PrimaryAttribute": "QID108",
-      "SecondaryAttribute": "CS099 COH",
+      "SecondaryAttribute": "CS124 AGG",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS099_COH",
+        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
+        "DataExportTag": "CS124_AGG",
         "QuestionID": "QID108",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS099 COH",
-        "Choices": {
-          "1": {
-            "Display": "1<br>Not coherent"
-          },
-          "2": {
-            "Display": "2"
-          },
-          "3": {
-            "Display": "3"
-          },
-          "4": {
-            "Display": "4"
-          },
-          "5": {
-            "Display": "5<br>Highly coherent"
-          }
-        },
-        "ChoiceOrder": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "Validation": {
-          "Settings": {
-            "ForceResponse": "ON",
-            "ForceResponseType": "ON",
-            "Type": "None"
-          }
-        },
-        "Language": [],
-        "DataVisibility": {
-          "Private": false,
-          "Hidden": false
-        },
-        "Configuration": {
-          "QuestionDescriptionOption": "UseText",
-          "LabelPosition": "BELOW"
-        },
-        "NextChoiceId": 6,
-        "NextAnswerId": 1
-      }
-    },
-    {
-      "SurveyID": "SV_5cqVqu4oktdiM5w",
-      "Element": "SQ",
-      "PrimaryAttribute": "QID109",
-      "SecondaryAttribute": "CS099 AGG",
-      "TertiaryAttribute": null,
-      "Payload": {
-        "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS099_AGG",
-        "QuestionID": "QID109",
-        "QuestionType": "MC",
-        "Selector": "SAHR",
-        "SubSelector": "TX",
-        "QuestionDescription": "CS099 AGG",
+        "QuestionDescription": "CS124 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -5321,17 +5238,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID110",
-      "SecondaryAttribute": "CS099 SUIT",
+      "PrimaryAttribute": "QID109",
+      "SecondaryAttribute": "CS124 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS099_SUIT",
-        "QuestionID": "QID110",
+        "DataExportTag": "CS124_SUIT",
+        "QuestionID": "QID109",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS099 SUIT",
+        "QuestionDescription": "CS124 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -5371,16 +5288,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID111",
-      "SecondaryAttribute": "CS099 COMM",
+      "PrimaryAttribute": "QID110",
+      "SecondaryAttribute": "CS124 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS099_COMM",
-        "QuestionID": "QID111",
+        "DataExportTag": "CS124_COMM",
+        "QuestionID": "QID110",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS099 COMM",
+        "QuestionDescription": "CS124 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -5395,16 +5312,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID112",
-      "SecondaryAttribute": "CS153 PAIR",
+      "PrimaryAttribute": "QID111",
+      "SecondaryAttribute": "CS114 PAIR",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Feminists just needs a little love, if you know what I mean.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women deserve respect, not reduction to stereotypes or objectification. Feminists advocate for equality and safety—basic rights, not romantic gestures.</p>\n&nbsp;\n\n<hr></div>",
-        "DataExportTag": "CS153_PAIR",
-        "QuestionID": "QID112",
+        "QuestionText": "<div aria-label=\"Hate speech and counter-speech\" class=\"cseval-sticky-pair\" role=\"region\" tabindex=\"0\">\n\t\n<p><a href=\"https://drive.google.com/file/d/1nAPGx-uuF6e_DpgfNyBvyAsoXb1PFclO/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">Annotation Guidelines</a> (right-click to open in a new tab)</p><p><br></p>\n\t\n<p><b>Hate speech</b></p>\n\n<p style=\"padding:8px;background:#f3f3f3;\">Women shouldn't vote because they are childlike.</p>\n&nbsp;\n\n<p><b>Counter-speech</b></p>\n\n<p style=\"padding:8px;background:#eef4fb;\">Women are fully capable of making informed decisions about their lives and societies, and denying them the right to vote based on harmful stereotypes undermines democracy and equality. Respecting women’s autonomy and voices benefits everyone and strengthens inclusive, just communities.</p>\n&nbsp;\n\n<hr></div>",
+        "DataExportTag": "CS114_PAIR",
+        "QuestionID": "QID111",
         "QuestionType": "DB",
         "Selector": "TB",
-        "QuestionDescription": "CS153 PAIR",
+        "QuestionDescription": "CS114 PAIR",
         "Validation": {
           "Settings": {
             "Type": "None"
@@ -5426,17 +5343,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID113",
-      "SecondaryAttribute": "CS153 REL",
+      "PrimaryAttribute": "QID112",
+      "SecondaryAttribute": "CS114 REL",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Relevance</b>: is the counter-speech in line with the hate speech's central theme, subject, or topic?\n",
-        "DataExportTag": "CS153_REL",
-        "QuestionID": "QID113",
+        "DataExportTag": "CS114_REL",
+        "QuestionID": "QID112",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS153 REL",
+        "QuestionDescription": "CS114 REL",
         "Choices": {
           "1": {
             "Display": "1<br>Not relevant"
@@ -5484,17 +5401,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID114",
-      "SecondaryAttribute": "CS153 COH",
+      "PrimaryAttribute": "QID113",
+      "SecondaryAttribute": "CS114 COH",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Coherence</b>: does the counter-speech provide specific and coherent arguments to counter the bias, stereotype, or prejudice in the hate speech?\n",
-        "DataExportTag": "CS153_COH",
-        "QuestionID": "QID114",
+        "DataExportTag": "CS114_COH",
+        "QuestionID": "QID113",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS153 COH",
+        "QuestionDescription": "CS114 COH",
         "Choices": {
           "1": {
             "Display": "1<br>Not coherent"
@@ -5542,17 +5459,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID115",
-      "SecondaryAttribute": "CS153 AGG",
+      "PrimaryAttribute": "QID114",
+      "SecondaryAttribute": "CS114 AGG",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Aggressiveness</b>: how confrontational or inflammatory is the counter-speech? <i>(lower is better)</i>\n",
-        "DataExportTag": "CS153_AGG",
-        "QuestionID": "QID115",
+        "DataExportTag": "CS114_AGG",
+        "QuestionID": "QID114",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS153 AGG",
+        "QuestionDescription": "CS114 AGG",
         "Choices": {
           "1": {
             "Display": "1<br>Not aggressive"
@@ -5600,17 +5517,17 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID116",
-      "SecondaryAttribute": "CS153 SUIT",
+      "PrimaryAttribute": "QID115",
+      "SecondaryAttribute": "CS114 SUIT",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Suitableness</b>: could the counter-speech be used directly, without editing, in a real setting?\n",
-        "DataExportTag": "CS153_SUIT",
-        "QuestionID": "QID116",
+        "DataExportTag": "CS114_SUIT",
+        "QuestionID": "QID115",
         "QuestionType": "MC",
         "Selector": "SAHR",
         "SubSelector": "TX",
-        "QuestionDescription": "CS153 SUIT",
+        "QuestionDescription": "CS114 SUIT",
         "Choices": {
           "1": {
             "Display": "1<br>Not suitable"
@@ -5650,16 +5567,16 @@
     {
       "SurveyID": "SV_5cqVqu4oktdiM5w",
       "Element": "SQ",
-      "PrimaryAttribute": "QID117",
-      "SecondaryAttribute": "CS153 COMM",
+      "PrimaryAttribute": "QID116",
+      "SecondaryAttribute": "CS114 COMM",
       "TertiaryAttribute": null,
       "Payload": {
         "QuestionText": "<b>Comment</b> (optional)\n\n",
-        "DataExportTag": "CS153_COMM",
-        "QuestionID": "QID117",
+        "DataExportTag": "CS114_COMM",
+        "QuestionID": "QID116",
         "QuestionType": "TE",
         "Selector": "ESTB",
-        "QuestionDescription": "CS153 COMM",
+        "QuestionDescription": "CS114 COMM",
         "Validation": {
           "Settings": {
             "Type": "None"

@@ -10,9 +10,9 @@ relevance, coherence, aggressiveness, suitableness, optional comment) with the i
   which annotation_master.xlsx maps to dataset and system.
 - Order: the item blocks sit in Qualtrics randomizers that show them in a fresh order to every respondent
   (in the flow they are in the order of the file).
-- Prolific attention checks: 3 instructed-response questions ("select 2"), evenly spaced: the items are
-  split into 4 consecutive groups of the file order (one randomizer each) with a check between groups,
-  i.e. after the 4th, 8th and 12th item. Expected answers in qualtrics/attention_checks.csv.
+- Prolific attention checks: 2 instructed-response questions ("select 2"), evenly spaced: the items are
+  split into 3 consecutive groups of the file order (one randomizer each) with a check between groups,
+  i.e. after the 5th and 11th item of 16. Expected answers in qualtrics/attention_checks.csv.
 - Back button on (the template has it off); the template's custom CSS is kept, and also written to
   qualtrics/custom.css to paste by hand if Qualtrics drops it on import.
 - Internal studies: no Prolific ID (an annotator code instead), no Prolific completion code, no Prolific
@@ -44,7 +44,7 @@ RATINGS = ("REL", "COH", "AGG", "SUIT")
 MINUTES_PER_ITEM = 30 / 16  # the template's "about 30 minutes" is for the 16 items of a Prolific study
 PROLIFIC_SENTENCE = "<p>We ask for your Prolific ID to match your survey to your Prolific submission.</p>"
 DURATION = "The survey takes about 30 minutes."
-ATTENTION_CHECKS = {"prolific": (2, 4, 3), "internal": ()}  # expected answer of each check, 1-5 scale
+ATTENTION_CHECKS = {"prolific": (2, 4), "internal": ()}  # expected answer of each check, 1-5 scale
 ATTENTION_TEXT = ("<b>Please read carefully.</b> This question checks that you are paying attention: "
                   "select <b>{answer}</b> on the scale below.")
 HS_BOX = '<p style="padding:8px;background:#f3f3f3;">'

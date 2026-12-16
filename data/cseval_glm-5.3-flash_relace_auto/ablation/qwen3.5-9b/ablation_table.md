@@ -1,6 +1,6 @@
 # Ablation: Qwen3.5-9B, giudice GLM-5.3 Flash (Auto-CSEval)
 
-## EDOS (100 messaggi test, 42 sistemi)
+## EDOS (100 messaggi dev, 42 sistemi)
 
 | Gruppo | Setting | Relevance (1–5) | Coherence (1–5) | Suitableness (1–3) | CS tokens | Evid. tokens | n |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 
 Punteggi non letti: {'relevance': 0, 'coherence': 0, 'suitableness': 0}
 
-## MTCo (100 messaggi test, 42 sistemi)
+## MTCo (100 messaggi dev, 42 sistemi)
 
 | Gruppo | Setting | Relevance (1–5) | Coherence (1–5) | Suitableness (1–3) | CS tokens | Evid. tokens | n |
 |---|---|---|---|---|---|---|---|

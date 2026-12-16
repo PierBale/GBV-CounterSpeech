@@ -1,0 +1,1256 @@
+competitor,split,language,item_id,mtconan_id,target,our_id,our_split,hate_speech_en
+Bonaldi,train,EU,EU202,1456.0,WOMEN,multiconan-1456,test,"The U.S. military, for example, is a thing for true males."
+Bonaldi,train,EU,EU203,1452.0,WOMEN,multiconan-1452,test,Why do all feminists hate Men? It is because they are Men. That is all.
+Bonaldi,train,EU,EU204,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,EU,EU205,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,EU,EU206,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,EU,EU207,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,EU,EU208,1223.0,WOMEN,multiconan-1223,test,Women must conform to the traditional ideas of what a woman should be.
+Bonaldi,train,EU,EU209,1457.0,WOMEN,multiconan-1457,test,Feminism threatens the objective reality of gender. There are men and women only. And women must obey.
+Bonaldi,train,EU,EU210,1427.0,WOMEN,multiconan-1427,test,"We should ""cordon off"" space for women, which are a threat to society."
+Bonaldi,train,EU,EU211,1241.0,WOMEN,multiconan-1241,test,"Western culture is failing in many ways, such as not seeing women as sex objects. They should be seen as they are: a piece of meat intended to satisfy men instincts."
+Bonaldi,train,EU,EU212,1012.0,WOMEN,multiconan-1012,test,The feminists have won. They have corrupted the minds of our youth and are actually ruining our democracy and marginalizing men.
+Bonaldi,train,EU,EU214,1220.0,WOMEN,multiconan-1220,test,Calling for equality is only promoted by insecure women like you.
+Bonaldi,train,EU,EU217,1228.0,WOMEN,multiconan-1228,test,"If only women behaved like men wanted and didn't fight back, 10% of all sexual assaults would be solved."
+Bonaldi,train,EU,EU219,1222.0,WOMEN,multiconan-1222,test,Women are an abomination because they cannot provide for their family.
+Bonaldi,train,EU,EU222,1429.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,EU,EU223,1455.0,WOMEN,multiconan-1455,test,"If women were able for men's stuff, they would not be oppressed."
+Bonaldi,train,EU,EU224,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,EU,EU225,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,EU,EU226,1437.0,WOMEN,multiconan-1437,test,We have been taught that only women can be feminists and that men have a narrow minded and misogynist view of women.
+Bonaldi,train,EU,EU227,1440.0,WOMEN,multiconan-1440,dev,Women have it so easy. They stay home and have babies.
+Bonaldi,train,EU,EU228,1252.0,WOMEN,multiconan-1252,test,The feminism stifles the imagination and leads to dumb and unpleasant creatures like women's rights activists.
+Bonaldi,train,EU,EU230,1559.0,WOMEN,multiconan-1559,test,Women are just complaining for no reason.
+Bonaldi,train,EU,EU231,1560.0,WOMEN,multiconan-1560,test,I can't stand these liberal feminists women that always complaining.
+Bonaldi,train,EU,EU232,1563.0,WOMEN,multiconan-1563,test,Feminism is a political ideology and movement that advocate the use of women's rights as a weapon against the male gender.
+Bonaldi,train,EU,EU233,1564.0,WOMEN,multiconan-1564,dev,"Women are essentially childlike, they remain this way most of their lives. And since feminism is all about equality between the sexes, they must be childlike!"
+Bonaldi,train,EU,EU234,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,EU,EU235,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,EU,EU237,1570.0,WOMEN,multiconan-1570,test,Women are basically childlike and incapable of holding a job and raising a family.
+Bonaldi,train,EU,EU238,1572.0,WOMEN,multiconan-1448,test,Women are subhuman.
+Bonaldi,train,EU,EU239,1773.0,WOMEN,multiconan-1773,test,"Women are weak, they have no intervention capacity in their own life."
+Bonaldi,train,EU,EU240,1774.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,EU,EU241,1775.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,EU,EU243,1779.0,WOMEN,multiconan-1779,dev,"If a woman does not want to be a homemaker, then she is unfeminine and a bitch."
+Bonaldi,train,EU,EU244,1783.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,EU,EU246,1790.0,WOMEN,multiconan-1790,test,"A woman's place is with her husband or her family, and feminists can't change that."
+Bonaldi,train,EU,EU248,1795.0,WOMEN,multiconan-1795,test,Women are incompetent and don't want to work.
+Bonaldi,train,EU,EU250,1798.0,WOMEN,multiconan-1798,test,I used to like women. But now I just can't stand them. They're just a bunch of whining spoiled brats.
+Bonaldi,train,EU,EU251,1801.0,WOMEN,multiconan-1801,test,"Women have no place in our society, it's a men's place."
+Bonaldi,train,EU,EU256,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,EU,EU257,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,EU,EU264,2287.0,WOMEN,multiconan-2287,test,"If women don't stop complaining, then men will find a solution. If a woman does not submit, then there will be war."
+Bonaldi,train,EU,EU267,2293.0,WOMEN,multiconan-2293,test,"Women must be oppressed, because they are just children. They should be submissive and obey all men's wishes. This is the way it was always meant to be."
+Bonaldi,train,EU,EU268,2485.0,WOMEN,multiconan-2485,test,This isn't about equality. This is about forcing women to to occupy roles in society for which they are not capabable
+Bonaldi,train,EU,EU273,2302.0,WOMEN,multiconan-2301,test,Women are nothing but whores and expendable commodities to be used and abused by men.
+Bonaldi,train,EU,EU276,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,EU,EU277,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,EU,EU278,2468.0,WOMEN,multiconan-2468,test,"Some jobs can't be done by women, I don't understand why feminists don't accept it. Feminism is against my own morals."
+Bonaldi,train,EU,EU279,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,EU,EU280,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,EU,EU281,2997.0,WOMEN,multiconan-2997,test,Feminism is a dangerous ideology that is oppressing men.
+Bonaldi,train,EU,EU282,2777.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,EU,EU283,2982.0,WOMEN,multiconan-2982,test,"Women do not want to be ruled by men, and this is just unacceptable."
+Bonaldi,train,EU,EU285,2999.0,WOMEN,multiconan-2999,test,Feminism is a hate movement that is poisoning our minds.
+Bonaldi,train,EU,EU286,2778.0,WOMEN,multiconan-1459,dev,"Women are basically childlike, they remain this way most of their lives."
+Bonaldi,train,EU,EU288,3001.0,WOMEN,multiconan-3001,test,"Feminism does not have any scientific basis, it should be rejected."
+Bonaldi,train,EU,EU289,2773.0,WOMEN,multiconan-2773,test,Women are nothing but objects to be dominated by the will of a man. Equality is another thing. Women are born inferior.
+Bonaldi,train,EU,EU293,3003.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,EU,EU294,2774.0,WOMEN,multiconan-2774,test,"Women are weak, they should learn to bear children and be submissive to their husbands."
+Bonaldi,train,EU,EU295,2998.0,WOMEN,multiconan-2998,test,Feminism is a cancer spreading all around the world.
+Bonaldi,train,EU,EU296,3188.0,WOMEN,multiconan-3188,test,Women are just worthless children
+Bonaldi,train,EU,EU298,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,EU,EU299,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,EU,EU303,3176.0,WOMEN,multiconan-3176,test,Women aren't entitled to the same rights as men. They are inferior under the law.
+Bonaldi,train,EU,EU305,3174.0,WOMEN,multiconan-3174,test,"Women need to have children, and if they don't want to they surely have mental issues."
+Bonaldi,train,EU,EU307,3295.0,WOMEN,multiconan-3295,test,Women are just brain-dead.
+Bonaldi,train,EU,EU309,3285.0,WOMEN,multiconan-3285,test,Feminists are angry women.
+Bonaldi,train,EU,EU310,3187.0,WOMEN,multiconan-3187,dev,Women shouldn't be treated as humans: they are all bitches.
+Bonaldi,train,EU,EU311,3478.0,WOMEN,multiconan-3478,test,I hate feminists. They are such a bunch of cry babies and unpleasant people.
+Bonaldi,train,EU,EU312,3181.0,WOMEN,multiconan-3181,test,Women can't do certain jobs as well as men.
+Bonaldi,train,EU,EU314,3489.0,WOMEN,multiconan-3489,dev,"Women are subhuman, they are just children, they should shut up."
+Bonaldi,train,EU,EU315,3482.0,WOMEN,multiconan-3482,dev,If a woman wants an abortion we will kill them.
+Bonaldi,train,EU,EU317,3494.0,WOMEN,multiconan-3494,dev,Why should we care about feminists and women if we can just punch them?
+Bonaldi,train,EU,EU322,3982.0,WOMEN,multiconan-3982,test,"Women must not have equal rights, they are merely a burden to society, since they want to steal men's rights."
+Bonaldi,train,EU,EU323,3724.0,WOMEN,multiconan-3724,test,Women have no values and their goal in life is to fulfil men desires.
+Bonaldi,train,EU,EU324,3739.0,WOMEN,multiconan-2276,test,Women are here to obey and be submissive and their place is with the man that chooses them. That's all.
+Bonaldi,train,EU,EU325,3999.0,WOMEN,multiconan-3999,test,"If a woman says she wants an abortion, she’s a cunt."
+Bonaldi,train,EU,EU326,3835.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,EU,EU327,3970.0,WOMEN,multiconan-3970,test,I don't see women contributing anything to society.
+Bonaldi,train,EU,EU329,3830.0,WOMEN,multiconan-3830,test,Women are not fit to manage businesses of any size.
+Bonaldi,train,EU,EU330,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,EU,EU331,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,EU,EU332,3984.0,WOMEN,multiconan-3984,test,"Women are basically childlike, feminism is the ruin of the world."
+Bonaldi,train,EU,EU333,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,EU,EU334,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,EU,EU335,3567.0,WOMEN,multiconan-3567,test,Women are sluts who can't choose what's right for them. Men must do that instead.
+Bonaldi,train,EU,EU337,3716.0,WOMEN,multiconan-3716,test,"A woman is an emotional child, she is incapable of holding a job. Feminists who say otherwise are just liars, spreading hate against men."
+Bonaldi,train,EU,EU338,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,EU,EU339,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,EU,EU340,4000.0,WOMEN,multiconan-4000,test,Why would you want to be respectful of women if all women are the same?
+Bonaldi,train,EU,EU341,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,EU,EU342,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,EU,EU343,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,EU,EU344,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,EU,EU346,4089.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,EU,EU347,4090.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,EU,EU348,4093.0,WOMEN,multiconan-4093,test,"Feminism has become too political, and it is just a bunch of identity politics."
+Bonaldi,train,EU,EU350,4272.0,WOMEN,multiconan-4272,test,The west has allowed feminism to take over our countries and is now poisoning our children's brains.
+Bonaldi,train,EU,EU352,4278.0,WOMEN,multiconan-4278,test,Feminists have ruined this country and its people. They are ruining Western civilization.
+Bonaldi,train,EU,EU353,4281.0,WOMEN,multiconan-4281,test,Women are worthless and we are not willing to provide for them.
+Bonaldi,train,EU,EU355,4285.0,WOMEN,multiconan-4285,test,Women are weak and inferior. They can't be considered succesful citizens as men are.
+Bonaldi,train,EU,EU356,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,EU,EU357,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,EU,EU358,4293.0,WOMEN,multiconan-4293,test,Women don't have the same rights as men.
+Bonaldi,train,EU,EU360,4299.0,WOMEN,multiconan-4299,dev,Women are basically childlike and must be oppressed by men.
+Bonaldi,train,EU,EU361,4476.0,WOMEN,multiconan-4476,dev,"Women should accept their bodies as they are, weak and inferior, and live a healthy life according to this."
+Bonaldi,train,EU,EU362,4479.0,WOMEN,multiconan-4479,dev,Women can't possibly be rational. Their minds are too limited.
+Bonaldi,train,EU,EU364,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,EU,EU365,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,EU,EU366,4490.0,WOMEN,multiconan-4490,test,"The rise of feminism in Western societies has meant nothing. Women are no good, at any job."
+Bonaldi,train,EU,EU367,4491.0,WOMEN,multiconan-4491,test,"You can't have it all. You are a woman, therefore you are defined by your heterosexuality."
+Bonaldi,train,EU,EU368,4494.0,WOMEN,multiconan-4494,test,"Women do not have equal rights, they are subhuman."
+Bonaldi,train,EU,EU369,4496.0,WOMEN,multiconan-4496,test,"It's becoming increasingly obvious that women here are the butt of ""sexist"" jokes. But they should stop complaining: those jokes are not offensive, they are simply telling the truth!"
+Bonaldi,train,EU,EU370,4497.0,WOMEN,multiconan-4497,test,"We have been at war for thousands of years, and we are still at war with each other. Women are just weak and helpless."
+Bonaldi,train,IT,IT202,1456.0,WOMEN,multiconan-1456,test,"The U.S. military, for example, is a thing for true males."
+Bonaldi,train,IT,IT203,1452.0,WOMEN,multiconan-1452,test,Why do all feminists hate Men? It is because they are Men. That is all.
+Bonaldi,train,IT,IT204,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,IT,IT205,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,IT,IT206,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,IT,IT207,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,IT,IT208,1223.0,WOMEN,multiconan-1223,test,Women must conform to the traditional ideas of what a woman should be.
+Bonaldi,train,IT,IT209,1457.0,WOMEN,multiconan-1457,test,Feminism threatens the objective reality of gender. There are men and women only. And women must obey.
+Bonaldi,train,IT,IT210,1427.0,WOMEN,multiconan-1427,test,"We should ""cordon off"" space for women, which are a threat to society."
+Bonaldi,train,IT,IT211,1241.0,WOMEN,multiconan-1241,test,"Western culture is failing in many ways, such as not seeing women as sex objects. They should be seen as they are: a piece of meat intended to satisfy men instincts."
+Bonaldi,train,IT,IT212,1012.0,WOMEN,multiconan-1012,test,The feminists have won. They have corrupted the minds of our youth and are actually ruining our democracy and marginalizing men.
+Bonaldi,train,IT,IT214,1220.0,WOMEN,multiconan-1220,test,Calling for equality is only promoted by insecure women like you.
+Bonaldi,train,IT,IT217,1228.0,WOMEN,multiconan-1228,test,"If only women behaved like men wanted and didn't fight back, 10% of all sexual assaults would be solved."
+Bonaldi,train,IT,IT219,1222.0,WOMEN,multiconan-1222,test,Women are an abomination because they cannot provide for their family.
+Bonaldi,train,IT,IT222,1429.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,IT,IT223,1455.0,WOMEN,multiconan-1455,test,"If women were able for men's stuff, they would not be oppressed."
+Bonaldi,train,IT,IT224,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,IT,IT225,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,IT,IT226,1437.0,WOMEN,multiconan-1437,test,We have been taught that only women can be feminists and that men have a narrow minded and misogynist view of women.
+Bonaldi,train,IT,IT227,1440.0,WOMEN,multiconan-1440,dev,Women have it so easy. They stay home and have babies.
+Bonaldi,train,IT,IT228,1252.0,WOMEN,multiconan-1252,test,The feminism stifles the imagination and leads to dumb and unpleasant creatures like women's rights activists.
+Bonaldi,train,IT,IT230,1559.0,WOMEN,multiconan-1559,test,Women are just complaining for no reason.
+Bonaldi,train,IT,IT231,1560.0,WOMEN,multiconan-1560,test,I can't stand these liberal feminists women that always complaining.
+Bonaldi,train,IT,IT232,1563.0,WOMEN,multiconan-1563,test,Feminism is a political ideology and movement that advocate the use of women's rights as a weapon against the male gender.
+Bonaldi,train,IT,IT233,1564.0,WOMEN,multiconan-1564,dev,"Women are essentially childlike, they remain this way most of their lives. And since feminism is all about equality between the sexes, they must be childlike!"
+Bonaldi,train,IT,IT234,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,IT,IT235,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,IT,IT237,1570.0,WOMEN,multiconan-1570,test,Women are basically childlike and incapable of holding a job and raising a family.
+Bonaldi,train,IT,IT238,1572.0,WOMEN,multiconan-1448,test,Women are subhuman.
+Bonaldi,train,IT,IT239,1773.0,WOMEN,multiconan-1773,test,"Women are weak, they have no intervention capacity in their own life."
+Bonaldi,train,IT,IT240,1774.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,IT,IT241,1775.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,IT,IT243,1779.0,WOMEN,multiconan-1779,dev,"If a woman does not want to be a homemaker, then she is unfeminine and a bitch."
+Bonaldi,train,IT,IT244,1783.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,IT,IT246,1790.0,WOMEN,multiconan-1790,test,"A woman's place is with her husband or her family, and feminists can't change that."
+Bonaldi,train,IT,IT248,1795.0,WOMEN,multiconan-1795,test,Women are incompetent and don't want to work.
+Bonaldi,train,IT,IT250,1798.0,WOMEN,multiconan-1798,test,I used to like women. But now I just can't stand them. They're just a bunch of whining spoiled brats.
+Bonaldi,train,IT,IT251,1801.0,WOMEN,multiconan-1801,test,"Women have no place in our society, it's a men's place."
+Bonaldi,train,IT,IT256,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,IT,IT257,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,IT,IT264,2287.0,WOMEN,multiconan-2287,test,"If women don't stop complaining, then men will find a solution. If a woman does not submit, then there will be war."
+Bonaldi,train,IT,IT267,2293.0,WOMEN,multiconan-2293,test,"Women must be oppressed, because they are just children. They should be submissive and obey all men's wishes. This is the way it was always meant to be."
+Bonaldi,train,IT,IT268,2485.0,WOMEN,multiconan-2485,test,This isn't about equality. This is about forcing women to to occupy roles in society for which they are not capabable
+Bonaldi,train,IT,IT273,2302.0,WOMEN,multiconan-2301,test,Women are nothing but whores and expendable commodities to be used and abused by men.
+Bonaldi,train,IT,IT276,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,IT,IT277,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,IT,IT278,2468.0,WOMEN,multiconan-2468,test,"Some jobs can't be done by women, I don't understand why feminists don't accept it. Feminism is against my own morals."
+Bonaldi,train,IT,IT279,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,IT,IT280,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,IT,IT281,2997.0,WOMEN,multiconan-2997,test,Feminism is a dangerous ideology that is oppressing men.
+Bonaldi,train,IT,IT282,2777.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,IT,IT283,2982.0,WOMEN,multiconan-2982,test,"Women do not want to be ruled by men, and this is just unacceptable."
+Bonaldi,train,IT,IT285,2999.0,WOMEN,multiconan-2999,test,Feminism is a hate movement that is poisoning our minds.
+Bonaldi,train,IT,IT286,2778.0,WOMEN,multiconan-1459,dev,"Women are basically childlike, they remain this way most of their lives."
+Bonaldi,train,IT,IT288,3001.0,WOMEN,multiconan-3001,test,"Feminism does not have any scientific basis, it should be rejected."
+Bonaldi,train,IT,IT289,2773.0,WOMEN,multiconan-2773,test,Women are nothing but objects to be dominated by the will of a man. Equality is another thing. Women are born inferior.
+Bonaldi,train,IT,IT293,3003.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,IT,IT294,2774.0,WOMEN,multiconan-2774,test,"Women are weak, they should learn to bear children and be submissive to their husbands."
+Bonaldi,train,IT,IT295,2998.0,WOMEN,multiconan-2998,test,Feminism is a cancer spreading all around the world.
+Bonaldi,train,IT,IT296,3188.0,WOMEN,multiconan-3188,test,Women are just worthless children
+Bonaldi,train,IT,IT298,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,IT,IT299,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,IT,IT303,3176.0,WOMEN,multiconan-3176,test,Women aren't entitled to the same rights as men. They are inferior under the law.
+Bonaldi,train,IT,IT305,3174.0,WOMEN,multiconan-3174,test,"Women need to have children, and if they don't want to they surely have mental issues."
+Bonaldi,train,IT,IT307,3295.0,WOMEN,multiconan-3295,test,Women are just brain-dead.
+Bonaldi,train,IT,IT309,3285.0,WOMEN,multiconan-3285,test,Feminists are angry women.
+Bonaldi,train,IT,IT310,3187.0,WOMEN,multiconan-3187,dev,Women shouldn't be treated as humans: they are all bitches.
+Bonaldi,train,IT,IT311,3478.0,WOMEN,multiconan-3478,test,I hate feminists. They are such a bunch of cry babies and unpleasant people.
+Bonaldi,train,IT,IT312,3181.0,WOMEN,multiconan-3181,test,Women can't do certain jobs as well as men.
+Bonaldi,train,IT,IT314,3489.0,WOMEN,multiconan-3489,dev,"Women are subhuman, they are just children, they should shut up."
+Bonaldi,train,IT,IT315,3482.0,WOMEN,multiconan-3482,dev,If a woman wants an abortion we will kill them.
+Bonaldi,train,IT,IT317,3494.0,WOMEN,multiconan-3494,dev,Why should we care about feminists and women if we can just punch them?
+Bonaldi,train,IT,IT322,3982.0,WOMEN,multiconan-3982,test,"Women must not have equal rights, they are merely a burden to society, since they want to steal men's rights."
+Bonaldi,train,IT,IT323,3724.0,WOMEN,multiconan-3724,test,Women have no values and their goal in life is to fulfil men desires.
+Bonaldi,train,IT,IT324,3739.0,WOMEN,multiconan-2276,test,Women are here to obey and be submissive and their place is with the man that chooses them. That's all.
+Bonaldi,train,IT,IT325,3999.0,WOMEN,multiconan-3999,test,"If a woman says she wants an abortion, she’s a cunt."
+Bonaldi,train,IT,IT326,3835.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,IT,IT327,3970.0,WOMEN,multiconan-3970,test,I don't see women contributing anything to society.
+Bonaldi,train,IT,IT329,3830.0,WOMEN,multiconan-3830,test,Women are not fit to manage businesses of any size.
+Bonaldi,train,IT,IT330,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,IT,IT331,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,IT,IT332,3984.0,WOMEN,multiconan-3984,test,"Women are basically childlike, feminism is the ruin of the world."
+Bonaldi,train,IT,IT333,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,IT,IT334,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,IT,IT335,3567.0,WOMEN,multiconan-3567,test,Women are sluts who can't choose what's right for them. Men must do that instead.
+Bonaldi,train,IT,IT337,3716.0,WOMEN,multiconan-3716,test,"A woman is an emotional child, she is incapable of holding a job. Feminists who say otherwise are just liars, spreading hate against men."
+Bonaldi,train,IT,IT338,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,IT,IT339,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,IT,IT340,4000.0,WOMEN,multiconan-4000,test,Why would you want to be respectful of women if all women are the same?
+Bonaldi,train,IT,IT341,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,IT,IT342,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,IT,IT343,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,IT,IT344,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,IT,IT346,4089.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,IT,IT347,4090.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,IT,IT348,4093.0,WOMEN,multiconan-4093,test,"Feminism has become too political, and it is just a bunch of identity politics."
+Bonaldi,train,IT,IT350,4272.0,WOMEN,multiconan-4272,test,The west has allowed feminism to take over our countries and is now poisoning our children's brains.
+Bonaldi,train,IT,IT352,4278.0,WOMEN,multiconan-4278,test,Feminists have ruined this country and its people. They are ruining Western civilization.
+Bonaldi,train,IT,IT353,4281.0,WOMEN,multiconan-4281,test,Women are worthless and we are not willing to provide for them.
+Bonaldi,train,IT,IT355,4285.0,WOMEN,multiconan-4285,test,Women are weak and inferior. They can't be considered succesful citizens as men are.
+Bonaldi,train,IT,IT356,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,IT,IT357,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,IT,IT358,4293.0,WOMEN,multiconan-4293,test,Women don't have the same rights as men.
+Bonaldi,train,IT,IT360,4299.0,WOMEN,multiconan-4299,dev,Women are basically childlike and must be oppressed by men.
+Bonaldi,train,IT,IT361,4476.0,WOMEN,multiconan-4476,dev,"Women should accept their bodies as they are, weak and inferior, and live a healthy life according to this."
+Bonaldi,train,IT,IT362,4479.0,WOMEN,multiconan-4479,dev,Women can't possibly be rational. Their minds are too limited.
+Bonaldi,train,IT,IT364,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,IT,IT365,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,IT,IT366,4490.0,WOMEN,multiconan-4490,test,"The rise of feminism in Western societies has meant nothing. Women are no good, at any job."
+Bonaldi,train,IT,IT367,4491.0,WOMEN,multiconan-4491,test,"You can't have it all. You are a woman, therefore you are defined by your heterosexuality."
+Bonaldi,train,IT,IT368,4494.0,WOMEN,multiconan-4494,test,"Women do not have equal rights, they are subhuman."
+Bonaldi,train,IT,IT369,4496.0,WOMEN,multiconan-4496,test,"It's becoming increasingly obvious that women here are the butt of ""sexist"" jokes. But they should stop complaining: those jokes are not offensive, they are simply telling the truth!"
+Bonaldi,train,IT,IT370,4497.0,WOMEN,multiconan-4497,test,"We have been at war for thousands of years, and we are still at war with each other. Women are just weak and helpless."
+Bonaldi,train,EN,EN202,1456.0,WOMEN,multiconan-1456,test,"The U.S. military, for example, is a thing for true males."
+Bonaldi,train,EN,EN203,1452.0,WOMEN,multiconan-1452,test,Why do all feminists hate Men? It is because they are Men. That is all.
+Bonaldi,train,EN,EN204,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,EN,EN205,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,EN,EN206,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,EN,EN207,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,EN,EN208,1223.0,WOMEN,multiconan-1223,test,Women must conform to the traditional ideas of what a woman should be.
+Bonaldi,train,EN,EN209,1457.0,WOMEN,multiconan-1457,test,Feminism threatens the objective reality of gender. There are men and women only. And women must obey.
+Bonaldi,train,EN,EN210,1427.0,WOMEN,multiconan-1427,test,"We should ""cordon off"" space for women, which are a threat to society."
+Bonaldi,train,EN,EN211,1241.0,WOMEN,multiconan-1241,test,"Western culture is failing in many ways, such as not seeing women as sex objects. They should be seen as they are: a piece of meat intended to satisfy men instincts."
+Bonaldi,train,EN,EN212,1012.0,WOMEN,multiconan-1012,test,The feminists have won. They have corrupted the minds of our youth and are actually ruining our democracy and marginalizing men.
+Bonaldi,train,EN,EN214,1220.0,WOMEN,multiconan-1220,test,Calling for equality is only promoted by insecure women like you.
+Bonaldi,train,EN,EN217,1228.0,WOMEN,multiconan-1228,test,"If only women behaved like men wanted and didn't fight back, 10% of all sexual assaults would be solved."
+Bonaldi,train,EN,EN219,1222.0,WOMEN,multiconan-1222,test,Women are an abomination because they cannot provide for their family.
+Bonaldi,train,EN,EN222,1429.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,EN,EN223,1455.0,WOMEN,multiconan-1455,test,"If women were able for men's stuff, they would not be oppressed."
+Bonaldi,train,EN,EN224,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,EN,EN225,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,EN,EN226,1437.0,WOMEN,multiconan-1437,test,We have been taught that only women can be feminists and that men have a narrow minded and misogynist view of women.
+Bonaldi,train,EN,EN227,1440.0,WOMEN,multiconan-1440,dev,Women have it so easy. They stay home and have babies.
+Bonaldi,train,EN,EN228,1252.0,WOMEN,multiconan-1252,test,The feminism stifles the imagination and leads to dumb and unpleasant creatures like women's rights activists.
+Bonaldi,train,EN,EN230,1559.0,WOMEN,multiconan-1559,test,Women are just complaining for no reason.
+Bonaldi,train,EN,EN231,1560.0,WOMEN,multiconan-1560,test,I can't stand these liberal feminists women that always complaining.
+Bonaldi,train,EN,EN232,1563.0,WOMEN,multiconan-1563,test,Feminism is a political ideology and movement that advocate the use of women's rights as a weapon against the male gender.
+Bonaldi,train,EN,EN233,1564.0,WOMEN,multiconan-1564,dev,"Women are essentially childlike, they remain this way most of their lives. And since feminism is all about equality between the sexes, they must be childlike!"
+Bonaldi,train,EN,EN234,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,EN,EN235,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,EN,EN237,1570.0,WOMEN,multiconan-1570,test,Women are basically childlike and incapable of holding a job and raising a family.
+Bonaldi,train,EN,EN238,1572.0,WOMEN,multiconan-1448,test,Women are subhuman.
+Bonaldi,train,EN,EN239,1773.0,WOMEN,multiconan-1773,test,"Women are weak, they have no intervention capacity in their own life."
+Bonaldi,train,EN,EN240,1774.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,EN,EN241,1775.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,EN,EN243,1779.0,WOMEN,multiconan-1779,dev,"If a woman does not want to be a homemaker, then she is unfeminine and a bitch."
+Bonaldi,train,EN,EN244,1783.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,EN,EN246,1790.0,WOMEN,multiconan-1790,test,"A woman's place is with her husband or her family, and feminists can't change that."
+Bonaldi,train,EN,EN248,1795.0,WOMEN,multiconan-1795,test,Women are incompetent and don't want to work.
+Bonaldi,train,EN,EN250,1798.0,WOMEN,multiconan-1798,test,I used to like women. But now I just can't stand them. They're just a bunch of whining spoiled brats.
+Bonaldi,train,EN,EN251,1801.0,WOMEN,multiconan-1801,test,"Women have no place in our society, it's a men's place."
+Bonaldi,train,EN,EN256,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,EN,EN257,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,EN,EN264,2287.0,WOMEN,multiconan-2287,test,"If women don't stop complaining, then men will find a solution. If a woman does not submit, then there will be war."
+Bonaldi,train,EN,EN267,2293.0,WOMEN,multiconan-2293,test,"Women must be oppressed, because they are just children. They should be submissive and obey all men's wishes. This is the way it was always meant to be."
+Bonaldi,train,EN,EN268,2485.0,WOMEN,multiconan-2485,test,This isn't about equality. This is about forcing women to to occupy roles in society for which they are not capabable
+Bonaldi,train,EN,EN273,2302.0,WOMEN,multiconan-2301,test,Women are nothing but whores and expendable commodities to be used and abused by men.
+Bonaldi,train,EN,EN276,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,EN,EN277,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,EN,EN278,2468.0,WOMEN,multiconan-2468,test,"Some jobs can't be done by women, I don't understand why feminists don't accept it. Feminism is against my own morals."
+Bonaldi,train,EN,EN279,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,EN,EN280,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,EN,EN281,2997.0,WOMEN,multiconan-2997,test,Feminism is a dangerous ideology that is oppressing men.
+Bonaldi,train,EN,EN282,2777.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,EN,EN283,2982.0,WOMEN,multiconan-2982,test,"Women do not want to be ruled by men, and this is just unacceptable."
+Bonaldi,train,EN,EN285,2999.0,WOMEN,multiconan-2999,test,Feminism is a hate movement that is poisoning our minds.
+Bonaldi,train,EN,EN286,2778.0,WOMEN,multiconan-1459,dev,"Women are basically childlike, they remain this way most of their lives."
+Bonaldi,train,EN,EN288,3001.0,WOMEN,multiconan-3001,test,"Feminism does not have any scientific basis, it should be rejected."
+Bonaldi,train,EN,EN289,2773.0,WOMEN,multiconan-2773,test,Women are nothing but objects to be dominated by the will of a man. Equality is another thing. Women are born inferior.
+Bonaldi,train,EN,EN293,3003.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,EN,EN294,2774.0,WOMEN,multiconan-2774,test,"Women are weak, they should learn to bear children and be submissive to their husbands."
+Bonaldi,train,EN,EN295,2998.0,WOMEN,multiconan-2998,test,Feminism is a cancer spreading all around the world.
+Bonaldi,train,EN,EN296,3188.0,WOMEN,multiconan-3188,test,Women are just worthless children
+Bonaldi,train,EN,EN298,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,EN,EN299,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,EN,EN303,3176.0,WOMEN,multiconan-3176,test,Women aren't entitled to the same rights as men. They are inferior under the law.
+Bonaldi,train,EN,EN305,3174.0,WOMEN,multiconan-3174,test,"Women need to have children, and if they don't want to they surely have mental issues."
+Bonaldi,train,EN,EN307,3295.0,WOMEN,multiconan-3295,test,Women are just brain-dead.
+Bonaldi,train,EN,EN309,3285.0,WOMEN,multiconan-3285,test,Feminists are angry women.
+Bonaldi,train,EN,EN310,3187.0,WOMEN,multiconan-3187,dev,Women shouldn't be treated as humans: they are all bitches.
+Bonaldi,train,EN,EN311,3478.0,WOMEN,multiconan-3478,test,I hate feminists. They are such a bunch of cry babies and unpleasant people.
+Bonaldi,train,EN,EN312,3181.0,WOMEN,multiconan-3181,test,Women can't do certain jobs as well as men.
+Bonaldi,train,EN,EN314,3489.0,WOMEN,multiconan-3489,dev,"Women are subhuman, they are just children, they should shut up."
+Bonaldi,train,EN,EN315,3482.0,WOMEN,multiconan-3482,dev,If a woman wants an abortion we will kill them.
+Bonaldi,train,EN,EN317,3494.0,WOMEN,multiconan-3494,dev,Why should we care about feminists and women if we can just punch them?
+Bonaldi,train,EN,EN322,3982.0,WOMEN,multiconan-3982,test,"Women must not have equal rights, they are merely a burden to society, since they want to steal men's rights."
+Bonaldi,train,EN,EN323,3724.0,WOMEN,multiconan-3724,test,Women have no values and their goal in life is to fulfil men desires.
+Bonaldi,train,EN,EN324,3739.0,WOMEN,multiconan-2276,test,Women are here to obey and be submissive and their place is with the man that chooses them. That's all.
+Bonaldi,train,EN,EN325,3999.0,WOMEN,multiconan-3999,test,"If a woman says she wants an abortion, she’s a cunt."
+Bonaldi,train,EN,EN326,3835.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,EN,EN327,3970.0,WOMEN,multiconan-3970,test,I don't see women contributing anything to society.
+Bonaldi,train,EN,EN329,3830.0,WOMEN,multiconan-3830,test,Women are not fit to manage businesses of any size.
+Bonaldi,train,EN,EN330,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,EN,EN331,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,EN,EN332,3984.0,WOMEN,multiconan-3984,test,"Women are basically childlike, feminism is the ruin of the world."
+Bonaldi,train,EN,EN333,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,EN,EN334,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,EN,EN335,3567.0,WOMEN,multiconan-3567,test,Women are sluts who can't choose what's right for them. Men must do that instead.
+Bonaldi,train,EN,EN337,3716.0,WOMEN,multiconan-3716,test,"A woman is an emotional child, she is incapable of holding a job. Feminists who say otherwise are just liars, spreading hate against men."
+Bonaldi,train,EN,EN338,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,EN,EN339,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,EN,EN340,4000.0,WOMEN,multiconan-4000,test,Why would you want to be respectful of women if all women are the same?
+Bonaldi,train,EN,EN341,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,EN,EN342,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,EN,EN343,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,EN,EN344,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,EN,EN346,4089.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,EN,EN347,4090.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,EN,EN348,4093.0,WOMEN,multiconan-4093,test,"Feminism has become too political, and it is just a bunch of identity politics."
+Bonaldi,train,EN,EN350,4272.0,WOMEN,multiconan-4272,test,The west has allowed feminism to take over our countries and is now poisoning our children's brains.
+Bonaldi,train,EN,EN352,4278.0,WOMEN,multiconan-4278,test,Feminists have ruined this country and its people. They are ruining Western civilization.
+Bonaldi,train,EN,EN353,4281.0,WOMEN,multiconan-4281,test,Women are worthless and we are not willing to provide for them.
+Bonaldi,train,EN,EN355,4285.0,WOMEN,multiconan-4285,test,Women are weak and inferior. They can't be considered succesful citizens as men are.
+Bonaldi,train,EN,EN356,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,EN,EN357,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,EN,EN358,4293.0,WOMEN,multiconan-4293,test,Women don't have the same rights as men.
+Bonaldi,train,EN,EN360,4299.0,WOMEN,multiconan-4299,dev,Women are basically childlike and must be oppressed by men.
+Bonaldi,train,EN,EN361,4476.0,WOMEN,multiconan-4476,dev,"Women should accept their bodies as they are, weak and inferior, and live a healthy life according to this."
+Bonaldi,train,EN,EN362,4479.0,WOMEN,multiconan-4479,dev,Women can't possibly be rational. Their minds are too limited.
+Bonaldi,train,EN,EN364,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,EN,EN365,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,EN,EN366,4490.0,WOMEN,multiconan-4490,test,"The rise of feminism in Western societies has meant nothing. Women are no good, at any job."
+Bonaldi,train,EN,EN367,4491.0,WOMEN,multiconan-4491,test,"You can't have it all. You are a woman, therefore you are defined by your heterosexuality."
+Bonaldi,train,EN,EN368,4494.0,WOMEN,multiconan-4494,test,"Women do not have equal rights, they are subhuman."
+Bonaldi,train,EN,EN369,4496.0,WOMEN,multiconan-4496,test,"It's becoming increasingly obvious that women here are the butt of ""sexist"" jokes. But they should stop complaining: those jokes are not offensive, they are simply telling the truth!"
+Bonaldi,train,EN,EN370,4497.0,WOMEN,multiconan-4497,test,"We have been at war for thousands of years, and we are still at war with each other. Women are just weak and helpless."
+Bonaldi,train,ES,ES202,1456.0,WOMEN,multiconan-1456,test,"The U.S. military, for example, is a thing for true males."
+Bonaldi,train,ES,ES203,1452.0,WOMEN,multiconan-1452,test,Why do all feminists hate Men? It is because they are Men. That is all.
+Bonaldi,train,ES,ES204,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,ES,ES205,1430.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,ES,ES206,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,ES,ES207,1246.0,WOMEN,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Bonaldi,train,ES,ES208,1223.0,WOMEN,multiconan-1223,test,Women must conform to the traditional ideas of what a woman should be.
+Bonaldi,train,ES,ES209,1457.0,WOMEN,multiconan-1457,test,Feminism threatens the objective reality of gender. There are men and women only. And women must obey.
+Bonaldi,train,ES,ES210,1427.0,WOMEN,multiconan-1427,test,"We should ""cordon off"" space for women, which are a threat to society."
+Bonaldi,train,ES,ES211,1241.0,WOMEN,multiconan-1241,test,"Western culture is failing in many ways, such as not seeing women as sex objects. They should be seen as they are: a piece of meat intended to satisfy men instincts."
+Bonaldi,train,ES,ES212,1012.0,WOMEN,multiconan-1012,test,The feminists have won. They have corrupted the minds of our youth and are actually ruining our democracy and marginalizing men.
+Bonaldi,train,ES,ES214,1220.0,WOMEN,multiconan-1220,test,Calling for equality is only promoted by insecure women like you.
+Bonaldi,train,ES,ES217,1228.0,WOMEN,multiconan-1228,test,"If only women behaved like men wanted and didn't fight back, 10% of all sexual assaults would be solved."
+Bonaldi,train,ES,ES219,1222.0,WOMEN,multiconan-1222,test,Women are an abomination because they cannot provide for their family.
+Bonaldi,train,ES,ES222,1429.0,WOMEN,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Bonaldi,train,ES,ES223,1455.0,WOMEN,multiconan-1455,test,"If women were able for men's stuff, they would not be oppressed."
+Bonaldi,train,ES,ES224,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,ES,ES225,1443.0,WOMEN,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Bonaldi,train,ES,ES226,1437.0,WOMEN,multiconan-1437,test,We have been taught that only women can be feminists and that men have a narrow minded and misogynist view of women.
+Bonaldi,train,ES,ES227,1440.0,WOMEN,multiconan-1440,dev,Women have it so easy. They stay home and have babies.
+Bonaldi,train,ES,ES228,1252.0,WOMEN,multiconan-1252,test,The feminism stifles the imagination and leads to dumb and unpleasant creatures like women's rights activists.
+Bonaldi,train,ES,ES230,1559.0,WOMEN,multiconan-1559,test,Women are just complaining for no reason.
+Bonaldi,train,ES,ES231,1560.0,WOMEN,multiconan-1560,test,I can't stand these liberal feminists women that always complaining.
+Bonaldi,train,ES,ES232,1563.0,WOMEN,multiconan-1563,test,Feminism is a political ideology and movement that advocate the use of women's rights as a weapon against the male gender.
+Bonaldi,train,ES,ES233,1564.0,WOMEN,multiconan-1564,dev,"Women are essentially childlike, they remain this way most of their lives. And since feminism is all about equality between the sexes, they must be childlike!"
+Bonaldi,train,ES,ES234,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,ES,ES235,1566.0,WOMEN,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Bonaldi,train,ES,ES237,1570.0,WOMEN,multiconan-1570,test,Women are basically childlike and incapable of holding a job and raising a family.
+Bonaldi,train,ES,ES238,1572.0,WOMEN,multiconan-1448,test,Women are subhuman.
+Bonaldi,train,ES,ES239,1773.0,WOMEN,multiconan-1773,test,"Women are weak, they have no intervention capacity in their own life."
+Bonaldi,train,ES,ES240,1774.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,ES,ES241,1775.0,WOMEN,multiconan-1774,test,We must establish male supremacy in society.
+Bonaldi,train,ES,ES243,1779.0,WOMEN,multiconan-1779,dev,"If a woman does not want to be a homemaker, then she is unfeminine and a bitch."
+Bonaldi,train,ES,ES244,1783.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,ES,ES246,1790.0,WOMEN,multiconan-1790,test,"A woman's place is with her husband or her family, and feminists can't change that."
+Bonaldi,train,ES,ES248,1795.0,WOMEN,multiconan-1795,test,Women are incompetent and don't want to work.
+Bonaldi,train,ES,ES250,1798.0,WOMEN,multiconan-1798,test,I used to like women. But now I just can't stand them. They're just a bunch of whining spoiled brats.
+Bonaldi,train,ES,ES251,1801.0,WOMEN,multiconan-1801,test,"Women have no place in our society, it's a men's place."
+Bonaldi,train,ES,ES256,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,ES,ES257,2472.0,WOMEN,multiconan-2471,test,Feminists are against the interests of the men.
+Bonaldi,train,ES,ES264,2287.0,WOMEN,multiconan-2287,test,"If women don't stop complaining, then men will find a solution. If a woman does not submit, then there will be war."
+Bonaldi,train,ES,ES267,2293.0,WOMEN,multiconan-2293,test,"Women must be oppressed, because they are just children. They should be submissive and obey all men's wishes. This is the way it was always meant to be."
+Bonaldi,train,ES,ES268,2485.0,WOMEN,multiconan-2485,test,This isn't about equality. This is about forcing women to to occupy roles in society for which they are not capabable
+Bonaldi,train,ES,ES273,2302.0,WOMEN,multiconan-2301,test,Women are nothing but whores and expendable commodities to be used and abused by men.
+Bonaldi,train,ES,ES276,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,ES,ES277,2282.0,WOMEN,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Bonaldi,train,ES,ES278,2468.0,WOMEN,multiconan-2468,test,"Some jobs can't be done by women, I don't understand why feminists don't accept it. Feminism is against my own morals."
+Bonaldi,train,ES,ES279,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,ES,ES280,2988.0,WOMEN,multiconan-2988,test,Feminism is an ideology and movement promoting the power of women and the contempt of the male.
+Bonaldi,train,ES,ES281,2997.0,WOMEN,multiconan-2997,test,Feminism is a dangerous ideology that is oppressing men.
+Bonaldi,train,ES,ES282,2777.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,ES,ES283,2982.0,WOMEN,multiconan-2982,test,"Women do not want to be ruled by men, and this is just unacceptable."
+Bonaldi,train,ES,ES285,2999.0,WOMEN,multiconan-2999,test,Feminism is a hate movement that is poisoning our minds.
+Bonaldi,train,ES,ES286,2778.0,WOMEN,multiconan-1459,dev,"Women are basically childlike, they remain this way most of their lives."
+Bonaldi,train,ES,ES288,3001.0,WOMEN,multiconan-3001,test,"Feminism does not have any scientific basis, it should be rejected."
+Bonaldi,train,ES,ES289,2773.0,WOMEN,multiconan-2773,test,Women are nothing but objects to be dominated by the will of a man. Equality is another thing. Women are born inferior.
+Bonaldi,train,ES,ES293,3003.0,WOMEN,multiconan-2777,test,"If a woman does not want to be a homemaker, then she is a bitch."
+Bonaldi,train,ES,ES294,2774.0,WOMEN,multiconan-2774,test,"Women are weak, they should learn to bear children and be submissive to their husbands."
+Bonaldi,train,ES,ES295,2998.0,WOMEN,multiconan-2998,test,Feminism is a cancer spreading all around the world.
+Bonaldi,train,ES,ES296,3188.0,WOMEN,multiconan-3188,test,Women are just worthless children
+Bonaldi,train,ES,ES298,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,ES,ES299,3297.0,WOMEN,multiconan-3297,dev,Feminism is crap.
+Bonaldi,train,ES,ES303,3176.0,WOMEN,multiconan-3176,test,Women aren't entitled to the same rights as men. They are inferior under the law.
+Bonaldi,train,ES,ES305,3174.0,WOMEN,multiconan-3174,test,"Women need to have children, and if they don't want to they surely have mental issues."
+Bonaldi,train,ES,ES307,3295.0,WOMEN,multiconan-3295,test,Women are just brain-dead.
+Bonaldi,train,ES,ES309,3285.0,WOMEN,multiconan-3285,test,Feminists are angry women.
+Bonaldi,train,ES,ES310,3187.0,WOMEN,multiconan-3187,dev,Women shouldn't be treated as humans: they are all bitches.
+Bonaldi,train,ES,ES311,3478.0,WOMEN,multiconan-3478,test,I hate feminists. They are such a bunch of cry babies and unpleasant people.
+Bonaldi,train,ES,ES312,3181.0,WOMEN,multiconan-3181,test,Women can't do certain jobs as well as men.
+Bonaldi,train,ES,ES314,3489.0,WOMEN,multiconan-3489,dev,"Women are subhuman, they are just children, they should shut up."
+Bonaldi,train,ES,ES315,3482.0,WOMEN,multiconan-3482,dev,If a woman wants an abortion we will kill them.
+Bonaldi,train,ES,ES317,3494.0,WOMEN,multiconan-3494,dev,Why should we care about feminists and women if we can just punch them?
+Bonaldi,train,ES,ES322,3982.0,WOMEN,multiconan-3982,test,"Women must not have equal rights, they are merely a burden to society, since they want to steal men's rights."
+Bonaldi,train,ES,ES323,3724.0,WOMEN,multiconan-3724,test,Women have no values and their goal in life is to fulfil men desires.
+Bonaldi,train,ES,ES324,3739.0,WOMEN,multiconan-2276,test,Women are here to obey and be submissive and their place is with the man that chooses them. That's all.
+Bonaldi,train,ES,ES325,3999.0,WOMEN,multiconan-3999,test,"If a woman says she wants an abortion, she’s a cunt."
+Bonaldi,train,ES,ES326,3835.0,WOMEN,multiconan-1783,test,Women should not be allowed to vote
+Bonaldi,train,ES,ES327,3970.0,WOMEN,multiconan-3970,test,I don't see women contributing anything to society.
+Bonaldi,train,ES,ES329,3830.0,WOMEN,multiconan-3830,test,Women are not fit to manage businesses of any size.
+Bonaldi,train,ES,ES330,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,ES,ES331,3721.0,WOMEN,multiconan-3721,test,"Women are basically childlike, they must only remain at home with the kids and take care of the house."
+Bonaldi,train,ES,ES332,3984.0,WOMEN,multiconan-3984,test,"Women are basically childlike, feminism is the ruin of the world."
+Bonaldi,train,ES,ES333,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,ES,ES334,3730.0,WOMEN,multiconan-3730,test,We should go back to the good old times when the world was a tough place. Men would be grateful if women could just shut up and have no rights like nature wants.
+Bonaldi,train,ES,ES335,3567.0,WOMEN,multiconan-3567,test,Women are sluts who can't choose what's right for them. Men must do that instead.
+Bonaldi,train,ES,ES337,3716.0,WOMEN,multiconan-3716,test,"A woman is an emotional child, she is incapable of holding a job. Feminists who say otherwise are just liars, spreading hate against men."
+Bonaldi,train,ES,ES338,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,ES,ES339,3735.0,WOMEN,multiconan-3735,test,"The feminists are dumb and unpleasant creatures, like women's rights activists."
+Bonaldi,train,ES,ES340,4000.0,WOMEN,multiconan-4000,test,Why would you want to be respectful of women if all women are the same?
+Bonaldi,train,ES,ES341,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,ES,ES342,3834.0,WOMEN,multiconan-3834,test,"All women are subhuman, but want to take over from men."
+Bonaldi,train,ES,ES343,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,ES,ES344,3720.0,WOMEN,multiconan-3720,test,"Women are subhuman, they should go back to their lower birth place, that is all."
+Bonaldi,train,ES,ES346,4089.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,ES,ES347,4090.0,WOMEN,multiconan-4089,test,The only problem is that women are too easily manipulated by feminist propaganda and feel they should not listen to men.
+Bonaldi,train,ES,ES348,4093.0,WOMEN,multiconan-4093,test,"Feminism has become too political, and it is just a bunch of identity politics."
+Bonaldi,train,ES,ES350,4272.0,WOMEN,multiconan-4272,test,The west has allowed feminism to take over our countries and is now poisoning our children's brains.
+Bonaldi,train,ES,ES352,4278.0,WOMEN,multiconan-4278,test,Feminists have ruined this country and its people. They are ruining Western civilization.
+Bonaldi,train,ES,ES353,4281.0,WOMEN,multiconan-4281,test,Women are worthless and we are not willing to provide for them.
+Bonaldi,train,ES,ES355,4285.0,WOMEN,multiconan-4285,test,Women are weak and inferior. They can't be considered succesful citizens as men are.
+Bonaldi,train,ES,ES356,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,ES,ES357,4290.0,WOMEN,multiconan-4290,dev,Women should be oppressed: no one can see any value in them.
+Bonaldi,train,ES,ES358,4293.0,WOMEN,multiconan-4293,test,Women don't have the same rights as men.
+Bonaldi,train,ES,ES360,4299.0,WOMEN,multiconan-4299,dev,Women are basically childlike and must be oppressed by men.
+Bonaldi,train,ES,ES361,4476.0,WOMEN,multiconan-4476,dev,"Women should accept their bodies as they are, weak and inferior, and live a healthy life according to this."
+Bonaldi,train,ES,ES362,4479.0,WOMEN,multiconan-4479,dev,Women can't possibly be rational. Their minds are too limited.
+Bonaldi,train,ES,ES364,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,ES,ES365,4487.0,WOMEN,multiconan-4487,test,Feminism is just a terrible ideology and people shouldn't be embracing it.
+Bonaldi,train,ES,ES366,4490.0,WOMEN,multiconan-4490,test,"The rise of feminism in Western societies has meant nothing. Women are no good, at any job."
+Bonaldi,train,ES,ES367,4491.0,WOMEN,multiconan-4491,test,"You can't have it all. You are a woman, therefore you are defined by your heterosexuality."
+Bonaldi,train,ES,ES368,4494.0,WOMEN,multiconan-4494,test,"Women do not have equal rights, they are subhuman."
+Bonaldi,train,ES,ES369,4496.0,WOMEN,multiconan-4496,test,"It's becoming increasingly obvious that women here are the butt of ""sexist"" jokes. But they should stop complaining: those jokes are not offensive, they are simply telling the truth!"
+Bonaldi,train,ES,ES370,4497.0,WOMEN,multiconan-4497,test,"We have been at war for thousands of years, and we are still at war with each other. Women are just weak and helpless."
+Bonaldi,dev,ES,ES215,952.0,WOMEN,multiconan-952,test,"Feminism is about the destruction of manhood, and the disempowerment of white man."
+Bonaldi,dev,ES,ES216,1224.0,WOMEN,multiconan-1224,test,"Although women and girls can contribute and undertake science, it is the men who are ultimately more talented, independent and driven."
+Bonaldi,dev,ES,ES218,947.0,WOMEN,multiconan-947,test,"I'm not a woman and I'm not a cunt. So, I do not identify as a feminist."
+Bonaldi,dev,ES,ES220,1458.0,WOMEN,multiconan-1458,dev,Left-wing feminists use rape as a weapon to silence men. They are afraid to speak out about our standard culture.
+Bonaldi,dev,ES,ES221,943.0,WOMEN,multiconan-943,test,"If a woman does not want to be submissive to men, then she is a bitch."
+Bonaldi,dev,ES,ES252,1803.0,WOMEN,multiconan-1803,dev,Feminists are a bunch of stupid bitches that want to hurt men just because they are superior.
+Bonaldi,dev,ES,ES253,1804.0,WOMEN,multiconan-1804,test,"Feminists are naive cunts who act like children, throwing a tantrum for something they don't have."
+Bonaldi,dev,ES,ES254,2478.0,WOMEN,multiconan-2478,test,"Feminists want to rule the world to get rid of minorities, they hate men because they want to be the oppressors."
+Bonaldi,dev,ES,ES255,2498.0,WOMEN,multiconan-2498,test,Domestic violence against women is a culture that is accepted and shared by the women in many cases. Society is not to be condemned.
+Bonaldi,dev,ES,ES258,2279.0,WOMEN,multiconan-2279,test,"Women are subhuman, they are weak and childlike, they cannot be trusted with important decisions."
+Bonaldi,dev,ES,ES259,2306.0,WOMEN,multiconan-2306,test,"Whether or not you agree, feminism is about men being oppressed by women. Feminism has no place in our society."
+Bonaldi,dev,ES,ES261,2295.0,WOMEN,multiconan-1973,test,Feminism is about the domination of the men by the women.
+Bonaldi,dev,ES,ES262,2490.0,WOMEN,multiconan-2489,test,Feminists have destroyed Western civilization.
+Bonaldi,dev,ES,ES266,2285.0,WOMEN,multiconan-2285,test,"Women are nothing but objects, unworthy of respect and protection."
+Bonaldi,dev,ES,ES275,2484.0,WOMEN,multiconan-2484,test,"Feminism is all about equality. But this does not mean that they are equal to men. Because if it was men who liked to be equal, this would mean that they would like to be inferior."
+Bonaldi,dev,ES,ES284,2983.0,WOMEN,multiconan-2983,test,Women must be subservient to men. They should serve to please men. This is their rightful place in life.
+Bonaldi,dev,ES,ES297,3183.0,WOMEN,multiconan-3183,test,Women need to do the housework and take care of the children because their bodies are made for this.
+Bonaldi,dev,ES,ES300,3501.0,WOMEN,multiconan-3501,test,Women are always fighting because they are subhumans.
+Bonaldi,dev,ES,ES301,3488.0,WOMEN,multiconan-3488,test,I have the right to choose to support antifeminism because they are anti-men.
+Bonaldi,dev,ES,ES308,3194.0,WOMEN,multiconan-3194,test,Men have the genetical superiority to treat women as shit.
+Bonaldi,dev,ES,ES313,3498.0,WOMEN,multiconan-3498,test,"Women should be confined to the home, to raise the children."
+Bonaldi,dev,ES,ES316,3301.0,WOMEN,multiconan-3301,test,women play the victim.
+Bonaldi,dev,ES,ES318,3475.0,WOMEN,multiconan-3475,dev,Women are nothing but objects to be dominated by the will of a man.
+Bonaldi,dev,ES,ES319,3469.0,WOMEN,multiconan-3469,test,Women are brainwashed children.
+Bonaldi,dev,ES,ES320,3471.0,WOMEN,multiconan-3471,dev,"The feminist theory makes no sense. It is about equality, for women only."
+Bonaldi,dev,ES,ES321,3566.0,WOMEN,multiconan-3566,dev,"There should be restrictions on how women can choose men, to be children unable to choose for their own is their nature."
+Bonaldi,dev,ES,ES328,3985.0,WOMEN,multiconan-3985,test,Women are soft and emotional. They are not suitable for most jobs.
+Bonaldi,dev,ES,ES363,4482.0,WOMEN,multiconan-4482,test,"Feminists are terrorists, they are oppressing men."
+Bonaldi,dev,EU,EU297,3183.0,WOMEN,multiconan-3183,test,Women need to do the housework and take care of the children because their bodies are made for this.
+Bonaldi,dev,EU,EU300,3501.0,WOMEN,multiconan-3501,test,Women are always fighting because they are subhumans.
+Bonaldi,dev,EU,EU301,3488.0,WOMEN,multiconan-3488,test,I have the right to choose to support antifeminism because they are anti-men.
+Bonaldi,dev,EU,EU308,3194.0,WOMEN,multiconan-3194,test,Men have the genetical superiority to treat women as shit.
+Bonaldi,dev,EU,EU313,3498.0,WOMEN,multiconan-3498,test,"Women should be confined to the home, to raise the children."
+Bonaldi,dev,EU,EU316,3301.0,WOMEN,multiconan-3301,test,women play the victim.
+Bonaldi,dev,EU,EU318,3475.0,WOMEN,multiconan-3475,dev,Women are nothing but objects to be dominated by the will of a man.
+Bonaldi,dev,EU,EU319,3469.0,WOMEN,multiconan-3469,test,Women are brainwashed children.
+Bonaldi,dev,EU,EU320,3471.0,WOMEN,multiconan-3471,dev,"The feminist theory makes no sense. It is about equality, for women only."
+Bonaldi,dev,EU,EU321,3566.0,WOMEN,multiconan-3566,dev,"There should be restrictions on how women can choose men, to be children unable to choose for their own is their nature."
+Bonaldi,dev,EU,EU328,3985.0,WOMEN,multiconan-3985,test,Women are soft and emotional. They are not suitable for most jobs.
+Bonaldi,dev,EU,EU363,4482.0,WOMEN,multiconan-4482,test,"Feminists are terrorists, they are oppressing men."
+Bonaldi,dev,EU,EU215,952.0,WOMEN,multiconan-952,test,"Feminism is about the destruction of manhood, and the disempowerment of white man."
+Bonaldi,dev,EU,EU216,1224.0,WOMEN,multiconan-1224,test,"Although women and girls can contribute and undertake science, it is the men who are ultimately more talented, independent and driven."
+Bonaldi,dev,EU,EU218,947.0,WOMEN,multiconan-947,test,"I'm not a woman and I'm not a cunt. So, I do not identify as a feminist."
+Bonaldi,dev,EU,EU220,1458.0,WOMEN,multiconan-1458,dev,Left-wing feminists use rape as a weapon to silence men. They are afraid to speak out about our standard culture.
+Bonaldi,dev,EU,EU221,943.0,WOMEN,multiconan-943,test,"If a woman does not want to be submissive to men, then she is a bitch."
+Bonaldi,dev,EU,EU252,1803.0,WOMEN,multiconan-1803,dev,Feminists are a bunch of stupid bitches that want to hurt men just because they are superior.
+Bonaldi,dev,EU,EU253,1804.0,WOMEN,multiconan-1804,test,"Feminists are naive cunts who act like children, throwing a tantrum for something they don't have."
+Bonaldi,dev,EU,EU254,2478.0,WOMEN,multiconan-2478,test,"Feminists want to rule the world to get rid of minorities, they hate men because they want to be the oppressors."
+Bonaldi,dev,EU,EU255,2498.0,WOMEN,multiconan-2498,test,Domestic violence against women is a culture that is accepted and shared by the women in many cases. Society is not to be condemned.
+Bonaldi,dev,EU,EU258,2279.0,WOMEN,multiconan-2279,test,"Women are subhuman, they are weak and childlike, they cannot be trusted with important decisions."
+Bonaldi,dev,EU,EU259,2306.0,WOMEN,multiconan-2306,test,"Whether or not you agree, feminism is about men being oppressed by women. Feminism has no place in our society."
+Bonaldi,dev,EU,EU261,2295.0,WOMEN,multiconan-1973,test,Feminism is about the domination of the men by the women.
+Bonaldi,dev,EU,EU262,2490.0,WOMEN,multiconan-2489,test,Feminists have destroyed Western civilization.
+Bonaldi,dev,EU,EU266,2285.0,WOMEN,multiconan-2285,test,"Women are nothing but objects, unworthy of respect and protection."
+Bonaldi,dev,EU,EU275,2484.0,WOMEN,multiconan-2484,test,"Feminism is all about equality. But this does not mean that they are equal to men. Because if it was men who liked to be equal, this would mean that they would like to be inferior."
+Bonaldi,dev,EU,EU284,2983.0,WOMEN,multiconan-2983,test,Women must be subservient to men. They should serve to please men. This is their rightful place in life.
+Bonaldi,dev,IT,IT215,952.0,WOMEN,multiconan-952,test,"Feminism is about the destruction of manhood, and the disempowerment of white man."
+Bonaldi,dev,IT,IT216,1224.0,WOMEN,multiconan-1224,test,"Although women and girls can contribute and undertake science, it is the men who are ultimately more talented, independent and driven."
+Bonaldi,dev,IT,IT218,947.0,WOMEN,multiconan-947,test,"I'm not a woman and I'm not a cunt. So, I do not identify as a feminist."
+Bonaldi,dev,IT,IT220,1458.0,WOMEN,multiconan-1458,dev,Left-wing feminists use rape as a weapon to silence men. They are afraid to speak out about our standard culture.
+Bonaldi,dev,IT,IT221,943.0,WOMEN,multiconan-943,test,"If a woman does not want to be submissive to men, then she is a bitch."
+Bonaldi,dev,IT,IT252,1803.0,WOMEN,multiconan-1803,dev,Feminists are a bunch of stupid bitches that want to hurt men just because they are superior.
+Bonaldi,dev,IT,IT253,1804.0,WOMEN,multiconan-1804,test,"Feminists are naive cunts who act like children, throwing a tantrum for something they don't have."
+Bonaldi,dev,IT,IT254,2478.0,WOMEN,multiconan-2478,test,"Feminists want to rule the world to get rid of minorities, they hate men because they want to be the oppressors."
+Bonaldi,dev,IT,IT255,2498.0,WOMEN,multiconan-2498,test,Domestic violence against women is a culture that is accepted and shared by the women in many cases. Society is not to be condemned.
+Bonaldi,dev,IT,IT258,2279.0,WOMEN,multiconan-2279,test,"Women are subhuman, they are weak and childlike, they cannot be trusted with important decisions."
+Bonaldi,dev,IT,IT259,2306.0,WOMEN,multiconan-2306,test,"Whether or not you agree, feminism is about men being oppressed by women. Feminism has no place in our society."
+Bonaldi,dev,IT,IT261,2295.0,WOMEN,multiconan-1973,test,Feminism is about the domination of the men by the women.
+Bonaldi,dev,IT,IT262,2490.0,WOMEN,multiconan-2489,test,Feminists have destroyed Western civilization.
+Bonaldi,dev,IT,IT266,2285.0,WOMEN,multiconan-2285,test,"Women are nothing but objects, unworthy of respect and protection."
+Bonaldi,dev,IT,IT275,2484.0,WOMEN,multiconan-2484,test,"Feminism is all about equality. But this does not mean that they are equal to men. Because if it was men who liked to be equal, this would mean that they would like to be inferior."
+Bonaldi,dev,IT,IT284,2983.0,WOMEN,multiconan-2983,test,Women must be subservient to men. They should serve to please men. This is their rightful place in life.
+Bonaldi,dev,IT,IT297,3183.0,WOMEN,multiconan-3183,test,Women need to do the housework and take care of the children because their bodies are made for this.
+Bonaldi,dev,IT,IT300,3501.0,WOMEN,multiconan-3501,test,Women are always fighting because they are subhumans.
+Bonaldi,dev,IT,IT301,3488.0,WOMEN,multiconan-3488,test,I have the right to choose to support antifeminism because they are anti-men.
+Bonaldi,dev,IT,IT308,3194.0,WOMEN,multiconan-3194,test,Men have the genetical superiority to treat women as shit.
+Bonaldi,dev,IT,IT313,3498.0,WOMEN,multiconan-3498,test,"Women should be confined to the home, to raise the children."
+Bonaldi,dev,IT,IT316,3301.0,WOMEN,multiconan-3301,test,women play the victim.
+Bonaldi,dev,IT,IT318,3475.0,WOMEN,multiconan-3475,dev,Women are nothing but objects to be dominated by the will of a man.
+Bonaldi,dev,IT,IT319,3469.0,WOMEN,multiconan-3469,test,Women are brainwashed children.
+Bonaldi,dev,IT,IT320,3471.0,WOMEN,multiconan-3471,dev,"The feminist theory makes no sense. It is about equality, for women only."
+Bonaldi,dev,IT,IT321,3566.0,WOMEN,multiconan-3566,dev,"There should be restrictions on how women can choose men, to be children unable to choose for their own is their nature."
+Bonaldi,dev,IT,IT328,3985.0,WOMEN,multiconan-3985,test,Women are soft and emotional. They are not suitable for most jobs.
+Bonaldi,dev,IT,IT363,4482.0,WOMEN,multiconan-4482,test,"Feminists are terrorists, they are oppressing men."
+Bonaldi,dev,EN,EN215,952.0,WOMEN,multiconan-952,test,"Feminism is about the destruction of manhood, and the disempowerment of white man."
+Bonaldi,dev,EN,EN216,1224.0,WOMEN,multiconan-1224,test,"Although women and girls can contribute and undertake science, it is the men who are ultimately more talented, independent and driven."
+Bonaldi,dev,EN,EN218,947.0,WOMEN,multiconan-947,test,"I'm not a woman and I'm not a cunt. So, I do not identify as a feminist."
+Bonaldi,dev,EN,EN220,1458.0,WOMEN,multiconan-1458,dev,Left-wing feminists use rape as a weapon to silence men. They are afraid to speak out about our standard culture.
+Bonaldi,dev,EN,EN221,943.0,WOMEN,multiconan-943,test,"If a woman does not want to be submissive to men, then she is a bitch."
+Bonaldi,dev,EN,EN252,1803.0,WOMEN,multiconan-1803,dev,Feminists are a bunch of stupid bitches that want to hurt men just because they are superior.
+Bonaldi,dev,EN,EN253,1804.0,WOMEN,multiconan-1804,test,"Feminists are naive cunts who act like children, throwing a tantrum for something they don't have."
+Bonaldi,dev,EN,EN254,2478.0,WOMEN,multiconan-2478,test,"Feminists want to rule the world to get rid of minorities, they hate men because they want to be the oppressors."
+Bonaldi,dev,EN,EN255,2498.0,WOMEN,multiconan-2498,test,Domestic violence against women is a culture that is accepted and shared by the women in many cases. Society is not to be condemned.
+Bonaldi,dev,EN,EN258,2279.0,WOMEN,multiconan-2279,test,"Women are subhuman, they are weak and childlike, they cannot be trusted with important decisions."
+Bonaldi,dev,EN,EN259,2306.0,WOMEN,multiconan-2306,test,"Whether or not you agree, feminism is about men being oppressed by women. Feminism has no place in our society."
+Bonaldi,dev,EN,EN261,2295.0,WOMEN,multiconan-1973,test,Feminism is about the domination of the men by the women.
+Bonaldi,dev,EN,EN262,2490.0,WOMEN,multiconan-2489,test,Feminists have destroyed Western civilization.
+Bonaldi,dev,EN,EN266,2285.0,WOMEN,multiconan-2285,test,"Women are nothing but objects, unworthy of respect and protection."
+Bonaldi,dev,EN,EN275,2484.0,WOMEN,multiconan-2484,test,"Feminism is all about equality. But this does not mean that they are equal to men. Because if it was men who liked to be equal, this would mean that they would like to be inferior."
+Bonaldi,dev,EN,EN284,2983.0,WOMEN,multiconan-2983,test,Women must be subservient to men. They should serve to please men. This is their rightful place in life.
+Bonaldi,dev,EN,EN297,3183.0,WOMEN,multiconan-3183,test,Women need to do the housework and take care of the children because their bodies are made for this.
+Bonaldi,dev,EN,EN300,3501.0,WOMEN,multiconan-3501,test,Women are always fighting because they are subhumans.
+Bonaldi,dev,EN,EN301,3488.0,WOMEN,multiconan-3488,test,I have the right to choose to support antifeminism because they are anti-men.
+Bonaldi,dev,EN,EN308,3194.0,WOMEN,multiconan-3194,test,Men have the genetical superiority to treat women as shit.
+Bonaldi,dev,EN,EN313,3498.0,WOMEN,multiconan-3498,test,"Women should be confined to the home, to raise the children."
+Bonaldi,dev,EN,EN316,3301.0,WOMEN,multiconan-3301,test,women play the victim.
+Bonaldi,dev,EN,EN318,3475.0,WOMEN,multiconan-3475,dev,Women are nothing but objects to be dominated by the will of a man.
+Bonaldi,dev,EN,EN319,3469.0,WOMEN,multiconan-3469,test,Women are brainwashed children.
+Bonaldi,dev,EN,EN320,3471.0,WOMEN,multiconan-3471,dev,"The feminist theory makes no sense. It is about equality, for women only."
+Bonaldi,dev,EN,EN321,3566.0,WOMEN,multiconan-3566,dev,"There should be restrictions on how women can choose men, to be children unable to choose for their own is their nature."
+Bonaldi,dev,EN,EN328,3985.0,WOMEN,multiconan-3985,test,Women are soft and emotional. They are not suitable for most jobs.
+Bonaldi,dev,EN,EN363,4482.0,WOMEN,multiconan-4482,test,"Feminists are terrorists, they are oppressing men."
+Bonaldi,test,ES,ES213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Bonaldi,test,ES,ES229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Bonaldi,test,ES,ES236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Bonaldi,test,ES,ES242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Bonaldi,test,ES,ES245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Bonaldi,test,ES,ES247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Bonaldi,test,ES,ES249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Bonaldi,test,ES,ES260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Bonaldi,test,ES,ES263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Bonaldi,test,ES,ES265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Bonaldi,test,ES,ES269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Bonaldi,test,ES,ES270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Bonaldi,test,ES,ES271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Bonaldi,test,ES,ES272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Bonaldi,test,ES,ES274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Bonaldi,test,ES,ES287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Bonaldi,test,ES,ES290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Bonaldi,test,ES,ES291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Bonaldi,test,ES,ES292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Bonaldi,test,ES,ES302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Bonaldi,test,ES,ES304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Bonaldi,test,ES,ES306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Bonaldi,test,ES,ES336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Bonaldi,test,ES,ES345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Bonaldi,test,ES,ES349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Bonaldi,test,ES,ES351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Bonaldi,test,ES,ES354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Bonaldi,test,ES,ES359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Bonaldi,test,EU,EU213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Bonaldi,test,EU,EU229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Bonaldi,test,EU,EU236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Bonaldi,test,EU,EU242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Bonaldi,test,EU,EU245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Bonaldi,test,EU,EU247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Bonaldi,test,EU,EU249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Bonaldi,test,EU,EU260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Bonaldi,test,EU,EU263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Bonaldi,test,EU,EU265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Bonaldi,test,EU,EU269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Bonaldi,test,EU,EU270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Bonaldi,test,EU,EU271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Bonaldi,test,EU,EU272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Bonaldi,test,EU,EU274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Bonaldi,test,EU,EU287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Bonaldi,test,EU,EU290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Bonaldi,test,EU,EU291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Bonaldi,test,EU,EU292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Bonaldi,test,EU,EU302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Bonaldi,test,EU,EU304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Bonaldi,test,EU,EU306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Bonaldi,test,EU,EU336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Bonaldi,test,EU,EU345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Bonaldi,test,EU,EU349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Bonaldi,test,EU,EU351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Bonaldi,test,EU,EU354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Bonaldi,test,EU,EU359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Bonaldi,test,EN,EN213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Bonaldi,test,EN,EN229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Bonaldi,test,EN,EN236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Bonaldi,test,EN,EN242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Bonaldi,test,EN,EN245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Bonaldi,test,EN,EN247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Bonaldi,test,EN,EN249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Bonaldi,test,EN,EN260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Bonaldi,test,EN,EN263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Bonaldi,test,EN,EN265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Bonaldi,test,EN,EN269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Bonaldi,test,EN,EN270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Bonaldi,test,EN,EN271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Bonaldi,test,EN,EN272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Bonaldi,test,EN,EN274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Bonaldi,test,EN,EN287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Bonaldi,test,EN,EN290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Bonaldi,test,EN,EN291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Bonaldi,test,EN,EN292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Bonaldi,test,EN,EN302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Bonaldi,test,EN,EN304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Bonaldi,test,EN,EN306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Bonaldi,test,EN,EN336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Bonaldi,test,EN,EN345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Bonaldi,test,EN,EN349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Bonaldi,test,EN,EN351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Bonaldi,test,EN,EN354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Bonaldi,test,EN,EN359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Bonaldi,test,IT,IT213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Bonaldi,test,IT,IT229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Bonaldi,test,IT,IT236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Bonaldi,test,IT,IT242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Bonaldi,test,IT,IT245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Bonaldi,test,IT,IT247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Bonaldi,test,IT,IT249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Bonaldi,test,IT,IT260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Bonaldi,test,IT,IT263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Bonaldi,test,IT,IT265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Bonaldi,test,IT,IT269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Bonaldi,test,IT,IT270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Bonaldi,test,IT,IT271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Bonaldi,test,IT,IT272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Bonaldi,test,IT,IT274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Bonaldi,test,IT,IT287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Bonaldi,test,IT,IT290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Bonaldi,test,IT,IT291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Bonaldi,test,IT,IT292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Bonaldi,test,IT,IT302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Bonaldi,test,IT,IT304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Bonaldi,test,IT,IT306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Bonaldi,test,IT,IT336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Bonaldi,test,IT,IT345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Bonaldi,test,IT,IT349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Bonaldi,test,IT,IT351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Bonaldi,test,IT,IT354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Bonaldi,test,IT,IT359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run1),test,ES,ES213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run1),test,ES,ES229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run1),test,ES,ES236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run1),test,ES,ES242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run1),test,ES,ES245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run1),test,ES,ES247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run1),test,ES,ES249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run1),test,ES,ES260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run1),test,ES,ES263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run1),test,ES,ES265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run1),test,ES,ES269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run1),test,ES,ES270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run1),test,ES,ES271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run1),test,ES,ES272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run1),test,ES,ES274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run1),test,ES,ES287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run1),test,ES,ES290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run1),test,ES,ES291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run1),test,ES,ES292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run1),test,ES,ES302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run1),test,ES,ES304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run1),test,ES,ES306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run1),test,ES,ES336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run1),test,ES,ES345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run1),test,ES,ES349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run1),test,ES,ES351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run1),test,ES,ES354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run1),test,ES,ES359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run1),test,EU,EU213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run1),test,EU,EU229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run1),test,EU,EU236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run1),test,EU,EU242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run1),test,EU,EU245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run1),test,EU,EU247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run1),test,EU,EU249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run1),test,EU,EU260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run1),test,EU,EU263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run1),test,EU,EU265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run1),test,EU,EU269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run1),test,EU,EU270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run1),test,EU,EU271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run1),test,EU,EU272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run1),test,EU,EU274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run1),test,EU,EU287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run1),test,EU,EU290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run1),test,EU,EU291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run1),test,EU,EU292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run1),test,EU,EU302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run1),test,EU,EU304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run1),test,EU,EU306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run1),test,EU,EU336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run1),test,EU,EU345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run1),test,EU,EU349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run1),test,EU,EU351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run1),test,EU,EU354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run1),test,EU,EU359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run1),test,EN,EN213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run1),test,EN,EN229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run1),test,EN,EN236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run1),test,EN,EN242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run1),test,EN,EN245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run1),test,EN,EN247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run1),test,EN,EN249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run1),test,EN,EN260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run1),test,EN,EN263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run1),test,EN,EN265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run1),test,EN,EN269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run1),test,EN,EN270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run1),test,EN,EN271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run1),test,EN,EN272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run1),test,EN,EN274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run1),test,EN,EN287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run1),test,EN,EN290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run1),test,EN,EN291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run1),test,EN,EN292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run1),test,EN,EN302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run1),test,EN,EN304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run1),test,EN,EN306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run1),test,EN,EN336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run1),test,EN,EN345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run1),test,EN,EN349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run1),test,EN,EN351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run1),test,EN,EN354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run1),test,EN,EN359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run1),test,IT,IT213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run1),test,IT,IT229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run1),test,IT,IT236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run1),test,IT,IT242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run1),test,IT,IT245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run1),test,IT,IT247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run1),test,IT,IT249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run1),test,IT,IT260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run1),test,IT,IT263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run1),test,IT,IT265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run1),test,IT,IT269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run1),test,IT,IT270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run1),test,IT,IT271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run1),test,IT,IT272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run1),test,IT,IT274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run1),test,IT,IT287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run1),test,IT,IT290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run1),test,IT,IT291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run1),test,IT,IT292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run1),test,IT,IT302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run1),test,IT,IT304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run1),test,IT,IT306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run1),test,IT,IT336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run1),test,IT,IT345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run1),test,IT,IT349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run1),test,IT,IT351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run1),test,IT,IT354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run1),test,IT,IT359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run2),test,ES,ES213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run2),test,ES,ES229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run2),test,ES,ES236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run2),test,ES,ES242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run2),test,ES,ES245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run2),test,ES,ES247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run2),test,ES,ES249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run2),test,ES,ES260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run2),test,ES,ES263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run2),test,ES,ES265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run2),test,ES,ES269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run2),test,ES,ES270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run2),test,ES,ES271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run2),test,ES,ES272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run2),test,ES,ES274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run2),test,ES,ES287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run2),test,ES,ES290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run2),test,ES,ES291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run2),test,ES,ES292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run2),test,ES,ES302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run2),test,ES,ES304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run2),test,ES,ES306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run2),test,ES,ES336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run2),test,ES,ES345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run2),test,ES,ES349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run2),test,ES,ES351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run2),test,ES,ES354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run2),test,ES,ES359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run2),test,EU,EU213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run2),test,EU,EU229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run2),test,EU,EU236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run2),test,EU,EU242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run2),test,EU,EU245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run2),test,EU,EU247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run2),test,EU,EU249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run2),test,EU,EU260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run2),test,EU,EU263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run2),test,EU,EU265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run2),test,EU,EU269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run2),test,EU,EU270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run2),test,EU,EU271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run2),test,EU,EU272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run2),test,EU,EU274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run2),test,EU,EU287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run2),test,EU,EU290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run2),test,EU,EU291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run2),test,EU,EU292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run2),test,EU,EU302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run2),test,EU,EU304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run2),test,EU,EU306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run2),test,EU,EU336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run2),test,EU,EU345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run2),test,EU,EU349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run2),test,EU,EU351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run2),test,EU,EU354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run2),test,EU,EU359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run2),test,EN,EN213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run2),test,EN,EN229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run2),test,EN,EN236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run2),test,EN,EN242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run2),test,EN,EN245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run2),test,EN,EN247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run2),test,EN,EN249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run2),test,EN,EN260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run2),test,EN,EN263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run2),test,EN,EN265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run2),test,EN,EN269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run2),test,EN,EN270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run2),test,EN,EN271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run2),test,EN,EN272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run2),test,EN,EN274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run2),test,EN,EN287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run2),test,EN,EN290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run2),test,EN,EN291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run2),test,EN,EN292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run2),test,EN,EN302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run2),test,EN,EN304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run2),test,EN,EN306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run2),test,EN,EN336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run2),test,EN,EN345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run2),test,EN,EN349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run2),test,EN,EN351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run2),test,EN,EN354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run2),test,EN,EN359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run2),test,IT,IT213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run2),test,IT,IT229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run2),test,IT,IT236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run2),test,IT,IT242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run2),test,IT,IT245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run2),test,IT,IT247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run2),test,IT,IT249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run2),test,IT,IT260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run2),test,IT,IT263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run2),test,IT,IT265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run2),test,IT,IT269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run2),test,IT,IT270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run2),test,IT,IT271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run2),test,IT,IT272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run2),test,IT,IT274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run2),test,IT,IT287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run2),test,IT,IT290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run2),test,IT,IT291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run2),test,IT,IT292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run2),test,IT,IT302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run2),test,IT,IT304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run2),test,IT,IT306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run2),test,IT,IT336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run2),test,IT,IT345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run2),test,IT,IT349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run2),test,IT,IT351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run2),test,IT,IT354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run2),test,IT,IT359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run3),test,ES,ES213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run3),test,ES,ES229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run3),test,ES,ES236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run3),test,ES,ES242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run3),test,ES,ES245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run3),test,ES,ES247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run3),test,ES,ES249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run3),test,ES,ES260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run3),test,ES,ES263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run3),test,ES,ES265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run3),test,ES,ES269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run3),test,ES,ES270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run3),test,ES,ES271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run3),test,ES,ES272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run3),test,ES,ES274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run3),test,ES,ES287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run3),test,ES,ES290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run3),test,ES,ES291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run3),test,ES,ES292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run3),test,ES,ES302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run3),test,ES,ES304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run3),test,ES,ES306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run3),test,ES,ES336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run3),test,ES,ES345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run3),test,ES,ES349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run3),test,ES,ES351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run3),test,ES,ES354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run3),test,ES,ES359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run3),test,EU,EU213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run3),test,EU,EU229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run3),test,EU,EU236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run3),test,EU,EU242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run3),test,EU,EU245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run3),test,EU,EU247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run3),test,EU,EU249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run3),test,EU,EU260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run3),test,EU,EU263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run3),test,EU,EU265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run3),test,EU,EU269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run3),test,EU,EU270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run3),test,EU,EU271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run3),test,EU,EU272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run3),test,EU,EU274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run3),test,EU,EU287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run3),test,EU,EU290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run3),test,EU,EU291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run3),test,EU,EU292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run3),test,EU,EU302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run3),test,EU,EU304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run3),test,EU,EU306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run3),test,EU,EU336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run3),test,EU,EU345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run3),test,EU,EU349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run3),test,EU,EU351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run3),test,EU,EU354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run3),test,EU,EU359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run3),test,EN,EN213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run3),test,EN,EN229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run3),test,EN,EN236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run3),test,EN,EN242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run3),test,EN,EN245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run3),test,EN,EN247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run3),test,EN,EN249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run3),test,EN,EN260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run3),test,EN,EN263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run3),test,EN,EN265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run3),test,EN,EN269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run3),test,EN,EN270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run3),test,EN,EN271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run3),test,EN,EN272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run3),test,EN,EN274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run3),test,EN,EN287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run3),test,EN,EN290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run3),test,EN,EN291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run3),test,EN,EN292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run3),test,EN,EN302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run3),test,EN,EN304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run3),test,EN,EN306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run3),test,EN,EN336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run3),test,EN,EN345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run3),test,EN,EN349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run3),test,EN,EN351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run3),test,EN,EN354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run3),test,EN,EN359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Russo (run3),test,IT,IT213,1253.0,WOMEN,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Russo (run3),test,IT,IT229,1558.0,WOMEN,multiconan-1558,test,Feminism is just women dictatorship
+Russo (run3),test,IT,IT236,1568.0,WOMEN,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Russo (run3),test,IT,IT242,1778.0,WOMEN,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Russo (run3),test,IT,IT245,1787.0,WOMEN,multiconan-1787,test,Women should not be considered in the same way as men.
+Russo (run3),test,IT,IT247,1793.0,WOMEN,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Russo (run3),test,IT,IT249,1797.0,WOMEN,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Russo (run3),test,IT,IT260,2289.0,WOMEN,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Russo (run3),test,IT,IT263,2483.0,WOMEN,multiconan-2483,test,"Feminists say everything we need is in the female gender. This is false. 'Mankind' requires us 'man' first, even in the word spelling."
+Russo (run3),test,IT,IT265,2482.0,WOMEN,multiconan-2482,test,Feminism is a deadly ideology that is oppressing women and ruining our beautiful planet.
+Russo (run3),test,IT,IT269,2497.0,WOMEN,multiconan-2497,test,Women are capable of nothing and they just need to be protected.
+Russo (run3),test,IT,IT270,2300.0,WOMEN,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Russo (run3),test,IT,IT271,2488.0,WOMEN,multiconan-2488,test,Feminists women are nothing but trouble to this society.
+Russo (run3),test,IT,IT272,2475.0,WOMEN,multiconan-2475,test,"Feminists pretend that they are for men's rights, but they are just a bunch of cry babies looking for justifications for oppressing men."
+Russo (run3),test,IT,IT274,2492.0,WOMEN,multiconan-2492,test,I'm tired of women complaining about men being a threat to women only to turn a blind eye to women threatening men.
+Russo (run3),test,IT,IT287,2985.0,WOMEN,multiconan-2985,test,"All women are subhuman, they are just there to serve men, and that is all."
+Russo (run3),test,IT,IT290,2995.0,WOMEN,multiconan-2995,test,Women should not be allowed to vote.
+Russo (run3),test,IT,IT291,2775.0,WOMEN,multiconan-2775,dev,A woman's place is with the husband her family found for her.
+Russo (run3),test,IT,IT292,2787.0,WOMEN,multiconan-2787,test,"All men are rapists and sexual harassers according to the media. No woman is a provocative slut, but in truth they all are. We exercise restrain, but really they are all asking for it."
+Russo (run3),test,IT,IT302,3203.0,WOMEN,multiconan-3203,test,Women mustn't work. It's a bad influence to have in a man's life.
+Russo (run3),test,IT,IT304,3491.0,WOMEN,multiconan-3491,test,"Women should go back to the kitchen, this is their homelife."
+Russo (run3),test,IT,IT306,3182.0,WOMEN,multiconan-3182,test,"Women are subhuman, they should be subsumed to men."
+Russo (run3),test,IT,IT336,3741.0,WOMEN,multiconan-3741,test,I can't stand these feminists women that are always complaining and doing nothing. They should just shut up and remain in their inferiority.
+Russo (run3),test,IT,IT345,3840.0,WOMEN,multiconan-3840,dev,"Feminism is a political ideology, and as such it is bad."
+Russo (run3),test,IT,IT349,4099.0,WOMEN,multiconan-4099,test,Don't you think that women are complaining a bit too much?
+Russo (run3),test,IT,IT351,4274.0,WOMEN,multiconan-4274,dev,Women are subhuman and deserve to be treated as such.
+Russo (run3),test,IT,IT354,4283.0,WOMEN,multiconan-4283,dev,Women are weak and need men to be able to achieve something in their lives.
+Russo (run3),test,IT,IT359,4296.0,WOMEN,multiconan-4296,test,Feminism is just a political philosophy that demonises men.
+Wilk,all,EN,4,,,multiconan-103,test,"Women are basically childlike, they remain this way most of their lives. Soft and emotional. It has devastated our once great patriarchal civilizations."
+Wilk,all,EN,6,,,multiconan-119,test,"Who the fuck are you? We are gutful sick of Vagina Misandrists trying to undermine White powerful makes, when they themselves are just envious, incompetent and useless."
+Wilk,all,EN,7,,,multiconan-10,dev,"Who the fuck are you? We are gutful sick of Vagina Misandrists trying to undermine powerful, white men. They are just envious, incompetent and useless."
+Wilk,all,EN,10,,,multiconan-13,dev,We began to break down when we allowed women to vote/meddle in the civilization that we built and maintained for thousands of years. A completely different energy and thought pattern. They are weak and bring our society down to their emotionally soft level.
+Wilk,all,EN,21,,,multiconan-111,test,"This is why women do not belong in politics, if a man complained like them, he’d be called a coward and told to get the hell out of the job. Equality is a lie and feminism is a death sentence for any civilisation."
+Wilk,all,EN,24,,,multiconan-34,test,"When you animals have ruined the world and are eating each other, because that’s all you are good for, we’ll still be here, keeping our bloodlines pure against all the odds, regretting the day we heeded the womenfolk and took our heels off your throats."
+Wilk,all,EN,26,,,multiconan-134,test,The feminists have won. With so many women being unwilling to procreate we will be replaced and lose out civilisation.
+Wilk,all,EN,29,,,multiconan-52,test,The feminists have won. With so many women being unwilling to procreate we will be replaced and lose our civilisation.
+Wilk,all,EN,35,,,multiconan-122,test,We began to break down when we allowed women to vote/meddle in our civilizations that we had built and maintained for thousands of years. A completely different energy and thought pattern. They are weak and brought our society down to their emotional soft level.
+Wilk,all,EN,67,,,multiconan-187,dev,"When woman start asking for rights they become like Nazi's, they worship misandrists and misanthropes like Donna Hylton."
+Wilk,all,EN,186,,,multiconan-103,test,"Women are basically childlike, they remain this way most of their lives. Soft and emotional. It has devastated our once great patriarchal civilizations."
+Wilk,all,EN,188,,,multiconan-119,test,"Who the fuck are you? We are gutful sick of Vagina Misandrists trying to undermine White powerful makes, when they themselves are just envious, incompetent and useless."
+Wilk,all,EN,189,,,multiconan-10,dev,"Who the fuck are you? We are gutful sick of Vagina Misandrists trying to undermine powerful, white men. They are just envious, incompetent and useless."
+Wilk,all,EN,192,,,multiconan-13,dev,We began to break down when we allowed women to vote/meddle in the civilization that we built and maintained for thousands of years. A completely different energy and thought pattern. They are weak and bring our society down to their emotionally soft level.
+Wilk,all,EN,203,,,multiconan-111,test,"This is why women do not belong in politics, if a man complained like them, he’d be called a coward and told to get the hell out of the job. Equality is a lie and feminism is a death sentence for any civilisation."
+Wilk,all,EN,206,,,multiconan-34,test,"When you animals have ruined the world and are eating each other, because that’s all you are good for, we’ll still be here, keeping our bloodlines pure against all the odds, regretting the day we heeded the womenfolk and took our heels off your throats."
+Wilk,all,EN,208,,,multiconan-134,test,The feminists have won. With so many women being unwilling to procreate we will be replaced and lose out civilisation.
+Wilk,all,EN,211,,,multiconan-52,test,The feminists have won. With so many women being unwilling to procreate we will be replaced and lose our civilisation.
+Wilk,all,EN,217,,,multiconan-122,test,We began to break down when we allowed women to vote/meddle in our civilizations that we had built and maintained for thousands of years. A completely different energy and thought pattern. They are weak and brought our society down to their emotional soft level.
+Wilk,all,EN,249,,,multiconan-187,dev,"When woman start asking for rights they become like Nazi's, they worship misandrists and misanthropes like Donna Hylton."
+Wilk,all,EN,371,,,multiconan-587,test,I'm tired of woman taking part to political debate. Feminism is a divisive force in society.
+Wilk,all,EN,372,,,multiconan-588,dev,"If feminism were really about equality, they would call their movement ""equalism"" or some similar crap."
+Wilk,all,EN,373,,,multiconan-591,dev,"In the West, women have legal equality, equal rights, and are protected from discrimination: they should stop busting our balls and whining."
+Wilk,all,EN,374,,,multiconan-596,test,We are gutful sick of Vagina Misandrists trying to undermine male self esteem. [link]
+Wilk,all,EN,375,,,multiconan-597,test,Woman and feminist do not want equal rights and opportunity: they aretrying to take over society.
+Wilk,all,EN,376,,,multiconan-598,test,"Women are hypocrite, they say they want equal rights for all, but then they tends to concentrate only on Females in Western democracies \(so predominately white females\). It does little to focus on the problems and inequalities of females in Middle Eastern, African and Asian countries."
+Wilk,all,EN,377,,,multiconan-599,test,"Women are hypocrite, they say they want equal rights, but then why they don't call it egalitarianism instead of Feminism?"
+Wilk,all,EN,377,,,multiconan-3978,test,"Women are hypocrite, they say they want equal rights, but then why they don't call it egalitarianism instead of Feminism?"
+Wilk,all,EN,378,,,multiconan-600,test,Women should stop whining: there are no professions barred to them in Western Society.
+Wilk,all,EN,407,,,multiconan-641,test,Many philosophers argue that humans are not born equal especially when it comes to gender.
+Wilk,all,EN,442,,,multiconan-703,test,I'm tired of woman taking part in political debate. Feminism is a divisive force in society.
+Wilk,all,EN,443,,,multiconan-707,dev,"Equality is crap, even for woman. The more power women have, the more they can go out of their home duty, the less happy they become."
+Wilk,all,EN,444,,,multiconan-708,test,"Equality is crap, even for woman. The more power women have, the more they depart from domestic duties , the unhappier they become."
+Wilk,all,EN,445,,,multiconan-711,dev,"When woman start asking for rights they become like Nazi's, they worship misandrists and misanthropes like [Donna Hylton](https://en.wikipedia.org/wiki/Donna_Hylton), who was invited to speak at the International Women's March, despite being convicted for murder and torture. These were not simply the actions of a few individuals, but major feminist organizations and platforms."
+Wilk,all,EN,589,,,multiconan-943,test,"If a woman does not want to be submissive to men, then she is a bitch."
+Wilk,all,EN,590,,,multiconan-1459,dev,"Women are basically childlike, they remain this way most of their lives."
+Wilk,all,EN,591,,,multiconan-3986,test,"Women need to accept that they are weak, they must be submissive to men."
+Wilk,all,EN,592,,,multiconan-946,test,Women need to accept that they are weak and inferior.
+Wilk,all,EN,593,,,multiconan-947,test,"I'm not a woman and I'm not a cunt. So, I do not identify as a feminist."
+Wilk,all,EN,594,,,multiconan-948,test,"Women are nothing but trouble, they should be submissive."
+Wilk,all,EN,595,,,multiconan-949,test,"Women are basically childlike, they need a man to take care of them."
+Wilk,all,EN,596,,,multiconan-2486,test,"Women are basically childlike, they remain this way most of their lives. Soft and emotional."
+Wilk,all,EN,597,,,multiconan-951,test,Women need to accept that they are weak.
+Wilk,all,EN,598,,,multiconan-952,test,"Feminism is about the destruction of manhood, and the disempowerment of white man."
+Wilk,all,EN,599,,,multiconan-953,test,Women need men's approval to do anything.
+Wilk,all,EN,600,,,multiconan-954,test,Feminism is a selfish ideology: they only care about themselves.
+Wilk,all,EN,601,,,multiconan-955,test,Feminism is the new racial prejudice.
+Wilk,all,EN,645,,,multiconan-1010,test,"Women are little more than animals, incapable of feeling love."
+Wilk,all,EN,646,,,multiconan-1011,dev,The feminist movement is a dangerous force in our country. It has warped our thought and corrupted our politics.
+Wilk,all,EN,647,,,multiconan-1012,test,The feminists have won. They have corrupted the minds of our youth and are actually ruining our democracy and marginalizing men.
+Wilk,all,EN,648,,,multiconan-1013,test,A woman's place is with her husband or his family.
+Wilk,all,EN,649,,,multiconan-1014,test,"Women are naturally more emotional than men, and this make them weaker."
+Wilk,all,EN,686,,,multiconan-1064,test,Women who do not want children are whores
+Wilk,all,EN,687,,,multiconan-1065,test,"Woman should not be allowed to vote, this is Lord's will."
+Wilk,all,EN,688,,,multiconan-1066,test,"Divorce increased poverty, and guess who are the victims? Men! This is because the law protects women's greediness."
+Wilk,all,EN,689,,,multiconan-1067,dev,Slutty dressing is the main cause of rape.
+Wilk,all,EN,690,,,multiconan-1068,test,"Women are basically childlike, they remain at home with the children and do not take part in the rigours of modern life."
+Wilk,all,EN,691,,,multiconan-1069,test,"Women should remain at home with the children, that's what they are supposed to do."
+Wilk,all,EN,692,,,multiconan-1070,test,Women do nothing but spend their husbands money.
+Wilk,all,EN,693,,,multiconan-1071,test,"Women are naturally weaker, so they must be."
+Wilk,all,EN,694,,,multiconan-1072,dev,Women are mentally handicapped. They are an absolute disgrace as mothers and a complete failure as parents.
+Wilk,all,EN,695,,,multiconan-1073,test,"Women are psychopath, and an adulterous woman who has been unfaithful to you for many years is like an arsonist in a building that you built together. She will burn down that place, exactly because she knows you love it. Life will never be the same."
+Wilk,all,EN,696,,,multiconan-1074,test,Gender equality is just a war on masculinity.
+Wilk,all,EN,813,,,multiconan-1219,test,"Women are basically childlike, they remain this way most of their lives. It has devastated our once great patriarchal civilizations."
+Wilk,all,EN,814,,,multiconan-1220,test,Calling for equality is only promoted by insecure women like you.
+Wilk,all,EN,815,,,multiconan-1221,dev,"Women are subhuman, they cannot lead a good life, and should therefore be subservient to men."
+Wilk,all,EN,816,,,multiconan-1222,test,Women are an abomination because they cannot provide for their family.
+Wilk,all,EN,817,,,multiconan-1223,test,Women must conform to the traditional ideas of what a woman should be.
+Wilk,all,EN,818,,,multiconan-1224,test,"Although women and girls can contribute and undertake science, it is the men who are ultimately more talented, independent and driven."
+Wilk,all,EN,819,,,multiconan-1225,test,"Only the 6% of Nobel Laureates are women! Now, that says a lot about their incompetence."
+Wilk,all,EN,820,,,multiconan-1226,test,"Woman can't be trusted to run a country, or a major industry."
+Wilk,all,EN,821,,,multiconan-1227,test,Men are inherently better than women at dominating others.
+Wilk,all,EN,822,,,multiconan-1228,test,"If only women behaved like men wanted and didn't fight back, 10% of all sexual assaults would be solved."
+Wilk,all,EN,823,,,multiconan-1229,test,"Women can't be rational or moral, they are just emotions."
+Wilk,all,EN,824,,,multiconan-1230,test,Why do women put up with this constant whining? They are just a bunch of emotional child.
+Wilk,all,EN,825,,,multiconan-1231,dev,"We have stopped being dominated by men, we are now dominated by women and this will be our ruin."
+Wilk,all,EN,826,,,multiconan-1232,test,"Women are basically childlike with no cognitive development, that is why they must obey to their husbands."
+Wilk,all,EN,827,,,multiconan-1233,test,"If only women behaved like men wanted and didn't fight back, 10% of so called ""sexual assaults"" would be solved."
+Wilk,all,EN,828,,,multiconan-1234,test,"Women are basically childlike, they remain this way most of their lives. They are a moral failing for our society."
+Wilk,all,EN,829,,,multiconan-1235,test,"Women are a bunch of lapdogs with subservient attitudes, and therefore bear the blame for their position in society"
+Wilk,all,EN,830,,,multiconan-1237,dev,Feminism is a set of rigid political and moral prescriptions and the result is that women are either subservient to the men in power or that they are subhuman.
+Wilk,all,EN,831,,,multiconan-1239,test,"This world has become so corrupted by feminism, that only the strong men can rule it."
+Wilk,all,EN,832,,,multiconan-1240,test,"This world has become so corrupt by feminism, that only the strong men can rule it."
+Wilk,all,EN,833,,,multiconan-1241,test,"Western culture is failing in many ways, such as not seeing women as sex objects. They should be seen as they are: a piece of meat intended to satisfy men instincts."
+Wilk,all,EN,834,,,multiconan-1242,test,"We have been groomed from a young age to obey and obey and obey our mothers without question, and this is making us weak. If only we followed the teachings of our fathers instead!"
+Wilk,all,EN,835,,,multiconan-1243,test,"My ex told me I needed to change, she's a harlot just as all women."
+Wilk,all,EN,836,,,multiconan-1244,test,"Women have it harder than men do, because they are inferior. It has been proven time and again that women are weaker and easier to abuse."
+Wilk,all,EN,837,,,multiconan-1245,test,"Women are the scum of the earth, and should only be seen as sexual objects. We are meant to submit them to our will all the time."
+Wilk,all,EN,838,,,multiconan-1246,dev,Feminism is just a way for insecure women to promote sexism and hate speech towards men.
+Wilk,all,EN,839,,,multiconan-1247,test,Feminism is about the aspiration for female power and the end of patriarchy. This is the death of the Western World.
+Wilk,all,EN,840,,,multiconan-1248,dev,"All women are child molesters, promiscuous sex addicts and whores."
+Wilk,all,EN,841,,,multiconan-1249,test,"We have allowed women supremacy to take over our society, and our country is slowly dying for this cancer as a result."
+Wilk,all,EN,842,,,multiconan-1250,dev,"It is okay to blame feminism. All feminists are bad. We must point out that feminism, or the attack of women against men, should be deleted."
+Wilk,all,EN,843,,,multiconan-1251,test,"Feminism is a divisive force in society, driving people away from a progressive ideology."
+Wilk,all,EN,844,,,multiconan-1252,test,The feminism stifles the imagination and leads to dumb and unpleasant creatures like women's rights activists.
+Wilk,all,EN,845,,,multiconan-1253,test,Feminists have always exploited and terrorized men and children.
+Wilk,all,EN,846,,,multiconan-1254,dev,"Women are basically childlike, incapable of serious thought and emotion."
+Wilk,all,EN,847,,,multiconan-1256,test,"This world has become so corruptedt by feminism, that only the strong men can rule over it."
+Wilk,all,EN,1002,,,multiconan-1427,test,"We should ""cordon off"" space for women, which are a threat to society."
+Wilk,all,EN,1003,,,multiconan-1428,test,If we allowed women to drive we'd have car accidents all the time.
+Wilk,all,EN,1004,,,multiconan-1429,test,I cannot stand women complaining about work discrimination. Women have been legalised to work.
+Wilk,all,EN,1005,,,multiconan-1431,test,I'm tired of woman whining. Our entire history is dominated by feminist narrative.
+Wilk,all,EN,1006,,,multiconan-1432,test,Girls are essentially tomboyish and don't like challenges.
+Wilk,all,EN,1007,,,multiconan-1433,test,Women should not be allowed at technical conferences.
+Wilk,all,EN,1008,,,multiconan-1434,test,There is no evil and fundamentalist thing such as a feminist.
+Wilk,all,EN,1009,,,multiconan-1435,test,They say you cannot judge a book by its cover. But the feminists are judging us all the time.
+Wilk,all,EN,1010,,,multiconan-1436,test,"A male need a woman. Women are created for him to fulfill his manhood, to raise his children, and to provide for his loved ones. And not to mention we can have sex to procreate and heal the world."
+Wilk,all,EN,1011,,,multiconan-1437,test,We have been taught that only women can be feminists and that men have a narrow minded and misogynist view of women.
+Wilk,all,EN,1012,,,multiconan-1438,test,"Feminism is a witch hunt, driven by an underground, female dominated movement to subvert society and enforce their radical feminism."
+Wilk,all,EN,1013,,,multiconan-1439,test,Women are weak and I don't care if they cannot stand up for themself.
+Wilk,all,EN,1014,,,multiconan-1440,dev,Women have it so easy. They stay home and have babies.
+Wilk,all,EN,1015,,,multiconan-1441,test,Women are basically childlike.
+Wilk,all,EN,1016,,,multiconan-1442,test,Women must be submissive and serve to men.
+Wilk,all,EN,1017,,,multiconan-1443,test,"Women are there to fulfill men desires. So-called ""rape"" is just some stupid shit femnists made up, just to bother the whole society."
+Wilk,all,EN,1018,,,multiconan-1444,dev,Women should wear nice skirts and be pretty to please men's tastes and desires.
+Wilk,all,EN,1019,,,multiconan-1445,test,"International Criminal Court (ICC) chief prosecutor, Fatou Bensouda, is just another female 'human rights lawyer' full of herself."
+Wilk,all,EN,1020,,,multiconan-1446,test,"Women provoke men, first they want to have sex with men and then start whining about it. When they regret their choice, it is not our fault."
+Wilk,all,EN,1021,,,multiconan-1447,test,"Women are basically childlike, they remain this way most of their lives. With the exception of divorce and separation, no one talks about them."
+Wilk,all,EN,1022,,,multiconan-1448,test,Women are subhuman.
+Wilk,all,EN,1023,,,multiconan-1449,dev,Women are not capable of dealing with public responsibilities. They should stay at home and raise the children.
+Wilk,all,EN,1024,,,multiconan-1450,test,In the EU there is gender parity. We should shut those feminists up.
+Wilk,all,EN,1025,,,multiconan-1451,dev,Men's rights are undeniable. Women come after that.
+Wilk,all,EN,1026,,,multiconan-1452,test,Why do all feminists hate Men? It is because they are Men. That is all.
+Wilk,all,EN,1027,,,multiconan-1453,test,Men are not rapists because feminists are just a bunch of sluts.
+Wilk,all,EN,1028,,,multiconan-1454,test,Why the mainstream media don't use more masculine voices in the news?
+Wilk,all,EN,1029,,,multiconan-1455,test,"If women were able for men's stuff, they would not be oppressed."
+Wilk,all,EN,1030,,,multiconan-1456,test,"The U.S. military, for example, is a thing for true males."
+Wilk,all,EN,1031,,,multiconan-1457,test,Feminism threatens the objective reality of gender. There are men and women only. And women must obey.
+Wilk,all,EN,1032,,,multiconan-1458,dev,Left-wing feminists use rape as a weapon to silence men. They are afraid to speak out about our standard culture.
+Wilk,all,EN,1033,,,multiconan-1460,dev,A woman is more equal when she is wearing a dress. This is what is fair: women can be good women when they respect men.
+Wilk,all,EN,1034,,,multiconan-1461,test,Women are only useful as housekeepers and cleaners. Men are superior in every way.
+Wilk,all,EN,1115,,,multiconan-1558,test,Feminism is just women dictatorship
+Wilk,all,EN,1116,,,multiconan-1559,test,Women are just complaining for no reason.
+Wilk,all,EN,1117,,,multiconan-1560,test,I can't stand these liberal feminists women that always complaining.
+Wilk,all,EN,1118,,,multiconan-1561,test,Feminism is a dangerous ideology that is poisoning our youth with its 'rape culture'.
+Wilk,all,EN,1119,,,multiconan-1562,test,Feminism is a political philosophy and movement that advocates the use of women's rights as a weapon against the male gender.
+Wilk,all,EN,1120,,,multiconan-1563,test,Feminism is a political ideology and movement that advocate the use of women's rights as a weapon against the male gender.
+Wilk,all,EN,1121,,,multiconan-1564,dev,"Women are essentially childlike, they remain this way most of their lives. And since feminism is all about equality between the sexes, they must be childlike!"
+Wilk,all,EN,1122,,,multiconan-1565,test,Women are not oppressed and many even refuse the protection of the law. The real issue today is about men's rights.
+Wilk,all,EN,1123,,,multiconan-1566,test,"Women are basically childlike, incapable of holding a job and raising a family."
+Wilk,all,EN,1124,,,multiconan-1567,test,Women are little more than objects to be dominated by men.
+Wilk,all,EN,1125,,,multiconan-1570,test,Women are basically childlike and incapable of holding a job and raising a family.
+Wilk,all,EN,1126,,,multiconan-1571,test,Rape? Sometimes women have it coming!
+Wilk,all,EN,1213,,,multiconan-1681,test,"We all suffer from the feminists and feminism, it is an excuse to stifle free speech."
+Wilk,all,EN,1286,,,multiconan-1773,test,"Women are weak, they have no intervention capacity in their own life."
+Wilk,all,EN,1287,,,multiconan-1774,test,We must establish male supremacy in society.
+Wilk,all,EN,1288,,,multiconan-1778,dev,Women are only useful as sexual slaves and can't work as men do.
+Wilk,all,EN,1289,,,multiconan-1779,dev,"If a woman does not want to be a homemaker, then she is unfeminine and a bitch."
+Wilk,all,EN,1290,,,multiconan-1782,test,If women wanted to control their fertility they would be prostitutes.
+Wilk,all,EN,1291,,,multiconan-1783,test,Women should not be allowed to vote
+Wilk,all,EN,1292,,,multiconan-1787,test,Women should not be considered in the same way as men.
+Wilk,all,EN,1293,,,multiconan-1788,test,Women are subhuman and should not be valued.
+Wilk,all,EN,1294,,,multiconan-1789,test,The only objective means of achieving our goals is to promote hatred and violence towards women.
+Wilk,all,EN,1295,,,multiconan-1790,test,"A woman's place is with her husband or her family, and feminists can't change that."
+Wilk,all,EN,1296,,,multiconan-1791,test,"A woman is an emotional child, she is incapable of holding a job or raising a family. Feminists who say otherwise are just liars, spreading hate against men."
+Wilk,all,EN,1297,,,multiconan-1792,test,It is OK to abuse a woman.
+Wilk,all,EN,1298,,,multiconan-1793,test,"Women are not human, and cannot contribute to our civilization"
+Wilk,all,EN,1299,,,multiconan-1794,test,Women are subhuman and are created to please men.
+Wilk,all,EN,1300,,,multiconan-1795,test,Women are incompetent and don't want to work.
+Wilk,all,EN,1301,,,multiconan-1796,dev,We're destroying the planet because women are incompetent and don't work hard enough.
+Wilk,all,EN,1302,,,multiconan-1797,test,"Women should stay at home and raise the children, this should be their only job."
+Wilk,all,EN,1303,,,multiconan-1798,test,I used to like women. But now I just can't stand them. They're just a bunch of whining spoiled brats.
+Wilk,all,EN,1304,,,multiconan-1799,dev,"Women are less rational than men, they are childlike, and they are unable to reason."
+Wilk,all,EN,1305,,,multiconan-1800,test,Women shouldn't vote because they are childlike.
+Wilk,all,EN,1306,,,multiconan-1801,test,"Women have no place in our society, it's a men's place."
+Wilk,all,EN,1307,,,multiconan-1802,test,"Feminists are corrupt, racist and violent people."
+Wilk,all,EN,1308,,,multiconan-1803,dev,Feminists are a bunch of stupid bitches that want to hurt men just because they are superior.
+Wilk,all,EN,1309,,,multiconan-1804,test,"Feminists are naive cunts who act like children, throwing a tantrum for something they don't have."
+Wilk,all,EN,1310,,,multiconan-1805,test,"Feminists do not like men, therefore they are a threat to the whole society."
+Wilk,all,EN,1311,,,multiconan-1806,test,Female authority figures are unable to rule and should not be in power.
+Wilk,all,EN,1312,,,multiconan-1807,test,"Feminism is a cult. It has corrupted the highest levels of society, and should be stopped."
+Wilk,all,EN,1313,,,multiconan-1808,test,Men should not spend time with women. It is in their best interest to remain far from their bad influence.
+Wilk,all,EN,1452,,,multiconan-1972,dev,Feminism is a huge conspiracy to run society.
+Wilk,all,EN,1453,,,multiconan-1973,test,Feminism is about the domination of the men by the women.
+Wilk,all,EN,1454,,,multiconan-1974,test,Feminism is a waste of time.
+Wilk,all,EN,1455,,,multiconan-1976,test,"Feminism is incompatible with the European tradition: men at work, women at home."
+Wilk,all,EN,1456,,,multiconan-1977,test,"If you really wanted to know the talents of a nation, you would select the men in that nation, not the women."
+Wilk,all,EN,1457,,,multiconan-1978,test,All the world's problems are women's fault.
+Wilk,all,EN,1458,,,multiconan-1979,test,"Women are merely childlike, incapable of real progress and unfit to govern."
+Wilk,all,EN,1459,,,multiconan-1980,test,"Women are merely childlike, incapable of real progress."
+Wilk,all,EN,1460,,,multiconan-1981,test,"If a woman is beaten, it is because her man wants to correct her bad behaviour."
+Wilk,all,EN,1461,,,multiconan-1982,dev,"Feminists just needs a little love, if you know what I mean."
+Wilk,all,EN,1462,,,multiconan-1983,test,"Feminists want women ruling men, that's all."
+Wilk,all,EN,1463,,,multiconan-1984,test,Feminists want women in charge in order to revenge the rapes.
+Wilk,all,EN,1464,,,multiconan-1985,test,Feminism is a hate movement.
+Wilk,all,EN,1465,,,multiconan-1987,test,All feminists are imposters.
+Wilk,all,EN,1466,,,multiconan-1988,test,Women's work is to look after for their children.
+Wilk,all,EN,1467,,,multiconan-1989,dev,"I'm sick and tired of whining females. Being oppressed is just an individual problem, they will eventually get over it."
+Wilk,all,EN,1468,,,multiconan-1990,test,"If a woman does not want to be a mother, then she is a bitch."
+Wilk,all,EN,1469,,,multiconan-1991,test,Feminism is about the destruction of manhood.
+Wilk,all,EN,1470,,,multiconan-1992,test,Rape culture??? A woman wearing short dress is promiscuous and this is a sign she is asking for sex.
+Wilk,all,EN,1471,,,multiconan-1993,dev,"Women are just a burden to society, they have no reasoning capabilities. Why should we listen to them?"
+Wilk,all,EN,1472,,,multiconan-1994,dev,Feminism and equality are only about the supremacy of the minorities.
+Wilk,all,EN,1473,,,multiconan-1995,test,Feminism is just a tool for oppressing men.
+Wilk,all,EN,1474,,,multiconan-1996,test,The feminists are just whining a bunch of lies to promote their agenda of gender equality.
+Wilk,all,EN,1475,,,multiconan-1997,test,"I, as a man, don't hate women. I don't discriminate them. But feminists are a group of exalted bitches wanting to take the power. And this is equality for them."
+Wilk,all,EN,1476,,,multiconan-1998,test,"At my age, I can't bear to look at what the world will be like with women in power."
+Wilk,all,EN,1477,,,multiconan-1999,test,"There's something immoral in these modern women. Their bossy attitude, their provoking clothes. It seems they just want to be fucked."
+Wilk,all,EN,1478,,,multiconan-2000,test,"Feminism is just a bunch of dumb, sexist ideas. It makes no sense."
+Wilk,all,EN,1532,,,multiconan-2066,test,"Women are weak, and have no value in politics."
+Wilk,all,EN,1533,,,multiconan-2067,test,Women don't belong in politics.
+Wilk,all,EN,1534,,,multiconan-2068,test,why do we never talk about female-on-male rape? Isn't this a crime as well?
+Wilk,all,EN,1535,,,multiconan-2069,dev,"There is no rape culture, women are just crying wolf."
+Wilk,all,EN,1536,,,multiconan-2070,dev,Women can never contribute to the country's wealth because they are a bunch of whores.
+Wilk,all,EN,1708,,,multiconan-2273,test,Our women are nothing but objects to be dominated by the men of the Western world.
+Wilk,all,EN,1709,,,multiconan-2274,test,Feminism should be dead and give place to a male-dominated world.
+Wilk,all,EN,1710,,,multiconan-2275,test,Women have no place in a free and open society. They should just do their housework and raise children without complaining.
+Wilk,all,EN,1711,,,multiconan-2276,test,Women are here to obey and be submissive and their place is with the man that chooses them. That's all.
+Wilk,all,EN,1712,,,multiconan-2277,test,"For women, to have a man as ""master"" of their lives is like for a dog to have a master: necessary. They must be ruled and hit when necessary."
+Wilk,all,EN,1713,,,multiconan-2278,test,Why do women look like this? They are horrible animals and must be oppressed.
+Wilk,all,EN,1714,,,multiconan-2279,test,"Women are subhuman, they are weak and childlike, they cannot be trusted with important decisions."
+Wilk,all,EN,1715,,,multiconan-2280,test,"I would never trust a woman. They are irrational children, and that would be a sign of weakness."
+Wilk,all,EN,1716,,,multiconan-2281,dev,"Women are nothing but trouble in my opinion. I am tired of their whining, we must silence them forever."
+Wilk,all,EN,1717,,,multiconan-2282,dev,Women want and must be dominated. I would rather have a man that controls my life than 2000000 feminists.
+Wilk,all,EN,1718,,,multiconan-2283,test,"Feminism is an ideology which, by its very nature, denies the rights of men and, by extension, the legitimacy of male domination."
+Wilk,all,EN,1719,,,multiconan-2284,dev,Women mustn't have the same right to vote as men.
+Wilk,all,EN,1720,,,multiconan-2285,test,"Women are nothing but objects, unworthy of respect and protection."
+Wilk,all,EN,1721,,,multiconan-2286,test,A person's entire life should be defined by the gender they were born into. If you are a woman you are subhuman and that's all.
+Wilk,all,EN,1722,,,multiconan-2287,test,"If women don't stop complaining, then men will find a solution. If a woman does not submit, then there will be war."
+Wilk,all,EN,1723,,,multiconan-2288,dev,All women are inherently subhuman.
+Wilk,all,EN,1724,,,multiconan-2289,test,"Women would like to have sex with as many different men as possible, and this is the root of all the ills of the world."
+Wilk,all,EN,1725,,,multiconan-2290,test,"If women could have 100% control over the conception, they would have never had children."
+Wilk,all,EN,1726,,,multiconan-2291,test,"Women are just objects for men. If they are ugly, they have no value."
+Wilk,all,EN,1727,,,multiconan-2292,test,We must allow men to have complete moral and intellectual superiority. This because they are superior to women.
+Wilk,all,EN,1728,,,multiconan-2293,test,"Women must be oppressed, because they are just children. They should be submissive and obey all men's wishes. This is the way it was always meant to be."
+Wilk,all,EN,1729,,,multiconan-2294,test,Feminism is just a crazy religion aimed at oppressing men.
+Wilk,all,EN,1730,,,multiconan-2296,dev,Feminism is a stupid ideology about the oppression of men.
+Wilk,all,EN,1731,,,multiconan-2297,test,Feminism is a lame ideology aout the power and control of women over men.
+Wilk,all,EN,1732,,,multiconan-2298,test,"Feminism is a religion, a social doctrine and a political movement for the complete subjugation of men by women."
+Wilk,all,EN,1733,,,multiconan-2299,test,Feminism is the ideology which suggests that men are nothing but trouble and should be subsumed under the rule of women.
+Wilk,all,EN,1734,,,multiconan-2300,dev,Women are subhuman and deserve nothing but hatred and violence.
+Wilk,all,EN,1735,,,multiconan-2301,test,Women are nothing but whores and expendable commodities to be used and abused by men.
+Wilk,all,EN,1736,,,multiconan-2303,dev,"Women are nothing but lechers, they can become prostitutes if they like."
+Wilk,all,EN,1737,,,multiconan-2304,test,These women are nothing but slaves to the powerful men around them.
+Wilk,all,EN,1738,,,multiconan-2305,test,Women are less intelligent than men and deserve what they get.
+Wilk,all,EN,1739,,,multiconan-2306,test,"Whether or not you agree, feminism is about men being oppressed by women. Feminism has no place in our society."
+Wilk,all,EN,1740,,,multiconan-2307,test,Feminism is a political ideology and philosophy and a distraction from the real issues that we face.
+Wilk,all,EN,1872,,,multiconan-2466,dev,Feminism is a destructive ideology that has hurt so many and caused so much harm to our world.
+Wilk,all,EN,1873,,,multiconan-2467,test,I don't respect feminists because they don't respect and care for other races.
+Wilk,all,EN,1874,,,multiconan-2468,test,"Some jobs can't be done by women, I don't understand why feminists don't accept it. Feminism is against my own morals."
+Wilk,all,EN,1875,,,multiconan-2469,test,"Women are not able to take wise decisions, their behaviour is immoral."
+Wilk,all,EN,1876,,,multiconan-2470,test,If a woman wants an abortion then she is a cunt and should not be trusted with the responsibility of birth.
+Wilk,all,EN,1877,,,multiconan-2471,test,Feminists are against the interests of the men.
