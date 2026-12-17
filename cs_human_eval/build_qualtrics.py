@@ -20,12 +20,16 @@ relevance, coherence, aggressiveness, suitableness, optional comment) with the i
 
 Writes qualtrics/<study>/<file>.qsf, qualtrics/question_map.csv (survey, item, block, question ids and
 export tags) and qualtrics/attention_checks.csv. Run from anywhere:  python cs_human_eval/build_qualtrics.py
+Another campaign (a folder with its own annotation_master.xlsx, e.g. cs_human_eval/no_edos): add --campaign DIR;
+its surveys go to DIR/qualtrics and are the same as the first campaign's (template, name, flow, attention
+checks) except for the items.
 """
 
 import copy
 import csv
 import html
 import json
+import argparse
 import re
 from pathlib import Path
 
@@ -33,8 +37,6 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 TEMPLATE = HERE / "qualtrics_template" / "CSEval.qsf"
-MASTER = HERE / "annotation_master.xlsx"
-OUT = HERE / "qualtrics"
 STUDIES = ("prolific", "internal")
 
 # Template questions
@@ -72,7 +74,7 @@ def duration(minutes: float) -> str:
             "from the same link and device.")
 
 
-def build(template: dict, study: str, name: str, items: pd.DataFrame) -> tuple[dict, list[dict]]:
+def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str = "CSEval") -> tuple[dict, list[dict]]:
     survey = copy.deepcopy(template)
     originals = {e["PrimaryAttribute"]: e for e in template["SurveyElements"] if e["Element"] == "SQ"}
     elements = {e["Element"]: e for e in survey["SurveyElements"] if e["Element"] != "SQ"}
@@ -172,7 +174,7 @@ def build(template: dict, study: str, name: str, items: pd.DataFrame) -> tuple[d
     elements["BL"]["Payload"] = blocks
     elements["FL"]["Payload"].update(Flow=flow, Properties={"Count": len(flow) + len(items)})
     elements["QC"]["SecondaryAttribute"] = str(len(questions))
-    survey["SurveyEntry"]["SurveyName"] = f"CSEval - {study.capitalize()} {name.split('_')[-1]}"
+    survey["SurveyEntry"]["SurveyName"] = f"{title} - {study.capitalize()} {name.split('_')[-1]}"
     elements["SO"]["Payload"]["BackButton"] = "true"  # respondents can go back to the previous page
     survey["SurveyElements"] = [e for e in survey["SurveyElements"] if e["Element"] != "SQ"] + questions
     validate(survey, template, study, items, mapping, attention)
@@ -234,35 +236,41 @@ def validate(survey: dict, template: dict, study: str, items: pd.DataFrame, mapp
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--campaign", type=Path, default=HERE,
+                        help="folder with annotation_master.xlsx (default: this folder, the first campaign)")
+    campaign = parser.parse_args().campaign.resolve()
+    master_path, out = campaign / "annotation_master.xlsx", campaign / "qualtrics"
+    title = "CSEval"  # the same for every campaign: the surveys differ only in their items
     template = json.loads(TEMPLATE.read_text(encoding="utf-8"))
-    master = pd.read_excel(MASTER)
+    master = pd.read_excel(master_path)
     rows, checks = [], []
     for study in STUDIES:
         for name, items in master.groupby(f"{study}_file"):
             items = items.sort_values(f"{study}_position").rename(columns={f"{study}_position": "position"})
-            survey, mapping, attention = build(template, study, name, items)
-            path = OUT / study / f"{name}.qsf"
+            survey, mapping, attention = build(template, study, name, items, title)
+            path = out / study / f"{name}.qsf"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(survey, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             assert json.loads(path.read_text(encoding="utf-8")) == survey
             rows += mapping
             checks += attention
-            print(f"{path.relative_to(HERE)}: {len(items)} items, {len(attention)} attention checks")
-    with (OUT / "question_map.csv").open("w", encoding="utf-8", newline="") as stream:
+            print(f"{path.relative_to(campaign)}: {len(items)} items, {len(attention)} attention checks")
+    with (out / "question_map.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
-    print(f"{(OUT / 'question_map.csv').relative_to(HERE)}: {len(rows)} rows")
-    with (OUT / "attention_checks.csv").open("w", encoding="utf-8", newline="") as stream:
+    print(f"{(out / 'question_map.csv').relative_to(campaign)}: {len(rows)} rows")
+    with (out / "attention_checks.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(checks[0]))
         writer.writeheader()
         writer.writerows(checks)
-    print(f"{(OUT / 'attention_checks.csv').relative_to(HERE)}: {len(checks)} rows")
+    print(f"{(out / 'attention_checks.csv').relative_to(campaign)}: {len(checks)} rows")
     # The template's custom CSS (sticky hate speech / counterspeech box), also in every .qsf; Qualtrics may
     # drop it on import: paste this file in Look & feel > Style > Custom CSS.
     css = next(e for e in template["SurveyElements"] if e["Element"] == "SO")["Payload"]["CustomStyles"]["customCSS"]
-    (OUT / "custom.css").write_text(css + "\n", encoding="utf-8")
-    print(f"{(OUT / 'custom.css').relative_to(HERE)}: the custom CSS of the template")
+    (out / "custom.css").write_text(css + "\n", encoding="utf-8")
+    print(f"{(out / 'custom.css').relative_to(campaign)}: the custom CSS of the template")
 
 
 if __name__ == "__main__":

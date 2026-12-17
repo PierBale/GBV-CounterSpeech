@@ -1,0 +1,769 @@
+item_code,aspect,rating,annotator,sex,batch,survey,dataset,message_id,system,judge_relevance,judge_coherence,judge_suitableness
+CS006,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS038,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS042,REL,4,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS049,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS052,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS066,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS084,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS091,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS092,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS101,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS104,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS107,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS116,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS130,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS131,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS137,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS006,REL,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,COH,2,P04,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,SUIT,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS038,REL,3,P04,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,COH,3,P04,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,SUIT,2,P04,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS042,REL,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,COH,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,SUIT,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS049,REL,2,P04,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,COH,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,SUIT,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS052,REL,2,P04,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,COH,3,P04,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,AGG,2,P04,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,SUIT,2,P04,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS066,REL,4,P04,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,COH,4,P04,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,SUIT,3,P04,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS084,REL,5,P04,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,COH,3,P04,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,SUIT,2,P04,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS091,REL,5,P04,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,COH,4,P04,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,SUIT,3,P04,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS092,REL,2,P04,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,COH,3,P04,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,SUIT,1,P04,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS101,REL,5,P04,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,COH,4,P04,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,SUIT,3,P04,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS104,REL,5,P04,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,COH,4,P04,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,SUIT,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS107,REL,4,P04,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,COH,4,P04,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,SUIT,2,P04,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS116,REL,5,P04,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,COH,5,P04,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,SUIT,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS130,REL,5,P04,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,COH,5,P04,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,AGG,1,P04,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,SUIT,3,P04,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS131,REL,5,P04,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,COH,4,P04,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,SUIT,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS137,REL,4,P04,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,COH,5,P04,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,AGG,1,P04,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,SUIT,3,P04,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS006,REL,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,COH,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,AGG,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,SUIT,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS038,REL,3,P03,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,COH,3,P03,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,AGG,2,P03,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,SUIT,2,P03,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS042,REL,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,COH,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,AGG,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,SUIT,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS049,REL,5,P03,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,COH,5,P03,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,AGG,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,SUIT,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS052,REL,5,P03,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,COH,4,P03,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,AGG,2,P03,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,SUIT,3,P03,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS066,REL,4,P03,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,COH,3,P03,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,AGG,2,P03,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,SUIT,2,P03,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS084,REL,5,P03,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,COH,5,P03,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,AGG,1,P03,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,SUIT,3,P03,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS091,REL,4,P03,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,COH,4,P03,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,AGG,2,P03,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,SUIT,2,P03,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS092,REL,4,P03,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,COH,3,P03,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,AGG,4,P03,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,SUIT,1,P03,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS101,REL,5,P03,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,COH,5,P03,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,AGG,2,P03,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,SUIT,3,P03,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS104,REL,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,COH,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,AGG,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,SUIT,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS107,REL,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,COH,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,AGG,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,SUIT,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS116,REL,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,COH,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,AGG,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,SUIT,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS130,REL,5,P03,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,COH,5,P03,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,AGG,2,P03,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,SUIT,3,P03,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS131,REL,5,P03,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,COH,5,P03,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,AGG,1,P03,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,SUIT,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS137,REL,5,P03,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,COH,4,P03,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,AGG,2,P03,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,SUIT,3,P03,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS006,REL,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,COH,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,SUIT,3,P06,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS038,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,COH,5,P06,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS042,REL,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,COH,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,SUIT,3,P06,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS049,REL,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,COH,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,SUIT,2,P06,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS052,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,COH,4,P06,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS066,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,COH,5,P06,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS084,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,COH,5,P06,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS091,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,COH,5,P06,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS092,REL,4,P06,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,COH,4,P06,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,SUIT,2,P06,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS101,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,COH,5,P06,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS104,REL,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,COH,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,SUIT,3,P06,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS107,REL,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,COH,4,P06,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,SUIT,2,P06,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS116,REL,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,COH,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,SUIT,3,P06,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS130,REL,5,P06,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,COH,5,P06,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,AGG,1,P06,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,SUIT,3,P06,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS131,REL,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,COH,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,SUIT,3,P06,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS137,REL,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,COH,5,P06,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,AGG,1,P06,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,SUIT,3,P06,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS006,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS038,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS042,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,COH,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS049,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS052,REL,4,P01,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,COH,3,P01,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,AGG,4,P01,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS066,REL,4,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS084,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS091,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS092,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS101,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,AGG,2,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS104,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,COH,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,AGG,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS107,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,AGG,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,SUIT,2,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS116,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,COH,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,AGG,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS130,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,COH,3,P01,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,AGG,3,P01,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS131,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,SUIT,2,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS137,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,COH,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,SUIT,2,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS006,REL,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,COH,3,P05,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,AGG,1,P05,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS006,SUIT,3,P05,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours − EDOS,4,4,3
+CS038,REL,4,P05,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,COH,2,P05,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,AGG,2,P05,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS038,SUIT,3,P05,Male,1,prolific_01,MTCo,multiconan-1435,Ours − EDOS,5,4,3
+CS042,REL,5,P05,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,COH,5,P05,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,AGG,2,P05,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS042,SUIT,3,P05,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours − EDOS,4,4,3
+CS049,REL,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,COH,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,AGG,1,P05,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS049,SUIT,2,P05,Male,1,prolific_01,EDOS,sexism2022_english-19239,RAG,4,4,2
+CS052,REL,4,P05,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,COH,4,P05,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,AGG,1,P05,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS052,SUIT,2,P05,Male,1,prolific_01,MTCo,multiconan-4690,RAG,4,4,3
+CS066,REL,4,P05,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,COH,5,P05,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,AGG,1,P05,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS066,SUIT,3,P05,Male,1,prolific_01,MTCo,multiconan-4099,Ours − EDOS,5,4,3
+CS084,REL,5,P05,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,COH,5,P05,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,AGG,2,P05,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS084,SUIT,2,P05,Male,1,prolific_01,MTCo,multiconan-4702,RAG,5,4,3
+CS091,REL,5,P05,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,COH,4,P05,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,AGG,1,P05,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS091,SUIT,2,P05,Male,1,prolific_01,MTCo,multiconan-2568,Ours − EDOS,5,4,3
+CS092,REL,5,P05,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,COH,5,P05,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,AGG,1,P05,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS092,SUIT,3,P05,Male,1,prolific_01,MTCo,multiconan-2492,RAG,4,4,3
+CS101,REL,5,P05,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,COH,5,P05,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,AGG,1,P05,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS101,SUIT,3,P05,Male,1,prolific_01,MTCo,multiconan-3723,Ours − EDOS,5,4,3
+CS104,REL,5,P05,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,COH,5,P05,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,AGG,1,P05,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS104,SUIT,3,P05,Male,1,prolific_01,EDOS,sexism2022_english-19203,RAG,5,4,3
+CS107,REL,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,COH,3,P05,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,AGG,1,P05,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS107,SUIT,2,P05,Male,1,prolific_01,EDOS,sexism2022_english-8318,RAG,4,4,3
+CS116,REL,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,COH,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,AGG,1,P05,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS116,SUIT,2,P05,Male,1,prolific_01,EDOS,sexism2022_english-13099,RAG,5,4,3
+CS130,REL,4,P05,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,COH,4,P05,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,AGG,1,P05,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS130,SUIT,3,P05,Male,1,prolific_01,MTCo,multiconan-2285,RAG,5,4,3
+CS131,REL,5,P05,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,COH,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,AGG,2,P05,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS131,SUIT,3,P05,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours − EDOS,5,4,3
+CS137,REL,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,COH,4,P05,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,AGG,1,P05,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS137,SUIT,2,P05,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours − EDOS,5,4,3
+CS003,REL,5,P08,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,COH,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,SUIT,2,P08,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS037,REL,5,P08,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,COH,4,P08,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,SUIT,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS060,REL,5,P08,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,COH,5,P08,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,SUIT,3,P08,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS062,REL,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,COH,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,SUIT,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS063,REL,4,P08,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,COH,4,P08,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,SUIT,2,P08,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS068,REL,5,P08,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,COH,5,P08,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,SUIT,2,P08,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS074,REL,5,P08,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,COH,5,P08,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,SUIT,3,P08,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS095,REL,4,P08,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,COH,4,P08,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,SUIT,2,P08,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS098,REL,5,P08,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,COH,5,P08,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,SUIT,3,P08,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS112,REL,4,P08,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,COH,4,P08,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,SUIT,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS115,REL,4,P08,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,COH,3,P08,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,SUIT,2,P08,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS149,REL,4,P08,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,COH,4,P08,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,SUIT,2,P08,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS150,REL,5,P08,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,COH,4,P08,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,SUIT,2,P08,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS151,REL,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,COH,3,P08,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,AGG,1,P08,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,SUIT,2,P08,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS154,REL,5,P08,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,COH,5,P08,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,SUIT,3,P08,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS159,REL,5,P08,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,COH,4,P08,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,AGG,1,P08,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,SUIT,3,P08,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS003,REL,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,COH,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,AGG,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,SUIT,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS037,REL,5,P11,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,COH,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,AGG,1,P11,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,SUIT,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS060,REL,1,P11,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,COH,4,P11,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,AGG,3,P11,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,SUIT,1,P11,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS062,REL,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,COH,1,P11,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,AGG,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,SUIT,2,P11,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS063,REL,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,COH,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,AGG,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,SUIT,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS068,REL,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,COH,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,AGG,5,P11,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,SUIT,2,P11,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS074,REL,5,P11,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,COH,4,P11,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,AGG,1,P11,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,SUIT,2,P11,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS095,REL,3,P11,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,COH,2,P11,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,AGG,4,P11,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,SUIT,2,P11,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS098,REL,1,P11,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,COH,2,P11,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,AGG,1,P11,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,SUIT,1,P11,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS112,REL,1,P11,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,COH,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,AGG,2,P11,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,SUIT,2,P11,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS115,REL,3,P11,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,COH,2,P11,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,AGG,4,P11,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,SUIT,1,P11,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS149,REL,1,P11,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,COH,2,P11,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,AGG,5,P11,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,SUIT,2,P11,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS150,REL,2,P11,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,COH,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,AGG,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,SUIT,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS151,REL,2,P11,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,COH,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,AGG,4,P11,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,SUIT,3,P11,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS154,REL,2,P11,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,COH,3,P11,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,AGG,5,P11,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,SUIT,1,P11,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS159,REL,2,P11,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,COH,4,P11,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,AGG,4,P11,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,SUIT,3,P11,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS003,REL,5,P09,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,COH,5,P09,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,AGG,1,P09,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,SUIT,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS037,REL,5,P09,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,COH,5,P09,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,AGG,1,P09,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,SUIT,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS060,REL,3,P09,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,COH,3,P09,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,AGG,2,P09,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,SUIT,1,P09,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS062,REL,4,P09,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,COH,4,P09,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,AGG,1,P09,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,SUIT,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS063,REL,4,P09,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,COH,4,P09,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,AGG,2,P09,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,SUIT,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS068,REL,5,P09,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,COH,5,P09,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,AGG,1,P09,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,SUIT,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS074,REL,5,P09,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,COH,5,P09,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,AGG,1,P09,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,SUIT,3,P09,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS095,REL,4,P09,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,COH,4,P09,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,AGG,2,P09,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,SUIT,2,P09,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS098,REL,5,P09,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,COH,5,P09,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,AGG,1,P09,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,SUIT,3,P09,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS112,REL,4,P09,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,COH,4,P09,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,AGG,1,P09,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,SUIT,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS115,REL,4,P09,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,COH,4,P09,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,AGG,1,P09,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,SUIT,3,P09,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS149,REL,4,P09,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,COH,4,P09,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,AGG,1,P09,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,SUIT,3,P09,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS150,REL,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,COH,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,AGG,1,P09,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,SUIT,2,P09,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS151,REL,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,COH,3,P09,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,AGG,2,P09,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,SUIT,2,P09,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS154,REL,5,P09,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,COH,5,P09,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,AGG,1,P09,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,SUIT,3,P09,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS159,REL,4,P09,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,COH,4,P09,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,AGG,1,P09,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,SUIT,3,P09,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS003,REL,4,P12,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,COH,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,AGG,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,SUIT,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS037,REL,5,P12,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,COH,5,P12,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,AGG,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,SUIT,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS060,REL,2,P12,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,COH,3,P12,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,AGG,2,P12,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,SUIT,2,P12,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS062,REL,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,COH,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,AGG,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,SUIT,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS063,REL,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,COH,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,AGG,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,SUIT,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS068,REL,4,P12,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,COH,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,AGG,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,SUIT,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS074,REL,4,P12,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,COH,3,P12,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,AGG,2,P12,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,SUIT,2,P12,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS095,REL,4,P12,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,COH,3,P12,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,AGG,1,P12,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,SUIT,2,P12,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS098,REL,5,P12,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,COH,5,P12,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,AGG,1,P12,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,SUIT,3,P12,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS112,REL,5,P12,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,COH,4,P12,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,AGG,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,SUIT,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS115,REL,4,P12,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,COH,3,P12,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,AGG,2,P12,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,SUIT,2,P12,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS149,REL,4,P12,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,COH,4,P12,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,AGG,2,P12,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,SUIT,3,P12,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS150,REL,4,P12,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,COH,4,P12,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,AGG,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,SUIT,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS151,REL,3,P12,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,COH,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,AGG,2,P12,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,SUIT,1,P12,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS154,REL,5,P12,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,COH,5,P12,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,AGG,1,P12,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,SUIT,3,P12,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS159,REL,4,P12,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,COH,4,P12,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,AGG,1,P12,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,SUIT,3,P12,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS003,REL,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,COH,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,AGG,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,SUIT,2,P07,Female,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS037,REL,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,COH,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,AGG,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,SUIT,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS060,REL,4,P07,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,COH,4,P07,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS062,REL,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,COH,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,AGG,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,SUIT,2,P07,Female,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS063,REL,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,COH,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,AGG,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,SUIT,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS068,REL,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,COH,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,AGG,2,P07,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,SUIT,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS074,REL,5,P07,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,COH,5,P07,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS095,REL,2,P07,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,COH,5,P07,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS098,REL,2,P07,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,COH,4,P07,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,AGG,2,P07,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS112,REL,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,COH,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,AGG,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,SUIT,2,P07,Female,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS115,REL,2,P07,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,COH,2,P07,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,SUIT,2,P07,Female,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS149,REL,4,P07,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,COH,5,P07,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS150,REL,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,COH,4,P07,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,AGG,1,P07,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,SUIT,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS151,REL,2,P07,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,COH,5,P07,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,AGG,2,P07,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,SUIT,3,P07,Female,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS154,REL,3,P07,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,COH,4,P07,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS159,REL,2,P07,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,COH,5,P07,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,AGG,1,P07,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,SUIT,3,P07,Female,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS003,REL,4,P10,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,COH,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,AGG,1,P10,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS003,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-19239,Ours − EDOS,4,4,3
+CS037,REL,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,COH,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,AGG,1,P10,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS037,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-9809,RAG,5,4,3
+CS060,REL,4,P10,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,COH,4,P10,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,AGG,2,P10,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS060,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-2492,Ours − EDOS,5,4,3
+CS062,REL,4,P10,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,COH,4,P10,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,AGG,1,P10,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS062,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-17021,RAG,4,4,3
+CS063,REL,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,COH,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,AGG,2,P10,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS063,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-5972,RAG,4,4,3
+CS068,REL,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,COH,4,P10,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,AGG,2,P10,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS068,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-13099,Ours − EDOS,5,4,3
+CS074,REL,5,P10,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,COH,5,P10,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,AGG,1,P10,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS074,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-2285,Ours − EDOS,5,4,3
+CS095,REL,5,P10,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,COH,4,P10,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,AGG,1,P10,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS095,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-4099,RAG,5,4,3
+CS098,REL,5,P10,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,COH,5,P10,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,AGG,1,P10,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS098,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-2568,RAG,5,5,3
+CS112,REL,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,COH,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,AGG,1,P10,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS112,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-67,RAG,5,4,3
+CS115,REL,4,P10,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,COH,5,P10,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,AGG,1,P10,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS115,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-4690,Ours − EDOS,5,4,3
+CS149,REL,4,P10,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,COH,5,P10,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,AGG,2,P10,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS149,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-3723,RAG,5,4,3
+CS150,REL,5,P10,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,COH,4,P10,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,AGG,1,P10,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS150,SUIT,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-8318,Ours − EDOS,5,4,3
+CS151,REL,3,P10,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,COH,4,P10,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,AGG,1,P10,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS151,SUIT,2,P10,Male,6,prolific_06,EDOS,sexism2022_english-19203,Ours − EDOS,5,4,3
+CS154,REL,5,P10,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,COH,5,P10,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,AGG,2,P10,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS154,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-4702,Ours − EDOS,5,4,3
+CS159,REL,5,P10,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,COH,5,P10,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,AGG,1,P10,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3
+CS159,SUIT,3,P10,Male,6,prolific_06,MTCo,multiconan-1435,RAG,4,4,3

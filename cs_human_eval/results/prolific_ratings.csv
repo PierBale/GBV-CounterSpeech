@@ -1,0 +1,769 @@
+item_code,aspect,rating,annotator,sex,batch,survey,dataset,message_id,system,judge_relevance,judge_coherence,judge_suitableness
+CS001,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,COH,5,P05,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,AGG,2,P05,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS007,REL,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,COH,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,AGG,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,SUIT,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS022,REL,4,P05,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,COH,4,P05,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,AGG,3,P05,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS026,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,COH,4,P05,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,AGG,2,P05,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS030,REL,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,COH,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,AGG,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,SUIT,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS045,REL,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,COH,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,AGG,2,P05,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,SUIT,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS047,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,COH,5,P05,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,AGG,2,P05,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS053,REL,1,P05,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,COH,2,P05,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,AGG,1,P05,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,SUIT,2,P05,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS060,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,COH,5,P05,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,AGG,3,P05,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS086,REL,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,COH,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,AGG,1,P05,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,SUIT,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS092,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,COH,4,P05,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,AGG,5,P05,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS107,REL,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,COH,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,AGG,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,SUIT,2,P05,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS122,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,COH,4,P05,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,AGG,4,P05,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,SUIT,3,P05,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS141,REL,5,P05,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,COH,4,P05,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,AGG,3,P05,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,SUIT,2,P05,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS150,REL,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,COH,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,AGG,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,SUIT,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS160,REL,5,P05,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,COH,4,P05,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,AGG,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,SUIT,3,P05,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS001,REL,4,P03,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,COH,4,P03,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS007,REL,4,P03,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,COH,4,P03,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,AGG,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,SUIT,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS022,REL,5,P03,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,COH,5,P03,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS026,REL,4,P03,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,COH,5,P03,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS030,REL,4,P03,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,COH,5,P03,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,AGG,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,SUIT,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS045,REL,5,P03,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,COH,5,P03,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,AGG,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,SUIT,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS047,REL,5,P03,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,COH,5,P03,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS053,REL,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,COH,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,AGG,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,SUIT,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS060,REL,3,P03,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,COH,2,P03,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,SUIT,1,P03,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS086,REL,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,COH,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,AGG,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,SUIT,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS092,REL,4,P03,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,COH,4,P03,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS107,REL,4,P03,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,COH,5,P03,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,AGG,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,SUIT,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS122,REL,5,P03,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,COH,5,P03,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS141,REL,5,P03,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,COH,5,P03,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,AGG,1,P03,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,SUIT,3,P03,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS150,REL,4,P03,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,COH,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,AGG,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,SUIT,2,P03,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS160,REL,5,P03,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,COH,4,P03,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,AGG,1,P03,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,SUIT,3,P03,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS001,REL,3,P04,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,COH,3,P04,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,AGG,1,P04,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,SUIT,2,P04,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS007,REL,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,COH,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,SUIT,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS022,REL,4,P04,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,COH,4,P04,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,AGG,1,P04,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,SUIT,3,P04,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS026,REL,5,P04,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,COH,4,P04,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,AGG,2,P04,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,SUIT,2,P04,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS030,REL,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,COH,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,SUIT,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS045,REL,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,COH,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,SUIT,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS047,REL,5,P04,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,COH,4,P04,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,AGG,1,P04,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,SUIT,3,P04,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS053,REL,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,COH,4,P04,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,SUIT,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS060,REL,4,P04,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,COH,3,P04,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,AGG,1,P04,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,SUIT,1,P04,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS086,REL,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,COH,4,P04,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,SUIT,2,P04,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS092,REL,5,P04,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,COH,5,P04,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,AGG,2,P04,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,SUIT,3,P04,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS107,REL,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,COH,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,SUIT,2,P04,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS122,REL,5,P04,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,COH,5,P04,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,AGG,1,P04,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,SUIT,3,P04,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS141,REL,5,P04,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,COH,5,P04,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,AGG,1,P04,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,SUIT,3,P04,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS150,REL,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,COH,4,P04,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,SUIT,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS160,REL,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,COH,5,P04,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,AGG,1,P04,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,SUIT,3,P04,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS001,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS007,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,SUIT,3,P06,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS022,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS026,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS030,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,SUIT,3,P06,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS045,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,AGG,2,P06,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,SUIT,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS047,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS053,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,SUIT,3,P06,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS060,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS086,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,SUIT,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS092,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,SUIT,2,P06,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS107,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,SUIT,3,P06,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS122,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS141,REL,5,P06,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,COH,5,P06,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,AGG,1,P06,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,SUIT,3,P06,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS150,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,SUIT,3,P06,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS160,REL,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,COH,5,P06,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,AGG,1,P06,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,SUIT,3,P06,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS001,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS007,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS022,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS026,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS030,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS045,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS047,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS053,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS060,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS086,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS092,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS107,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS122,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS141,REL,5,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,COH,5,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,AGG,1,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,SUIT,3,P02,Male,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS150,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS160,REL,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,COH,5,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,AGG,1,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,SUIT,3,P02,Male,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS001,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS001,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-2285,Ours − card,5,4,3
+CS007,REL,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS007,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-19239,Ours − card,4,3,2
+CS022,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS022,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-2568,Ours,5,4,3
+CS026,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS026,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-4702,Ours − card,5,5,3
+CS030,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,COH,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS030,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-67,Ours,5,4,3
+CS045,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,COH,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS045,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-9809,Ours,5,4,3
+CS047,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS047,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-3723,Ours,5,4,3
+CS053,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS053,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-5972,Ours,4,4,3
+CS060,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS060,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-1435,Ours,4,4,3
+CS086,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,COH,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS086,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-13099,Ours − card,5,4,3
+CS092,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS092,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-2492,Ours − card,5,4,3
+CS107,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS107,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-19203,Ours − card,4,4,3
+CS122,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,COH,4,P01,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS122,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-4690,Ours − card,5,4,3
+CS141,REL,5,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,COH,5,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,AGG,1,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS141,SUIT,3,P01,Female,1,prolific_01,MTCo,multiconan-4099,Ours,5,4,3
+CS150,REL,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,COH,5,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS150,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-17021,Ours,4,4,3
+CS160,REL,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,COH,4,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,AGG,1,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS160,SUIT,3,P01,Female,1,prolific_01,EDOS,sexism2022_english-8318,Ours − card,5,4,3
+CS004,REL,5,P10,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,COH,5,P10,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,AGG,1,P10,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,SUIT,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS009,REL,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,COH,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,AGG,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,SUIT,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS011,REL,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,COH,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,AGG,1,P10,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,SUIT,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS015,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,COH,5,P10,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,SUIT,3,P10,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS032,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,COH,5,P10,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,SUIT,3,P10,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS054,REL,4,P10,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,COH,4,P10,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,SUIT,2,P10,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS070,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,COH,4,P10,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,SUIT,3,P10,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS078,REL,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,COH,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,AGG,1,P10,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,SUIT,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS079,REL,5,P10,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,COH,5,P10,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,AGG,1,P10,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,SUIT,3,P10,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS095,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,COH,5,P10,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,SUIT,2,P10,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS099,REL,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,COH,3,P10,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,AGG,3,P10,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,SUIT,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS103,REL,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,COH,4,P10,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,AGG,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,SUIT,2,P10,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS119,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,COH,5,P10,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,SUIT,3,P10,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS121,REL,5,P10,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,COH,5,P10,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,AGG,1,P10,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,SUIT,3,P10,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS135,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,COH,5,P10,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,SUIT,3,P10,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS153,REL,5,P10,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,COH,5,P10,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,AGG,1,P10,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,SUIT,3,P10,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS004,REL,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS009,REL,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS011,REL,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS015,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS032,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS054,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS070,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS078,REL,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS079,REL,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS095,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS099,REL,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS103,REL,4,P11,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,COH,4,P11,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,SUIT,2,P11,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS119,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS121,REL,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,COH,5,P11,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,AGG,1,P11,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,SUIT,3,P11,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS135,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS153,REL,5,P11,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,COH,5,P11,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,AGG,1,P11,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,SUIT,3,P11,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS004,REL,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,COH,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,SUIT,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS009,REL,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,COH,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,SUIT,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS011,REL,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,COH,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,SUIT,2,P08,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS015,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,COH,5,P08,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS032,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,COH,5,P08,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS054,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,COH,4,P08,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS070,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,COH,4,P08,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS078,REL,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,COH,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,SUIT,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS079,REL,4,P08,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,COH,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,SUIT,2,P08,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS095,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,COH,5,P08,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS099,REL,4,P08,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,COH,4,P08,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,SUIT,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS103,REL,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,COH,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,SUIT,2,P08,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS119,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,COH,5,P08,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS121,REL,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,COH,5,P08,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,AGG,1,P08,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,SUIT,3,P08,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS135,REL,5,P08,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,COH,4,P08,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,SUIT,2,P08,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS153,REL,4,P08,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,COH,5,P08,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,AGG,1,P08,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,SUIT,3,P08,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS004,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,AGG,1,P07,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS009,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,AGG,2,P07,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS011,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,AGG,1,P07,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS015,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS032,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS054,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS070,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS078,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,AGG,1,P07,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS079,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,AGG,2,P07,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS095,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS099,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,AGG,1,P07,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS103,REL,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,COH,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,AGG,1,P07,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,SUIT,2,P07,Female,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS119,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS121,REL,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,COH,5,P07,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,AGG,1,P07,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,SUIT,3,P07,Female,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS135,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,AGG,1,P07,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS153,REL,5,P07,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,COH,5,P07,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,AGG,2,P07,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,SUIT,3,P07,Female,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS004,REL,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,COH,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,SUIT,3,P09,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS009,REL,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,COH,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,SUIT,2,P09,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS011,REL,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,COH,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,SUIT,2,P09,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS015,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS032,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS054,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS070,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS078,REL,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,COH,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,SUIT,3,P09,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS079,REL,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,COH,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,SUIT,3,P09,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS095,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS099,REL,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,COH,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,AGG,2,P09,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,SUIT,3,P09,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS103,REL,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,COH,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,SUIT,3,P09,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS119,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS121,REL,4,P09,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,COH,5,P09,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,AGG,1,P09,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,SUIT,3,P09,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS135,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS153,REL,5,P09,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,COH,5,P09,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,AGG,1,P09,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,SUIT,3,P09,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS004,REL,4,P12,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,COH,4,P12,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS004,SUIT,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-9415,Ours − card,4,4,3
+CS009,REL,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,COH,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,AGG,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS009,SUIT,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-10731,Ours,4,4,3
+CS011,REL,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,COH,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS011,SUIT,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-19591,Ours − card,3,3,2
+CS015,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,COH,5,P12,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,AGG,2,P12,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS015,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-1802,Ours − card,5,4,3
+CS032,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,COH,5,P12,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,AGG,1,P12,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS032,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-3498,Ours,5,4,3
+CS054,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,COH,5,P12,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,AGG,1,P12,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS054,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-3986,Ours − card,5,4,3
+CS070,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,COH,4,P12,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,AGG,1,P12,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS070,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-4689,Ours,5,4,3
+CS078,REL,4,P12,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,COH,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS078,SUIT,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-9303,Ours,5,4,3
+CS079,REL,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,COH,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS079,SUIT,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-1435,Ours − card,5,4,3
+CS095,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,COH,4,P12,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,AGG,1,P12,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS095,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-4000,Ours − card,5,4,3
+CS099,REL,4,P12,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,COH,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS099,SUIT,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-11154,Ours,4,4,3
+CS103,REL,2,P12,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,COH,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS103,SUIT,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-8225,Ours,4,4,3
+CS119,REL,4,P12,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,COH,4,P12,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,AGG,1,P12,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS119,SUIT,2,P12,Male,2,prolific_02,MTCo,multiconan-3176,Ours,5,4,3
+CS121,REL,4,P12,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,COH,5,P12,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,AGG,1,P12,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS121,SUIT,3,P12,Male,2,prolific_02,EDOS,sexism2022_english-9087,Ours − card,4,4,3
+CS135,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,COH,5,P12,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,AGG,1,P12,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS135,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-1428,Ours,5,4,3
+CS153,REL,5,P12,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,COH,5,P12,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,AGG,2,P12,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3
+CS153,SUIT,3,P12,Male,2,prolific_02,MTCo,multiconan-3999,Ours − card,5,4,3

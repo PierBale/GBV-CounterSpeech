@@ -11,8 +11,10 @@ written by build_qualtrics.py (qualtrics/prolific/*.qsf, qualtrics/internal/*.qs
 Run from anywhere:
   python cs_human_eval/check_surveys.py
   python cs_human_eval/check_surveys.py path/to/exported_survey.qsf
+  python cs_human_eval/check_surveys.py --campaign cs_human_eval/no_edos [surveys ...]   (another campaign)
 """
 
+import argparse
 import html
 import json
 import re
@@ -23,7 +25,6 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-MASTER = HERE / "annotation_master.xlsx"
 TEST = ROOT / "data" / "counterspeech_ablation" / "test_messages_460.json"
 DEV = ROOT / "data" / "cseval_glm-5.3-flash_relace_auto" / "ablation" / "qwen3-235b-a22b-2507" / "summary.json"
 SOURCES = {"EDOS": "edos", "MTCo": "multiconan"}
@@ -35,11 +36,11 @@ def as_html(text: str) -> str:
     return html.escape(text.strip(), quote=False).replace("\n", "<br>")
 
 
-def check_master(master: pd.DataFrame) -> bool:
+def check_master(master: pd.DataFrame, name: str) -> bool:
     test = json.loads(TEST.read_text(encoding="utf-8"))["message_ids"]
     dev = json.loads(DEV.read_text(encoding="utf-8"))["message_ids"]
     ok = True
-    print(f"Master {MASTER.name}: {len(master)} counterspeech")
+    print(f"Master {name}: {len(master)} counterspeech")
     for dataset, rows in master.groupby("dataset"):
         ids = set(rows.message_id)
         in_test, in_dev = len(ids & set(test[SOURCES[dataset]])), len(ids & set(dev[SOURCES[dataset]]))
@@ -74,9 +75,15 @@ def check_survey(path: Path, master: pd.DataFrame) -> bool:
 
 
 def main() -> None:
-    master = pd.read_excel(MASTER, sheet_name="items")
-    paths = [Path(p) for p in sys.argv[1:]] or sorted((HERE / "qualtrics").glob("*/*.qsf"))
-    ok = check_master(master)
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("surveys", nargs="*", type=Path, help="default: the campaign's qualtrics/*/*.qsf")
+    parser.add_argument("--campaign", type=Path, default=HERE,
+                        help="folder with annotation_master.xlsx (default: this folder, the first campaign)")
+    args = parser.parse_args()
+    campaign = args.campaign.resolve()
+    master = pd.read_excel(campaign / "annotation_master.xlsx", sheet_name="items")
+    paths = args.surveys or sorted((campaign / "qualtrics").glob("*/*.qsf"))
+    ok = check_master(master, str(campaign / "annotation_master.xlsx"))
     print(f"Surveys ({len(paths)}):")
     for path in paths:
         ok &= check_survey(path, master)
