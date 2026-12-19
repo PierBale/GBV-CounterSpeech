@@ -40,3 +40,6 @@ data/cseval_glm-5.3-flash_relace_auto/cache.sqlite
 data/cseval_glm-5.3-flash_relace_auto/cache.sqlite
 data/cseval_luna/cache.sqlite
 Multitarget_conan_test/*
+cs_human_eval/results/*
+cs_human_eval/cards_effect.ipynb
+cs_human_eval/compare_campaigns.ipynb

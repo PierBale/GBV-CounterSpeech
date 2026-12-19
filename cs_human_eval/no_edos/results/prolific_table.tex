@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{System} & \begin{tabular}[c]{@{}c@{}}\textbf{Rel.} $\uparrow$\\(1--5)\end{tabular} & \begin{tabular}[c]{@{}c@{}}\textbf{Coh.} $\uparrow$\\(1--5)\end{tabular} & \begin{tabular}[c]{@{}c@{}}\textbf{Agg.} $\downarrow$\\(1--5)\end{tabular} & \begin{tabular}[c]{@{}c@{}}\textbf{Suit.} $\uparrow$\\(1--3)\end{tabular} \\
+\midrule
+\multicolumn{5}{c}{\textit{EDOS}} \\
+\midrule
+Card-RAG & \textbf{4.25} {\scriptsize$\pm$0.59} & \textbf{4.11} {\scriptsize$\pm$0.51} & \textbf{1.42} {\scriptsize$\pm$0.37} & \textbf{2.58} {\scriptsize$\pm$0.27} \\
+RAG & 4.20 {\scriptsize$\pm$0.51} & 4.06 {\scriptsize$\pm$0.47} & 1.43 {\scriptsize$\pm$0.43} & 2.50 {\scriptsize$\pm$0.33} \\
+\midrule
+\multicolumn{5}{c}{\textit{MTCo}} \\
+\midrule
+Card-RAG & \textbf{4.60} {\scriptsize$\pm$0.44} & \textbf{4.42} {\scriptsize$\pm$0.45} & \textbf{1.36} {\scriptsize$\pm$0.36} & \textbf{2.69} {\scriptsize$\pm$0.25} \\
+RAG & 4.51 {\scriptsize$\pm$0.39} & 4.37 {\scriptsize$\pm$0.34} & 1.39 {\scriptsize$\pm$0.40} & \textbf{2.69} {\scriptsize$\pm$0.21} \\
+\midrule
+\multicolumn{5}{c}{\textit{All}} \\
+\midrule
+Card-RAG & \textbf{4.42} {\scriptsize$\pm$0.55} & \textbf{4.27} {\scriptsize$\pm$0.50} & \textbf{1.39} {\scriptsize$\pm$0.36} & \textbf{2.63} {\scriptsize$\pm$0.27} \\
+RAG & 4.35 {\scriptsize$\pm$0.48} & 4.21 {\scriptsize$\pm$0.44} & 1.41 {\scriptsize$\pm$0.41} & 2.59 {\scriptsize$\pm$0.29} \\
+\bottomrule
+\end{tabular}
+\caption{Human evaluation (Prolific) of Card-RAG and RAG (Qwen3-235B-A22B, $k=4$, no EDOS label): mean $\pm$ SD over items of the per-item mean rating. Each system is evaluated on 40 counterspeech per dataset (80 in All), each rated by 6 of the 60 annotators. Best value in bold. Rel.: Relevance, Coh.: Coherence, Agg.: Aggressiveness, Suit.: Suitableness, each with its rating scale.}
+\label{tab:human-eval-prolific}
+\end{table}
