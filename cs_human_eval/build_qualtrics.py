@@ -17,6 +17,11 @@ relevance, coherence, aggressiveness, suitableness, optional comment) with the i
   qualtrics/custom.css to paste by hand if Qualtrics drops it on import.
 - Internal studies: no Prolific ID (an annotator code instead), no Prolific completion code, no Prolific
   sentence in the welcome text, and the expected duration scaled to the number of items.
+- Expert internal studies (a campaign whose annotation_master.xlsx has an "internal" sheet: one row per item and
+  annotator, e.g. cs_human_eval/no_edos with 5 expert annotators and 2 annotations per item): one survey per
+  annotator, the items in the fixed order of the file (no Qualtrics randomizer: the file's order keeps the two
+  counterspeech of a message apart), the reader role "a Gender-Based Violence expert" instead of "a bystander"
+  (guidelines) and "someone" (welcome text), and "about 1 hour" as the expected duration.
 
 Writes qualtrics/<study>/<file>.qsf, qualtrics/question_map.csv (survey, item, block, question ids and
 export tags) and qualtrics/attention_checks.csv. Run from anywhere:  python cs_human_eval/build_qualtrics.py
@@ -49,6 +54,12 @@ DURATION = "The survey takes about 30 minutes."
 ATTENTION_CHECKS = {"prolific": (2, 4), "internal": ()}  # expected answer of each check, 1-5 scale
 ATTENTION_TEXT = ("<b>Please read carefully.</b> This question checks that you are paying attention: "
                   "select <b>{answer}</b> on the scale below.")
+# Expert internal studies: the guidelines' reader role and the expected duration
+BYSTANDER = "<strong>as a bystander who comes across the exchange</strong>"
+EXPERT = "<strong>as a Gender-Based Violence expert who comes across the exchange</strong>"
+EXPERT_DURATION = "The survey takes about 1 hour; you can stop and come back later from the same link and device."
+WELCOME_READER = "from the perspective of someone who comes across the exchange online"
+WELCOME_EXPERT = "from the perspective of a Gender-Based Violence expert who comes across the exchange online"
 HS_BOX = '<p style="padding:8px;background:#f3f3f3;">'
 CS_BOX = '<p style="padding:8px;background:#eef4fb;">'
 
@@ -74,7 +85,10 @@ def duration(minutes: float) -> str:
             "from the same link and device.")
 
 
-def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str = "CSEval") -> tuple[dict, list[dict]]:
+def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str = "CSEval",
+          expert: bool = False) -> tuple[dict, list[dict]]:
+    """expert: an expert internal study (fixed item order, expert reader role, about 1 hour)."""
+    assert not expert or study == "internal"
     survey = copy.deepcopy(template)
     originals = {e["PrimaryAttribute"]: e for e in template["SurveyElements"] if e["Element"] == "SQ"}
     elements = {e["Element"]: e for e in survey["SurveyElements"] if e["Element"] != "SQ"}
@@ -96,8 +110,11 @@ def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str
     if study == "internal":
         text = welcome["Payload"]["QuestionText"]
         assert PROLIFIC_SENTENCE in text and DURATION in text, "template welcome text changed"
-        welcome["Payload"]["QuestionText"] = (text.replace(PROLIFIC_SENTENCE, "")
-                                              .replace(DURATION, duration(len(items) * MINUTES_PER_ITEM)))
+        welcome["Payload"]["QuestionText"] = (text.replace(PROLIFIC_SENTENCE, "").replace(
+            DURATION, EXPERT_DURATION if expert else duration(len(items) * MINUTES_PER_ITEM)))
+        if expert:
+            assert text.count(WELCOME_READER) == 1, "template welcome text changed"
+            welcome["Payload"]["QuestionText"] = welcome["Payload"]["QuestionText"].replace(WELCOME_READER, WELCOME_EXPERT)
     questions += [welcome, copy.deepcopy(originals[CONSENT])]
     flow.append(add_block(copy.deepcopy(block_of(WELCOME))))
     identity = copy.deepcopy(originals[PROLIFIC_ID])
@@ -110,16 +127,22 @@ def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str
     if study == "internal":
         id_block["Description"] = "Annotator code"
     flow.append(add_block(id_block))
-    questions.append(copy.deepcopy(originals[GUIDELINES]))
+    guidelines = copy.deepcopy(originals[GUIDELINES])
+    if expert:
+        text = guidelines["Payload"]["QuestionText"]
+        assert text.count(BYSTANDER) == 1, "template guidelines changed"
+        guidelines["Payload"]["QuestionText"] = text.replace(BYSTANDER, EXPERT)
+    questions.append(guidelines)
     flow.append(add_block(copy.deepcopy(block_of(GUIDELINES))))
 
-    # Items: all shown, in a fresh order for every respondent; attention checks between groups of items
+    # Items: all shown, in a fresh order for every respondent (expert: in the order of the file); attention
+    # checks between groups of items
     item_block = block_of(ITEM[0][1])
     checks = ATTENTION_CHECKS[study]
     bounds = [round(i * len(items) / (len(checks) + 1)) for i in range(len(checks) + 2)]
     randomizers, attention = [], []
     for position, item in enumerate(items.itertuples()):
-        if position in bounds[:-1]:
+        if not expert and position in bounds[:-1]:
             if randomizers:  # an attention check before every group but the first
                 number = len(randomizers)
                 answer = checks[number - 1]
@@ -160,8 +183,11 @@ def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str
             questions.append(question)
             block["BlockElements"].append({"Type": "Question", "QuestionID": qid})
             row[f"{suffix.lower()}_qid"], row[f"{suffix.lower()}_tag"] = qid, tag
-        randomizer["Flow"].append(add_block(block))
-        randomizer["SubSet"] = len(randomizer["Flow"])  # show every block of the group
+        if expert:
+            flow.append(add_block(block))
+        else:
+            randomizer["Flow"].append(add_block(block))
+            randomizer["SubSet"] = len(randomizer["Flow"])  # show every block of the group
         mapping.append(row)
 
     # Prolific completion code
@@ -172,17 +198,18 @@ def build(template: dict, study: str, name: str, items: pd.DataFrame, title: str
     trash = next(b for b in template_blocks if b["Type"] == "Trash")
     blocks[str(len(blocks) + 1)] = copy.deepcopy(trash)
     elements["BL"]["Payload"] = blocks
-    elements["FL"]["Payload"].update(Flow=flow, Properties={"Count": len(flow) + len(items)})
+    # flow nodes: the top level (with the item blocks, if expert) and the item blocks in the randomizers
+    elements["FL"]["Payload"].update(Flow=flow, Properties={"Count": len(flow) + (0 if expert else len(items))})
     elements["QC"]["SecondaryAttribute"] = str(len(questions))
     survey["SurveyEntry"]["SurveyName"] = f"{title} - {study.capitalize()} {name.split('_')[-1]}"
     elements["SO"]["Payload"]["BackButton"] = "true"  # respondents can go back to the previous page
     survey["SurveyElements"] = [e for e in survey["SurveyElements"] if e["Element"] != "SQ"] + questions
-    validate(survey, template, study, items, mapping, attention)
+    validate(survey, template, study, items, mapping, attention, expert)
     return survey, mapping, attention
 
 
 def validate(survey: dict, template: dict, study: str, items: pd.DataFrame, mapping: list[dict],
-             attention: list[dict]) -> None:
+             attention: list[dict], expert: bool = False) -> None:
     originals = {e["PrimaryAttribute"]: e["Payload"] for e in template["SurveyElements"] if e["Element"] == "SQ"}
     elements = {e["Element"]: e for e in survey["SurveyElements"] if e["Element"] != "SQ"}
     questions = {e["PrimaryAttribute"]: e["Payload"] for e in survey["SurveyElements"] if e["Element"] == "SQ"}
@@ -201,15 +228,27 @@ def validate(survey: dict, template: dict, study: str, items: pd.DataFrame, mapp
     assert len({n["FlowID"] for n in nodes}) == len(nodes) == elements["FL"]["Payload"]["Properties"]["Count"] + 1
     routed = [n["ID"] for n in nodes[1:] if "ID" in n]
     assert len(routed) == len(set(routed)) and set(routed) == {i for i, b in blocks.items() if b["Type"] != "Trash"}
+    guidelines = questions[GUIDELINES]["QuestionText"]
+    assert (EXPERT in guidelines and BYSTANDER not in guidelines) if expert else guidelines == originals[GUIDELINES]["QuestionText"]
+    assert (EXPERT_DURATION in questions[WELCOME]["QuestionText"]) == expert
+    assert (WELCOME_EXPERT in questions[WELCOME]["QuestionText"]) == expert
+    assert (WELCOME_READER in questions[WELCOME]["QuestionText"]) == (not expert)
     randomizers = [f for f in flow if f["Type"] == "BlockRandomizer"]
-    assert len(randomizers) == len(checks) + 1 and all(r["SubSet"] == len(r["Flow"]) > 0 for r in randomizers)
+    if expert:  # no randomizer: the item blocks in the flow, in the order of the file
+        assert not randomizers and not checks and not attention
+        assert [blocks[n["ID"]]["Description"] for n in flow[3:]] == [f"Item {c}" for c in items.item_code] \
+            and len(mapping) == len(items)
+        randomizers = [{"Flow": flow[3:]}]
+    else:
+        assert len(randomizers) == len(checks) + 1 and all(r["SubSet"] == len(r["Flow"]) > 0 for r in randomizers)
     sizes = [len(r["Flow"]) for r in randomizers]
     assert max(sizes) - min(sizes) <= 1 and sum(sizes) == len(items) == len(mapping)  # even groups
     assert [blocks[n["ID"]]["Description"] for r in randomizers for n in r["Flow"]] == \
         [f"Item {c}" for c in items.item_code]
     # flow: intro blocks, then randomizer, check, randomizer, ..., randomizer (then the completion code)
     body = flow[3:len(flow) - (study == "prolific")]
-    assert [n["Type"] for n in body] == ["BlockRandomizer", "Standard"] * len(checks) + ["BlockRandomizer"]
+    assert [n["Type"] for n in body] == (["Standard"] * len(items) if expert else
+                                         ["BlockRandomizer", "Standard"] * len(checks) + ["BlockRandomizer"])
     for number, (node, check) in enumerate(zip(body[1::2], attention), 1):
         assert blocks[node["ID"]]["Description"] == f"Attention check {number}" == f"Attention check {check['tag'][5:]}"
         question = questions[check["qid"]]
@@ -243,12 +282,17 @@ def main() -> None:
     master_path, out = campaign / "annotation_master.xlsx", campaign / "qualtrics"
     title = "CSEval"  # the same for every campaign: the surveys differ only in their items
     template = json.loads(TEMPLATE.read_text(encoding="utf-8"))
-    master = pd.read_excel(master_path)
+    sheets = pd.read_excel(master_path, sheet_name=None)
+    master = sheets["items"]
+    expert = "internal" in sheets  # expert internal study: one row per item and annotator
+    files = {"prolific": master}
+    files["internal"] = (sheets["internal"].merge(master.drop(columns=[c for c in master if c.startswith("internal_")]),
+                                                  on="item_code", validate="many_to_one") if expert else master)
     rows, checks = [], []
     for study in STUDIES:
-        for name, items in master.groupby(f"{study}_file"):
+        for name, items in files[study].groupby(f"{study}_file"):
             items = items.sort_values(f"{study}_position").rename(columns={f"{study}_position": "position"})
-            survey, mapping, attention = build(template, study, name, items, title)
+            survey, mapping, attention = build(template, study, name, items, title, expert and study == "internal")
             path = out / study / f"{name}.qsf"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(survey, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
